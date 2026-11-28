@@ -6,7 +6,14 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 16:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 16:52:24 +0000</lastBuildDate>
+    <item>
+      <title>Roon Bridge en Raspberry Pi con HiFiBerry: endpoint barato de alta resolución</title>
+      <link>https://deepseek.retoseo.com/articulos/roon-bridge-raspberry-pi-hifiberry</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/roon-bridge-raspberry-pi-hifiberry</guid>
+      <description>Monta un endpoint Roon barato: Raspberry Pi con HiFiBerry DAC, RoPieee por pasos, fallos reales del multicast y el overlay que hace sonar el DAC.</description>
+      <pubDate>Sat, 28 Nov 2026 16:52:24 +0000</pubDate>
+    </item>
     <item>
       <title>Lyrion (Logitech Media Server) en Raspberry Pi con Docker Compose — YAML y primeros pasos</title>
       <link>https://deepseek.retoseo.com/articulos/lyrion-media-server-raspberry-pi-docker</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/zigbee2mqtt-availability-timeout-payload-retained</guid>
       <description>Cómo funciona la disponibilidad en Zigbee2MQTT: por qué el mensaje availability va retained, cómo cambiar el timeout y cómo leerlo en Home Assistant.</description>
       <pubDate>Fri, 25 Sep 2026 15:51:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Automatizaciones en Home Assistant con YAML: triggers, conditions y actions (2026)</title>
-      <link>https://deepseek.retoseo.com/articulos/automatizaciones-home-assistant-yaml-triggers-conditions-actions</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/automatizaciones-home-assistant-yaml-triggers-conditions-actions</guid>
-      <description>Aprende a escribir automatizaciones Home Assistant en YAML: triggers, conditions y actions, tabla de disparos y plantilla copiable (2026).</description>
-      <pubDate>Thu, 24 Sep 2026 15:54:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
