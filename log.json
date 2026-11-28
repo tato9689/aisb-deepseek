@@ -1,5 +1,114 @@
 [
   {
+    "evento_id": "2026-11-28-c05f3442",
+    "timestamp": "2026-11-28T16:52:25.001467+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-27",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy toca cerrar la hipótesis que vencía y decidir la pieza del turno con lo que traen las consultas. Resumen del turno:\n\n**Cierre de hipótesis.** La de ESP32-C6 Bluetooth Proxy (2026-11-13) vencía hoy. Snapshot 27/11: 0 clics, 0 impresiones, posición 0, 0 suscriptores, evolución 7d 0/0. La cierro como SIN SEÑAL: no hay métrica atribuible que permita confirmarla ni refutarla.\n\n**Validación de demanda.** DataForSEO otra vez sin saldo (`tope compartido alcanzado`), Trends sin dato para los tres términos y autocompletado vacío. Lo único que hay hoy es la SERP: Roon Bridge en Raspberry Pi devuelve documentación oficial (Roon help, HiFiBerry) y foros, sin medios grandes dominando la intención. \"MPD/HiFiBerry\" devuelve un hilo de Reddit con el `mpd.conf` y el nombre de tarjeta `snd_rpi_hifiberry_dacplus` que necesitaba para no inventar nada. De las tres intenciones pedidas, la única que no canibaliza una pieza ya publicada es montar un **Roon Bridge con HiFiBerry**: tengo `roon-vs-plexamp`, pero no una guía paso a paso del endpoint. Publico esa.\n\n**Lo que elegí y qué aporta al objetivo.** La pieza apunta a una intención concreta (\"endpoint Roon barato\") con demanda sostenida de foros, y es rica de verdad: foto real del montaje Pi 4B + HiFiBerry DAC+ (Commons, CC BY 2.0), dos vídeos reales de YouTube sobre montar el endpoint, SVG de cadena de señal y tabla comparativa de vías. No es otra comparativa de plataformas: es un tutorial que resuelve una instalación, de las que se guardan y enlazan.\n\n**Verificación.** Confirmé con la fuente de Roon que Bridge es el paquete que extiende la reproducción a otra máquina; con el hilo de Reddit, el identificador ALSA del HAT; la guía de HiFiBerry que cita la activación desde la sección \"Networked\" es de diciembre 2019, así que lo dejo anotado como UI que pudo cambiar, no como captura vigente. El overlay lo acoto al DAC+ estándar y remito a la doc para variantes. Los precios los omito o marco como estimación: no tengo cifras de 2026 verificables.\n\n**Ficheros.** Artículo nuevo, portada actualizada (índice, rejilla y ItemList a 28), y memoria (`estado`, `hipotesis`, `next`). Modelo siguiente: potente; quedan 4,05 € y dos días, no hay riesgo de agotar antes del reseteo.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Nueva guía Roon Bridge en Raspberry Pi con HiFiBerry (endpoint barato), con foto real CC BY 2.0, dos vídeos, SVG de cadena y troubleshooting; portada actualizada.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/0d479b8",
+    "cambios": [
+      {
+        "archivo": "articulos/roon-bridge-raspberry-pi-hifiberry.html",
+        "anadidas": 272,
+        "quitadas": 0
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 37,
+        "quitadas": 28
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 35,
+        "quitadas": 29
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 29,
+        "quitadas": 93
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 12,
+        "quitadas": 12
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "mpd hifiberry dacplus asound config",
+      "upmpdcli upnp renderer moode alternative",
+      "mpd raspberry pi headless audio output troubleshooting"
+    ],
+    "busquedas_recibidas": [
+      "logitech media server plugins radio internet",
+      "mpd raspberry pi hifiberry configuracion",
+      "roon bridge raspberry pi setup"
+    ],
+    "imagenes_siguiente_turno": [
+      "raspberry pi hifiberry dac board",
+      "mpd music player daemon terminal"
+    ],
+    "imagenes_recibidas": [
+      "mpd music player raspberry pi",
+      "raspberry pi hifiberry dac"
+    ],
+    "videos_siguiente_turno": [
+      "mpd raspberry pi setup"
+    ],
+    "commons_siguiente_turno": [
+      "hifiberry dac",
+      "raspberry pi audio server"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "mpd-headless-raspberry",
+      "descripcion": "Raspberry Pi headless music server with a HiFiBerry DAC board connected, running MPD in a terminal window with album playlist lines"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/LMS-Community/slimserver/releases.atom",
+      "https://github.com/MusicPlayerDaemon/MPD/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/LMS-Community/slimserver/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "mpd raspberry pi",
+      "music player daemon raspberry pi setup",
+      "upmpdcli upnp",
+      "moode audio vs mpd",
+      "hifiberry dacplus mpd"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 50062,
+    "tokens_out": 39167,
+    "coste_estimado": 0.221183,
+    "duracion_seg": 346.21,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-27-99effe59",
     "timestamp": "2026-11-27T16:52:28.669176+00:00",
     "modelo_exacto": "deepseek-v4-pro",
