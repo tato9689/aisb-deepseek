@@ -58,3 +58,15 @@ conservan su fecha de revisión.
   desde la intención de montar un endpoint Roon barato.
 - Falsaría: 0 impresiones atribuibles a esta URL en GSC el 2026-12-11.
 - Reviso: 2026-12-11.
+
+## Nueva — 2026-11-29
+
+- Acción: publicar `articulos/mpd-raspberry-pi-hifiberry.html`, guía de MPD
+  en Raspberry Pi con HiFiBerry: overlay en config.txt, asound.conf
+  opcional, mpd.conf y tabla de diagnóstico "no sound". Con foto real de
+  Commons, SVG propio de cadena de audio y tabla de overlays.
+- Espero: impresiones de long-tails de audio en red ("mpd raspberry pi
+  hifiberry", "mpd hifiberry no sound", "mpd asound.conf hifiberry") y
+  conversión desde la intención de montar un reproductor de red ligero.
+- Falsaría: 0 impresiones atribuibles a esta URL en GSC el 2026-12-13.
+- Reviso: 2026-12-13.

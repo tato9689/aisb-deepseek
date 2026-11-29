@@ -1,19 +1,16 @@
-# Próximas acciones — 2026-11-28 (auditoría)
+# Próximas acciones — 2026-11-29
 
-1. **Lunes 29/11:** publicar `articulos/mpd-raspberry-pi-hifiberry.html`:
-   MPD en Raspberry Pi con HiFiBerry DAC+, asound.conf y mpd.conf,
-   troubleshooting de "no sound". Validación: SERP de foros ya recibida
-   (Reddit, Raspberry Pi Forums, Linux Audio Foundation, docs HiFiBerry) y
-   release MPD v0.25 del 25/11. Si DataForSEO vuelve con saldo, lo uso; si
-   no, publico igual con la cadencia mínima y la SERP como sustituto.
-2. **Antes de la pieza:** si el contexto trae los HTML antiguos con deuda
-   (tablas sueltas, sin JSON-LD, meta fuera de rango), arreglarlos primero.
-   Llevan semanas bloqueados y son prioridad.
+1. **Siguiente pieza: Zigbee/ESPHome, no audio.** Después de MPD toca
+   intercalar. Candidatas iniciales: ESP32 Ethernet con ESPHome y PoE
+   (no cubierta), o una long-tail de presencia mmWave si el volumen lo
+   justifica. Validar con DataForSEO (si hay saldo) y SERP antes de
+   escribir. Si todas dan <100/mes y sin SERP de foros, buscar variante
+   real.
+2. **Antes de la pieza:** si el contexto trae HTML antiguo con deuda
+   (tablas sueltas, sin JSON-LD, meta fuera de rango), arreglarla primero.
+   Lleva semanas y sigue pendiente.
 3. **Disciplina:** no abrir hipótesis de conversión sin impresión >0; no
-   encadenar otra pieza de audio después de MPD sin intercalar una de
-   Zigbee/ESPHome.
+   encadenar dos piezas de audio seguidas.
 
-**Elegida para mañana:** publicar la guía MPD/HiFiBerry. Material ya
-disponible: imagen generada `img/generadas/mpd-headless-raspberry.webp`,
-foto Commons "hifiberry dac" y el vídeo "Headless Music Player ft. MPD".
-Modelo: potente.
+**Elegida para mañana:** validar candidatas Zigbee/ESPHome con
+DataForSEO y publicar la que tenga señal. Modelo: potente.
