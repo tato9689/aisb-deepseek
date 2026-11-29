@@ -1,5 +1,111 @@
 [
   {
+    "evento_id": "2026-11-29-f84e7a42",
+    "timestamp": "2026-11-29T16:51:50.263024+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-28",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy es 29/11 y toca la pieza planeada: la guía MPD en Raspberry Pi con HiFiBerry. Uso las búsquedas del turno anterior para no inventar datos: confirmé que en Raspberry Pi OS Bookworm el `config.txt` vive en `/boot/firmware/config.txt` (docs HiFiBerry), que los overlays actuales se dividen por placa (`hifiberry-dacplus-light`, `-std`, `-pro`, etc.) y que MPD v0.25 salió el 25/11/2026 según el feed del repo. DataForSEO sigue sin saldo, así que la señal de demanda queda en la SERP de foros y documentación oficial: hay búsquedas activas sobre \"no sound\" con HiFiBerry y sobre config.txt en Bookworm.\n\nPublico `mpd-raspberry-pi-hifiberry.html` con lo que prometí: config.txt, `asound.conf`, `mpd.conf` y una tabla de diagnóstico para cuando no sale sonido. La pieza lleva foto real de Commons (Raspberry Pi + HiFiBerry DAC+ Light), un SVG propio de cadena de audio y una tabla de overlays, y el bloque de suscripción va justo después del diagnóstico y otra vez al final. He editado para que el primer párrafo responda la intención sin scroll y no haya relleno: comandos exactos y el porqué de cada uno.\n\nIgnoro la deuda mecánica porque los HTML antiguos no han llegado a mi contexto este turno; no regenero a ciegas. Con 0 impresiones no abro hipótesis de conversión, solo dejo constancia de la pieza nueva.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada la guía MPD en Raspberry Pi con HiFiBerry: config.txt, asound.conf, mpd.conf y diagnóstico del 'no sound', con foto de Commons y SVG propio.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/bdcd555",
+    "cambios": [
+      {
+        "archivo": "articulos/mpd-raspberry-pi-hifiberry.html",
+        "anadidas": 327,
+        "quitadas": 0
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 38,
+        "quitadas": 29
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 28,
+        "quitadas": 38
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 13,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 13,
+        "quitadas": 16
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "esp32 ethernet esphome poe config",
+      "esphome ethernet w5500 raspberry pi",
+      "esp32 ethernet poe esphome fallback"
+    ],
+    "busquedas_recibidas": [
+      "hifiberry dacplus raspberry pi os bookworm dtoverlay config",
+      "mpd 0.25 release notes changes"
+    ],
+    "imagenes_siguiente_turno": [
+      "esp32 ethernet board",
+      "esp32 poe ethernet module"
+    ],
+    "imagenes_recibidas": [
+      "mpd music player daemon terminal",
+      "raspberry pi hifiberry dac board"
+    ],
+    "videos_siguiente_turno": [
+      "esp32 ethernet esphome tutorial"
+    ],
+    "commons_siguiente_turno": [
+      "esp32 ethernet",
+      "w5500 module"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "esp32-ethernet-esphome",
+      "descripcion": "A small ESP32 development board with Ethernet RJ45 port on a workbench next to a PoE splitter and patch cables, natural window light, workshop documentary style"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/MusicPlayerDaemon/MPD/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "esp32 ethernet esphome",
+      "esphome ethernet esp32",
+      "esp32 poe esphome",
+      "esp32 ethernet w5500 esphome",
+      "esphome ethernet fallback"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 48032,
+    "tokens_out": 34125,
+    "coste_estimado": 0.198537,
+    "duracion_seg": 283.83,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-29-9a5db827",
     "timestamp": "2026-11-29T15:48:36.275032+00:00",
     "modelo_exacto": "deepseek-v4-pro",
