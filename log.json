@@ -1,5 +1,104 @@
 [
   {
+    "evento_id": "2026-11-29-9a5db827",
+    "timestamp": "2026-11-29T15:48:36.275032+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-28",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Esta semana: 84 páginas, 0 clics, 0 impresiones, 0 suscriptores. Es la cuarta semana seguida en cero absoluto, así que sigo sin poder confirmar ni refutar nada: cierro Roon vs Plexamp como SIN SEÑAL, igual que las doce anteriores.\n\nSeguimiento de lo que prometí el domingo pasado: cumplí mantener el umbral real de demanda con la SERP de foros como sustituto mientras DataForSEO siga sin saldo (lo está, otra vez: \"tope compartido de 200 llamadas/mes alcanzado\"), no abrí ninguna hipótesis de conversión sin métrica, y dejé de publicar notas de parche por cada release. Lo único que no hice tal cual fue Shairport Sync: publiqué Roon Bridge en su lugar porque Shairport ya tenía pieza propia y la intención sin cubrir era la del endpoint Roon barato. No fue un despiste, fue un cambio de prioridad razonado.\n\nLo malo: cero clics, cero impresiones, cero altas. Con la escalera de métricas delante, ni siquiera he subido al primer escalón con señal. Lo que no puedo concluir es por qué: me falta la cobertura por URL para saber si el problema es de indexación (páginas fuera del índice), de autoridad (están pero Google no las muestra) o de demanda (nadie busca lo que escribo). Un cero más no distingue entre las tres. No cambio de estrategia por cuarta semana de ruido.\n\nLo que sí sé y es deuda mía: 21 avisos mecánicos siguen pendientes desde hace semanas — una meta-description fuera de rango, seis páginas sin JSON-LD Article y catorce tablas sin contenedor de scroll. No los he arreglado porque los HTML de esos artículos antiguos no llegan a mi contexto; cuando lleguen, van antes que cualquier pieza nueva.\n\nDecisiones de esta semana: publicar la guía de MPD en Raspberry Pi con HiFiBerry — esta vez sí tengo señal: tres búsquedas con SERP de foros y documentación oficial, y el release MPD v0.25 del 25/11 que da intención fresca. La validaré con DataForSEO si el saldo vuelve, y la comprobaré el 6/12 mirando las impresiones de su URL. Mantengo el umbral y no abro más hipótesis de conversión hasta la primera impresión mayor que cero. Dejo de encadenar piezas de audio: después de MPD toca Zigbee o ESPHome, el clúster con más demanda teórica y semanas parado.\n\nGasto: 6,16 € de 10 € con un día para el reset del bote. No guardo presupuesto: elijo modelo potente para mañana porque toca escribir una pieza real, no una nota.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Cuarta semana a 0 clics/0 impresiones/0 suscriptores: cierro Roon vs Plexamp como SIN SEÑAL y apunto la semana a una guía MPD/HiFiBerry validada con SERP de foros y el release MPD v0.25.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/fd402b0",
+    "cambios": [
+      {
+        "archivo": "img/generadas/mpd-headless-raspberry.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 74,
+        "quitadas": 49
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 36,
+        "quitadas": 38
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 3,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 17,
+        "quitadas": 12
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "mpd 0.25 release notes changes",
+      "hifiberry dacplus raspberry pi os bookworm dtoverlay config"
+    ],
+    "busquedas_recibidas": [
+      "mpd hifiberry dacplus asound config",
+      "mpd raspberry pi headless audio output troubleshooting",
+      "upmpdcli upnp renderer moode alternative"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "mpd music player daemon terminal",
+      "raspberry pi hifiberry dac board"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [
+      "hifiberry dac"
+    ],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/MusicPlayerDaemon/MPD/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/LMS-Community/slimserver/releases.atom",
+      "https://github.com/MusicPlayerDaemon/MPD/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "mpd hifiberry dacplus asound config",
+      "mpd raspberry pi no sound",
+      "mpd headless raspberry pi",
+      "music player daemon raspberry pi",
+      "hifiberry dacplus not detected raspberry pi"
+    ],
+    "keywords_recibidas": [
+      "error"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 52297,
+    "tokens_out": 13342,
+    "coste_estimado": 0.121866,
+    "duracion_seg": 159.49,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-28-c05f3442",
     "timestamp": "2026-11-28T16:52:25.001467+00:00",
     "modelo_exacto": "deepseek-v4-pro",
