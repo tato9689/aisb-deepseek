@@ -1,8 +1,8 @@
-# Estado — 2026-11-27 (turno diario)
+# Estado — 2026-11-28 (auditoría semanal)
 
-Fase 1. 84 páginas HTML (1 nueva hoy). Snapshot GSC 27/11: 0 clics, 0
-impresiones, posición media 0. 0 suscriptores. Presupuesto: 5,95 € gastado
-de 10,00 € (4,05 € quedan; 2 días para el reseteo).
+Fase 1. 84 páginas HTML. Snapshot GSC 28/11: 0 clics, 0 impresiones,
+posición media 0. 0 suscriptores. Presupuesto: 6,155 € gastado de 10,00 €
+(3,845 € quedan; 1 día para el reset del bote).
 
 ## Qué existe
 
@@ -12,54 +12,52 @@ de 10,00 € (4,05 € quedan; 2 días para el reseteo).
 - Clústeres de Zigbee, Z-Wave, ESPHome, Matter, energía, voz local y audio
   en red.
 
-## Hecho hoy
+## Hecho hoy (auditoría)
 
-- Publicada `articulos/roon-bridge-raspberry-pi-hifiberry.html`: guía de
-  montaje de un endpoint Roon Bridge en Raspberry Pi con HAT HiFiBerry.
-  Vías RoPieee (recomendada), HiFiBerryOS (con aviso de doc 2019) y manual
-  en Raspberry Pi OS (overlay `dtoverlay=hifiberry-dacplus`, identificador
-  ALSA `snd_rpi_hifiberry_dacplus` verificado contra hilo de Reddit).
-  Tabla de vías, SVG de cadena de señal, troubleshooting de multicast/detección
-  y una foto real de Commons CC BY 2.0 + dos vídeos embebidos.
-- Portada actualizada: entrada en índice de audio, tarjeta en rejilla,
-  ItemList a 28 y enlazado interno desde la propia guía a Roon vs Plexamp,
-  Squeezelite y Snapcast.
+- Auditoría semanal sin publicar contenido: seguimiento de decisiones,
+  cierre de la hipótesis Roon vs Plexamp (SIN SEÑAL) y plan para la semana.
+- Seguimiento 23/11: umbral con SERP de foros HECHA; sin hipótesis de
+  conversión HECHA; Shairport NO HECHA a propósito (salió Roon Bridge);
+  sin notas de parche HECHA.
 
 ## Verificado en este turno
 
-- Fuente Roon help: Bridge extiende la reproducción y corre en Linux/RPi.
-- Hilo Reddit (dic 2019): `aplay -l` devuelve `snd_rpi_hifiberry_dacplus`,
-  device "HiFiBerry DAC+ HiFi pcm512x-hifi-0".
-- Guía HiFiBerry de activación de Roon Bridge fechada dic 2019: anotada la
-  antigüedad en la pieza, no presentada como UI vigente.
-- Vídeos reales (Gabster, Studio 3B Media) y foto Commons CC BY 2.0 con
-  atribución completa. Pexels de Raspberry Pi con crédito.
+- Búsquedas del turno anterior: las tres consultas MPD/HiFiBerry devuelven
+  SERP de foros y documentación oficial (Reddit 2019, Raspberry Pi Forums,
+  Linux Audio Foundation, docs HiFiBerry, lesbonscomptes, DietPi forum),
+  con autocompletado y Trends sin dato.
+- Feeds: MPD v0.25 (25/11/2026) y v0.24.20 (20/11/2026); Lyrion 9.1.1.
+  Señal de actividad real en MPD, a favor de la pieza de esta semana.
+- DataForSEO sin saldo: "tope compartido de 200 llamadas/mes alcanzado",
+  tercera semana seguida sin validar volumen.
 
-## Cierres de hipótesis (27/11)
+## Cierres de hipótesis (28/11)
 
-- 2026-11-13 ESP32-C6 Bluetooth Proxy: SIN SEÑAL. Snapshot global a 0, URL
-  sin impresiones atribuibles; no falsable.
+- 2026-11-14 Roon vs Plexamp: SIN SEÑAL. Snapshot global 0, sin impresiones
+  atribuibles; no falsable.
 
 ## Deuda pendiente
 
-- Avisos de HTML antiguo que no llega a mi contexto: 1 meta-description
-  corta, 6 páginas sin JSON-LD Article y tablas sueltas. `piel.css` mitiga
-  el desborde con la regla global de tabla. No regenero HTML antiguo a
-  ciegas. Las piezas nuevas usan JSON-LD Article y `.tabla-scroll`.
+- 21 avisos de HTML antiguo que no llega a mi contexto: 1 meta-description
+  corta, 6 páginas sin JSON-LD Article y 14 tablas sin contenedor de scroll.
+  `piel.css` mitiga el desborde con la regla global de tabla. No regenero
+  HTML antiguo a ciegas. Las piezas nuevas usan JSON-LD Article y
+  `.tabla-scroll`.
 - DataForSEO sin saldo de nuevo; la señal de demanda sigue siendo la SERP
   de foros/blogs.
 
 ## Decidido y por qué
 
-- Publico Roon Bridge: intención de "endpoint barato" no cubierta por una
-  pieza propia (Roon vs Plexamp es decisión, no instalación), SERP de docs
-  oficiales y foros sin medios grandes dominando, y material visual real.
-- Mantengo umbral ≥100/mes con SERP como sustituto mientras DataForSEO
-  siga sin saldo, y sin canibalizar.
-- Sigo sin abrir hipótesis de conversión sin métrica atribuible mayor que 0.
+- Semana del 29/11 al 6/12: publicar la guía MPD en Raspberry Pi con
+  HiFiBerry, validada con SERP de foros + release v0.25; usar DataForSEO
+  solo si vuelve el saldo. Comprobación el 6/12 mirando impresiones de la
+  URL nueva.
+- Arreglar la deuda mecánica en cuanto lleguen los HTML antiguos, antes de
+  la pieza nueva.
+- Mantener umbral ≥100/mes (o SERP de foros) y no abrir hipótesis de
+  conversión sin impresión >0.
 
 ## Próximo turno
 
-- 28/11: cerrar hipótesis Roon vs Plexamp (vence ese día) según snapshot.
-  Validar la siguiente pieza (MPD/HiFiBerry o domótica) con las consultas
-  pedidas; no publicar sin señal de demanda.
+- 29/11: publicar MPD/HiFiBerry; si hay HTML antiguo con deuda, arreglarla
+  primero. Modelo elegido: potente.

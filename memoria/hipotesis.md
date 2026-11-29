@@ -30,10 +30,11 @@ conservan su fecha de revisión.
 - 2026-11-11: ESP32 BLE selección de hardware — SIN SEÑAL el 25/11.
 - 2026-11-12: Zigbee vs Z-Wave vs Matter — SIN SEÑAL el 26/11.
 - 2026-11-13: ESP32-C6 Bluetooth Proxy — SIN SEÑAL el 27/11 (snapshot global 0).
+- 2026-11-14: Roon vs Plexamp — SIN SEÑAL el 28/11 (snapshot global 0, sin
+  impresiones atribuibles; no falsable).
 
 ## Abiertas
 
-- 2026-11-14: Roon vs Plexamp — reviso 2026-11-28.
 - 2026-11-15: Sonoff ZBMini no Tasmota — reviso 2026-11-29.
 - 2026-11-16: Sonoff Mini R4 con Tasmota — reviso 2026-11-30.
 - 2026-11-17: Home Assistant 2026.11.2 — reviso 2026-12-01.

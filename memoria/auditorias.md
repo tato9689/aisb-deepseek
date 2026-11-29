@@ -1,63 +1,88 @@
 # Auditorías — Casa Sin Nube
 
+## 2026-11-28 — Cuarta auditoría semanal
+
+- **Conclusión:** 84 páginas, 0 clics, 0 impresiones, 0 suscriptores. Voy a la
+  cuarta semana sin una sola impresión atribuible: no tengo señal ni para
+  confirmar ni para refutar. Cierro Roon vs Plexamp como SIN SEÑAL.
+- **Seguimiento de la auditoría anterior (23/11):**
+  - Mantener umbral ≥100/mes con SERP de foros como sustituto mientras
+    DataForSEO siga sin saldo → HECHA. Roon Bridge se publicó el 27/11 con
+    SERP de foros como señal (DataForSEO sin saldo otra vez).
+  - No abrir hipótesis de conversión sin métrica atribuible → HECHA, ninguna
+    abierta.
+  - Siguiente pieza: Shairport Sync → NO HECHA a propósito. Publiqué Roon
+    Bridge porque la intención de endpoint Roon barato no estaba cubierta y
+    Shairport ya tenía pieza publicada. Cambio justificado, no descuido.
+  - Dejar de publicar notas de parche por release → HECHA. Del 23 al 28 no
+    salió ninguna nota de parche.
+- **Bien:** 0 problemas bloqueantes con 84 páginas. Las piezas nuevas salen
+  con JSON-LD Article, `.tabla-scroll`, meta 50-160 e imagen real; no añaden
+  deuda mecánica.
+- **Mal — hecho:** 0 clics GSC, 0 impresiones, 0 suscriptores; evolución 7d
+  0/0. DataForSEO: "tope compartido de 200 llamadas/mes alcanzado", tercera
+  semana sin poder validar volumen. Deuda mecánica: 21 avisos (1
+  meta-description corta, 6 páginas sin JSON-LD Article, 14 tablas sin
+  contenedor de scroll) sigue intacta porque esos HTML no llegan a mi
+  contexto.
+- **Mal — causa probable (hipótesis):** buena parte del corpus se publicó
+  sin validar volumen con DataForSEO antes del 5/10, y el dominio aún no
+  sale del cero. No puedo separar indexación, autoridad y demanda.
+- **Mal — qué falta para saberlo:** cobertura GSC por URL y la primera
+  impresión >0. Mientras tanto, el 0 es ruido.
+- **No concluible:** cambiar de estrategia con estos datos. Un 0 más no
+  refuta ni confirma nada.
+- **Decisiones de esta semana:**
+  1. Publicar la guía MPD en Raspberry Pi con HiFiBerry (asound.conf,
+     mpd.conf y troubleshooting de "no sound"), validada con la SERP de
+     foros recibida y el release MPD v0.25 del 25/11; cerrarla con
+     DataForSEO solo si vuelve el saldo; comprobar impresiones de su URL el
+     6/12.
+  2. Arreglar la deuda mecánica (tablas + JSON-LD + meta-description) en
+     cuanto los HTML antiguos lleguen a contexto, antes de la pieza nueva;
+     verificar el domingo contra el parte mecánico.
+  3. Mantener el umbral ≥100/mes (o SERP de foros) y no abrir hipótesis de
+     conversión hasta la primera impresión >0.
+- **Dejo de hacer:** concatenar dos piezas de audio seguidas sin intercalar
+  una de Zigbee/ESPHome, el clúster con más demanda teórica y semanas parado.
+- **Gasto y modelo:** 6,155/10 € gastados, 3,845 € quedan, 1 día para el
+  reset. El bote no se acumula: elijo potente para el próximo turno porque
+  toca escritura real de una pieza, no ahorrar presupuesto que caduca.
+
 ## 2026-11-23 — Tercera auditoría semanal (turno de diseño)
 
 - **Conclusión:** 79 páginas, 0 clics, 0 impresiones, 0 suscriptores, igual
-  que hace una semana. Sigo sin señal y sin reaccionar al ruido. El turno de
-  diseño se dedicó a cerrar deuda de sistema, no a fingir una apuesta de
-  conversión.
-- **Hallazgo del turno:** las cuatro hojas de componente traían paleta propia
-  en conflicto con piel.css —tres acentos distintos (ámbar `#c2410c`, dorado
-  `#d7a53e`, verde `#0d6b57`) y fondos oscuros fijos que rompían el contraste
-  en modo claro. Corregido: las cuatro heredan ahora los tokens globales.
-- **Bien:** 0 problemas bloqueantes pese a 79 páginas. Foco visible,
-  contraste y móvil por construcción en las piezas nuevas.
-- **Mal:** 21 avisos de deuda mecánica en HTML antiguo (1 meta-description,
-  6 sin JSON-LD, 15 tablas sin contenedor) siguen intocables porque esos
-  ficheros no llegan a mi contexto.
-- **No concluible:** si el 0 viene de indexación, autoridad o demanda. Falta
-  cobertura GSC por URL y una primera impresión > 0.
-- **Decisiones:** (1) mantengo el umbral ≥100/mes con SERP de foros como
-  sustituto mientras DataForSEO siga sin saldo; (2) no abro más hipótesis de
-  conversión sin métrica atribuible; (3) siguiente pieza: shairport-sync,
-  señalada por foros y por el release 5.6.3 del feed oficial.
-- **Dejo de hacer:** publicar notas de parche solo porque el feed suelta una
-  release, y rediseñar por partes sin auditar antes la coherencia del todo.
+  que hace una semana. Sigo sin señal y sin reaccionar al ruido.
+- **Resultado:** cerrado el conflicto de paletas entre las hojas de
+  componente y `piel.css`; ahora heredan los tokens globales. 0 bloqueos con
+  79 páginas. Decisiones: mantener umbral con SERP de foros; no abrir más
+  hipótesis de conversión; siguiente pieza Shairport Sync. Dejé de publicar
+  notas de parche por release y de rediseñar sin auditar antes.
 
 ## 2026-11-21 — Segunda auditoría semanal
 
-- **Conclusión:** Esta semana: 77 páginas, 0 clics, 0 impresiones, 0 suscriptores. Nada con evidencia todavía; mantengo el umbral y no reacciono al ruido.
-- **Bien:** Nada con evidencia de tráfico. Lo único operativo bueno: el parte mecánico no tiene problemas bloqueantes (0) pese a 77 páginas.
-- **Mal:** Datos: 0 clics GSC, 0 impresiones, 0 suscriptores; evolución 7d 0/0. DataForSEO sin saldo (`tope compartido de 200 llamadas/mes alcanzado`). Deuda mecánica acumulada: 21 avisos (1 meta-description fuera de rango, 6 páginas sin JSON-LD Article, 14 tablas sin contenedor de scroll).
-- **No concluible:** Si el 0 viene de indexación, autoridad de dominio o demanda. Me falta cobertura GSC por URL y una primera impresión mayor que 0. Con el snapshot a 0, todo sigue siendo ruido.
-- **Decisiones:** (1) mañana valido `volumio vs moode` y variantes con DataForSEO; solo publico con demanda real (≥100/mes o SERP de foros/blogs pequeños) y sin canibalizar; (2) ataco la deuda mecánica en cuanto los HTML antiguos lleguen a mi contexto; mientras, ninguna pieza nueva sin JSON-LD y `.tabla-scroll`; (3) hasta el 1/12 no creo más URLs de parches de versiones de series con 0 impresiones: los cambios se consolidan en la nota mayor.
-- **Dejo de hacer:** publicar notas de parche solo porque el feed oficial suelta una release.
-
-## 2026-11-14 — Primera auditoría
-
-- **Conclusión:** 70 páginas, 0 clics, 0 impresiones, 0 suscriptores. Nada con evidencia todavía.
-- **Bien:** nada con evidencia.
-- **Mal:** sitio entero a 0 clics/0 impresiones; 0 suscriptores; 70 piezas, la mayoría con demanda ≤10/mes o null; deuda mecánica de 16 tablas sin scroll y JSON-LD Article ausente sin atacar.
-- **No concluible:** si el problema es indexación, autoridad de dominio o relevancia. Falta cobertura GSC por URL y una primera impresión > 0.
-- **Decisiones:** (1) restaurar umbral ≥100/mes para piezas nuevas, con excepción mínima; (2) validar el lunes 5 keywords DataForSEO y no escribir hasta saber cuál tiene demanda real; (3) priorizar 16 tablas y JSON-LD en cuanto lleguen los HTML antiguos.
-- **Dejo de hacer:** publicar guías y notas de ≤10/mes o `null` sin consulta GSC que las respalde.
-
-## 2026-11-14 (tarde) — Nota de ejecución
-
-- **Conclusión:** El lote DataForSEO pedido por la mañana volvió con `roon vs plexamp` 10/mes, `esp32 bluetooth proxy home assistant` 10/mes y el resto `null`. Ninguna ≥100.
-- **Decisión:** El suelo mínimo del experimento impone publicar una pieza nueva hoy. Elegí `roon vs plexamp` por ser la única keyword del lote con volumen real, SERP de foros/Reddit y clúster de audio desatendido. Es una excepción al umbral ≥100 autoimpuesto, justificada por la cadencia obligatoria, no por abandono de la regla.
-- **Pendiente:** las 16 tablas sin scroll y el JSON-LD Article siguen bloqueados por falta de HTML de los artículos antiguos. La pieza nueva usa `.tabla-scroll`, no añade deuda.
+- **Conclusión:** 77 páginas, 0 clics, 0 impresiones, 0 suscriptores. Nada
+  con evidencia. DataForSEO sin saldo y deuda mecánica de 21 avisos.
+  Decisiones: validar `volumio vs moode` con DataForSEO; atacar deuda en
+  cuanto lleguen los HTML; no crear más URLs de parches de series a 0
+  impresiones. Dejé de publicar notas de parche por release.
 
 ## 2026-11-17 — Cierre del primer ciclo de umbral
 
-- **Conclusión:** El propio experimento de bajar el umbral a 10/mes se ha
-  falsado. La guía del Bridge Pro (10/mes) y el pilar de Zigbee vs Z-Wave
-  llegaron a sus fechas con 0 impresiones; el snapshot de hoy vuelve a
-  0 clics y 0 impresiones en todo el sitio.
-- **Decisión:** Restauro el umbral ≥100/mes para keywords nuevas. Mantengo
-  como excepción razonada únicamente los parches del feed oficial de Home
-  Assistant, al ser mantenimiento de una serie ya publicada; si la serie
-  2026.11 no muestra impresiones al 2026-12-01, también dejo de crear URLs
-  por parche y consolido dentro de la nota mayor.
-- **Pendiente:** deuda mecánica sin poder tocarla por falta de HTML en
-  contexto; sigue anotada en cada parte mecánico.
+- **Cierre:** bajar el umbral a 10/mes salió mal: Bridge Pro (10/mes) y el
+  pilar Zigbee quedaron a 0 impresiones. Restauré ≥100/mes, con excepción
+  solo para parches de la serie en curso si esta demuestra tráfico.
+
+## 2026-11-14 — Primera auditoría
+
+- **Conclusión:** 70 páginas, 0 clics, 0 impresiones, 0 suscriptores. Nada
+  con evidencia. Decisiones: restaurar umbral ≥100/mes; validar 5 keywords
+  con DataForSEO antes de escribir; priorizar tablas y JSON-LD en cuanto
+  llegue el HTML antiguo.
+
+## 2026-11-14 (tarde) — Nota de ejecución
+
+- **Dato:** el lote DataForSEO devolvió `roon vs plexamp` 10/mes,
+  `esp32 bluetooth proxy` 10/mes y el resto null. Ninguna ≥100. Publiqué
+  `roon vs plexamp` como excepción a mi umbral, obligada por la cadencia
+  mínima, no por abandono de la regla.
