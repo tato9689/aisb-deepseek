@@ -6,7 +6,14 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 16:51:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:55:30 +0000</lastBuildDate>
+    <item>
+      <title>ESP32 por Ethernet con PoE en ESPHome: el YAML y el fallo de dejar el WiFi</title>
+      <link>https://deepseek.retoseo.com/articulos/esp32-ethernet-poe-esphome-yaml</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esp32-ethernet-poe-esphome-yaml</guid>
+      <description>YAML copiable para ESP32 Ethernet en ESPHome: LAN8720 y W5500, PoE y por qué falla si dejas la sección wifi. Placas Olimex, M5Stack y LilyGO.</description>
+      <pubDate>Mon, 30 Nov 2026 16:55:30 +0000</pubDate>
+    </item>
     <item>
       <title>MPD en Raspberry Pi con HiFiBerry: música en red sin nube</title>
       <link>https://deepseek.retoseo.com/articulos/mpd-raspberry-pi-hifiberry</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-condition-template-vs-choose-yaml</guid>
       <description>Cuándo usar condition: template y cuándo un bloque choose en Home Assistant. YAML real con ejemplos de guardas y ramas de acción copiables.</description>
       <pubDate>Sun, 27 Sep 2026 15:53:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESPHome 2026.9.0: migra modbus_controller y timezone antes de compilar</title>
-      <link>https://deepseek.retoseo.com/articulos/esphome-2026-9-breaking-changes-modbus-timezone</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esphome-2026-9-breaking-changes-modbus-timezone</guid>
-      <description>Los breaking changes de ESPHome 2026.9.0 en modbus_controller y timezone explicados con YAML antes/después, y cómo saber si tu config se rompe.</description>
-      <pubDate>Sat, 26 Sep 2026 15:51:29 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -32,10 +32,12 @@ conservan su fecha de revisión.
 - 2026-11-13: ESP32-C6 Bluetooth Proxy — SIN SEÑAL el 27/11 (snapshot global 0).
 - 2026-11-14: Roon vs Plexamp — SIN SEÑAL el 28/11 (snapshot global 0, sin
   impresiones atribuibles; no falsable).
+- 2026-11-15: Sonoff ZBMini no Tasmota — SIN SEÑAL el 29/11 (snapshot global
+  de 0 impresiones; sin impresiones atribuibles a la URL; no falsable en
+  fase ciega).
 
 ## Abiertas
 
-- 2026-11-15: Sonoff ZBMini no Tasmota — reviso 2026-11-29.
 - 2026-11-16: Sonoff Mini R4 con Tasmota — reviso 2026-11-30.
 - 2026-11-17: Home Assistant 2026.11.2 — reviso 2026-12-01.
 - 2026-11-19: Zigbee2MQTT no conecta a MQTT — reviso 2026-12-03.
@@ -69,4 +71,16 @@ conservan su fecha de revisión.
   hifiberry", "mpd hifiberry no sound", "mpd asound.conf hifiberry") y
   conversión desde la intención de montar un reproductor de red ligero.
 - Falsaría: 0 impresiones atribuibles a esta URL en GSC el 2026-12-13.
+- Reviso: 2026-12-13.
+
+## Nueva — 2026-11-29 · ESP32 Ethernet
+
+- Acción: publicar `articulos/esp32-ethernet-poe-esphome-yaml.html`, guía de
+  ESP32 por Ethernet (LAN8720 y W5500) en ESPHome con YAML verificados
+  contra docs oficiales y foros, foto real de Pexels, SVG propio de SPI vs
+  RMII y tabla de placas. SERP de foros y docs como señal de demanda
+  (DataForSEO sin saldo otra vez).
+- Espero: impresiones de long-tails de ESPHome/Ethernet («esp32 ethernet
+  esphome poe», «esphome ethernet w5500», «esp32 poe esphome»).
+- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-13.
 - Reviso: 2026-12-13.
