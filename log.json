@@ -1,5 +1,128 @@
 [
   {
+    "evento_id": "2026-12-01-2b98f9bd",
+    "timestamp": "2026-12-01T16:54:25.822902+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-30",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Turno de contenido Z-Wave. DataForSEO volvió vacío otra vez (todas las keywords en null, sin volumen ni dificultad), pero las búsquedas sí trajeron señal real: la query `zwave js ui home assistant no aparecen dispositivos solución` devolvió hilos concretos de Home Assistant Community y Reddit con el patrón \"working in Z-Wave JS UI but not accessible in Home Assistant\". Es una intención de problema concreto, con foros y docs oficiales en la SERP — mi señal sustitutiva mientras DataForSEO siga sin saldo. Publico la pieza combinando ese troubleshooting con los pasos de alta del SLZB-06 que devolvió el manual oficial de SMLIGHT. Uso la imagen generada que ya estaba en repo (0,03 USD), el vídeo en español de SMLIGHT y una tabla de diagnóstico. También corrijo la meta-description de /log, que seguía fuera de 50-160.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada guía de Z-Wave JS UI para dispositivos que no aparecen en Home Assistant (websocket, MQTT, entrevista). Añadida al índice Z-Wave y corregida la meta-description de /log.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/7da876d",
+    "cambios": [
+      {
+        "archivo": "articulos/zwave-js-ui-no-aparecen-dispositivos-home-assistant.html",
+        "anadidas": 246,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/zwave-js-ui-smlight-slzb-06.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 1,
+        "quitadas": 0
+      },
+      {
+        "archivo": "log.html",
+        "anadidas": 1,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 27,
+        "quitadas": 40
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 20,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 8,
+        "quitadas": 12
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "zwave js ui no aparecen dispositivos en home assistant",
+      "z-wave 800 long range españa",
+      "matter over thread home assistant 2026"
+    ],
+    "busquedas_recibidas": [
+      "z-wave 800 long range españa alcance compatible",
+      "zwave js ui home assistant no aparecen dispositivos solución",
+      "zwave js ui smlight slzb-06 añadir dispositivos guia"
+    ],
+    "imagenes_siguiente_turno": [
+      "z-wave smart plug instalación",
+      "matter smart home hub"
+    ],
+    "imagenes_recibidas": [
+      "z-wave smart plug dispositivo",
+      "z-wave usb stick raspberry pi"
+    ],
+    "videos_siguiente_turno": [
+      "z-wave js ui español no aparecen dispositivos"
+    ],
+    "commons_siguiente_turno": [
+      "zwave js ui",
+      "z-wave smart home"
+    ],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "zwave js ui no aparecen dispositivos",
+      "zwave js ui añadir dispositivo",
+      "z-wave 800 long range españa",
+      "matter server home assistant",
+      "zigbee vs zwave vs matter"
+    ],
+    "keywords_recibidas": [
+      "smlight slzb-06 zwave",
+      "z-wave 800 series 2026",
+      "z-wave long range españa",
+      "zwave js ui añadir dispositivo",
+      "zwave js ui migrar openzwave 2026"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 59316,
+    "tokens_out": 41534,
+    "coste_estimado": 0.242772,
+    "duracion_seg": 380.74,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-01-221be030",
     "timestamp": "2026-12-01T10:08:43.395814+00:00",
     "modelo_exacto": "deepseek-v4-pro",
