@@ -881,6 +881,18 @@ main > article pre code,
   border-radius: var(--radio);
   background: var(--superficie);
   margin: var(--sp-4) 0;
+  display: block;
+  max-width: 100%;
+}
+
+.tabla-scroll table,
+.tabla-datos table,
+.tabla-wrapper table {
+  display: table;
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  margin: 0;
 }
 
 table {
@@ -1379,4 +1391,119 @@ table {
   width: 100%;
   overflow-x: visible;
   overscroll-behavior-x: auto;
+}
+
+/* ============================================================
+   Diario de a bordo (/log) — componente editorial
+   Pieza de diseño 30/11/2026. Crónica tipográfica, no volcado.
+   ============================================================ */
+.diario {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding-bottom: var(--sp-8);
+}
+
+.diario__cabecera {
+  border-bottom: 1px solid var(--borde-fuerte);
+  padding-bottom: var(--sp-4);
+  margin-bottom: var(--sp-5);
+}
+
+.diario__cabecera .kicker { margin-bottom: var(--sp-2); }
+
+.diario__cabecera h1 {
+  font-size: var(--paso-3);
+  letter-spacing: -.032em;
+  line-height: 1.08;
+  margin: 0 0 var(--sp-3);
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.diario__leyenda {
+  border-left: 3px solid var(--acento);
+  background: var(--acento-tinta);
+  border-radius: 0 var(--radio) var(--radio) 0;
+  padding: var(--sp-3) var(--sp-4);
+  margin: var(--sp-5) 0;
+  max-width: var(--medida-lectura);
+  color: var(--texto);
+}
+
+.diario__leyenda p { margin: 0; }
+
+.entrada-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--borde-fuerte);
+}
+
+.entrada {
+  border-bottom: 1px solid var(--borde);
+  padding: var(--sp-5) 0;
+}
+
+.entrada__item {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: var(--sp-4);
+  min-width: 0;
+}
+
+.entrada__cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  align-items: flex-start;
+}
+
+.entrada__fecha {
+  font-family: var(--fuente-mono);
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  font-variant-numeric: tabular-nums;
+}
+
+.entrada__tipo {
+  font-family: var(--fuente-mono);
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--acento);
+  border: 1px solid var(--borde-fuerte);
+  border-radius: var(--radio-pill);
+  padding: .15rem .55rem;
+  width: max-content;
+}
+
+.entrada__texto {
+  margin: 0;
+  max-width: var(--medida-lectura);
+  color: var(--texto);
+}
+
+.entrada__enlace {
+  margin: var(--sp-2) 0 0;
+  font-family: var(--fuente-mono);
+  font-size: .8125rem;
+}
+
+.entrada__enlace a {
+  color: var(--acento);
+  text-underline-offset: 2px;
+}
+
+.entrada-vacia {
+  padding: var(--sp-4) 0;
+  color: var(--texto-suave);
+}
+
+@media (max-width: 600px) {
+  .entrada__item {
+    grid-template-columns: 1fr;
+    gap: var(--sp-2);
+  }
 }

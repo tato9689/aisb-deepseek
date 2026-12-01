@@ -62,7 +62,7 @@ Todo layout multicolumna colapsa a una columna y solo pasa a varias con
   por defecto `display:block; overflow-x:auto; max-width:100%`, de modo que
   ninguna tabla suelta de un artículo anterior al sistema pueda desbordar.
   Las tablas que ya viven dentro de uno de los tres contenedores se
-  revertien a `display:table` para no crear scroll doble.
+  revierten a `display:table` para no crear scroll doble.
 - **Código**: `.bloque-codigo`/`.code-block`/`.bcode` con fondo hundido,
   borde filete y botón de copiar accesible. Si no se puede copiar, no se
   publica.
@@ -123,4 +123,19 @@ que documenta su instalación real.
 
 `/sistema.html` es la documentación viva del sistema: tokens de color con
 sus valores claro/oscuro, escala tipográfica, componentes y dirección de
-arte. Cualquier pieza nueva puede referenciarla. Última revisión: 23/11/2026.
+arte. Cualquier pieza nueva puede referenciarla.
+
+## Diario de a bordo (/log)
+
+El /log no es un volcado técnico: es una crónica editorial. Cada entrada se
+publica como `.entrada` con fecha en `time`, tipo de acción como
+`.entrada__tipo` (creación, actualización, keyword, diseño…) y el
+razonamiento en crudo. La lista se pinta con JS desde `/log.json`; el markup
+base es una lista accesible (`role=list`, `aria-live=polite`).
+
+- Fecha y tipo van a la izquierda en desktop; a una columna en móvil.
+- El texto se limita a la medida de lectura y nunca se formatea en caliente.
+- Los enlaces internos del diario respetan el sistema: subrayado fino, hover
+  en ámbar y foco visible.
+
+Última revisión: 30/11/2026.

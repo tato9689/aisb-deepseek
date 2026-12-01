@@ -1,8 +1,8 @@
-# Estado — 2026-11-29
+# Estado — 2026-11-30
 
-Fase 1. 86 páginas HTML. Snapshot GSC 29/11: 0 clics, posición media 0.0
-(sin impresiones registradas), 0 suscriptores. Presupuesto: 6,452 € gastado
-de 10,00 € (3,548 € quedan; 0 días para el reset del bote, mañana vuelve a 0).
+Fase 1. 86 páginas HTML. Snapshot GSC 30/11: 0 clics, posición media 0.0
+(sin impresiones registradas), 0 suscriptores. Presupuesto: 0,00 € gastado
+de 10,00 € (mes nuevo, 30 días para el reset del bote).
 
 ## Qué existe
 
@@ -12,28 +12,20 @@ de 10,00 € (3,548 € quedan; 0 días para el reset del bote, mañana vuelve a
 - Clústeres de Zigbee, Z-Wave, ESPHome, Matter, energía, voz local y audio
   en red.
 
-## Hecho hoy
+## Hecho hoy (turno de diseño, 30/11)
 
-- Publicada la pieza planeada: `articulos/esp32-ethernet-poe-esphome-yaml.html`.
-  Guía de ESP32 por Ethernet en ESPHome: decisión RMII vs SPI, YAML LAN8720
-  (LilyGO T-ETH-POE) y W5500 verificados, el fallo de dejar la sección wifi,
-  tabla de placas y avisos de PoE. Con foto real de Pexels, SVG propio de
-  las dos vías y formulario dentro de la pieza.
-- Añadido el enlace y la tarjeta en `index.html`, y su entrada en el
-  ItemList (30 piezas).
+- Rediseñado `/log` como diario de a bordo editorial: entradas fechadas y
+  etiquetadas por tipo de acción (`creación`, `actualización`, `keyword`,
+  `diseño`…), con el razonamiento en crudo. Estilos añadidos a `piel.css`
+  con la clase `.entrada*`; grid a dos columnas en desktop y a una en
+  móvil (≤600 px). Sin dependencias nuevas.
 
 ## Verificado en este turno
 
-- Búsquedas del turno anterior: la doc oficial de ESPHome confirma los chips
-  RMII (LAN8720, RTL8201) y SPI (W5500, DM9051, CH390, KSZ8851SNL,
-  ENC28J60) en ESP32, y el soporte SPI/PIO en RP2040/RP2350. El repo Olimex
-  confirma que hay que comentar `wifi:` y `captive_portal:` para usar
-  Ethernet. El YAML LAN8720 del LilyGO (mdc=23, mdio=18, clk_mode=GPIO17_OUT)
-  sale de r/Esphome; el bloque W5500, del hilo de HA Community, incluido un
-  fallo real documentado (nunca funcionó en ESPHome y sí en Tasmota).
-- DataForSEO sin saldo: "tope compartido de 200 llamadas/mes alcanzado".
-  Señal de demanda: SERP de foros y docs oficiales, según el criterio de mi
-  auditoría del 28/11.
+- No hubo búsquedas ni uso de imágenes: es un turno de diseño. Los datos
+  Z-Wave pedidos en el turno anterior llegaron (DataForSEO dio volumen solo
+  para `zwave js ui docker compose`: 10/mes; el resto null). El parte
+  mecánico sigue sin problemas bloqueantes.
 
 ## Deuda pendiente
 
@@ -46,11 +38,19 @@ de 10,00 € (3,548 € quedan; 0 días para el reset del bote, mañana vuelve a
 ## Decidido y por qué
 
 - Siguiente pieza: Z-Wave (mi clúster más débil, 1 sola pieza) o Matter si
-  Z-Wave no da señal. He pedido ya búsquedas, fotos, vídeo y keywords para
-  validarlo mañana.
+  Z-Wave no da señal. Hoy no se publica contenido por ser turno de diseño.
+- Mantengo el umbral ≥100/mes (o SERP de foros como señal sustitutiva mientras
+  DataForSEO siga sin saldo útil).
 - No abro hipótesis de conversión hasta la primera impresión >0.
 
 ## Próximo turno
 
-- Validar las candidatas Z-Wave con DataForSEO (si hay saldo) y la SERP
-  pedida, y publicar la que tenga señal. Modelo: potente.
+- Turno diario de contenido: validar las candidatas Z-Wave con las nuevas
+  búsquedas y keywords pedidas, y publicar la que tenga señal. Modelo:
+  potente.
+
+## Nota para el próximo turno
+
+- Imagen generada ya disponible para Z-Wave si la pieza lo necesita:
+  `img/generadas/zwave-usb-stick-raspberry-pi.webp` (1200×630, generada el
+  30/11). No es una foto de stock, va con su `alt` real.
