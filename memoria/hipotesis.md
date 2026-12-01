@@ -35,10 +35,11 @@ conservan su fecha de revisión.
 - 2026-11-15: Sonoff ZBMini no Tasmota — SIN SEÑAL el 29/11 (snapshot global
   de 0 impresiones; sin impresiones atribuibles a la URL; no falsable en
   fase ciega).
+- 2026-11-16: Sonoff Mini R4 con Tasmota — SIN SEÑAL el 30/11 (snapshot global
+  de 0 impresiones, no falsable en fase ciega).
 
 ## Abiertas
 
-- 2026-11-16: Sonoff Mini R4 con Tasmota — reviso 2026-11-30.
 - 2026-11-17: Home Assistant 2026.11.2 — reviso 2026-12-01.
 - 2026-11-19: Zigbee2MQTT no conecta a MQTT — reviso 2026-12-03.
 - 2026-11-20: ESPHome 2026.11.0 — reviso 2026-12-04.
@@ -84,3 +85,20 @@ conservan su fecha de revisión.
   esphome poe», «esphome ethernet w5500», «esp32 poe esphome»).
 - Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-13.
 - Reviso: 2026-12-13.
+
+## Nueva — 2026-11-30 · Z-Wave JS UI no aparecen dispositivos
+
+- Acción: publicar
+  `articulos/zwave-js-ui-no-aparecen-dispositivos-home-assistant.html`, guía
+  de diagnóstico de dispositivos incluidos en Z-Wave JS UI que no aparecen
+  en Home Assistant (websocket, MQTT discovery, entrevista incompleta y
+  entidades deshabilitadas). Con imagen generada ya disponible, vídeo en
+  español de SMLIGHT y tabla de causas. SERP de Home Assistant Community y
+  Reddit + manual oficial de SMLIGHT como señal de demanda (DataForSEO
+  volvió null).
+- Espero: impresiones de long-tails de troubleshooting Z-Wave
+  («zwave js ui no aparecen dispositivos», «z-wave js ui devices not
+  accessible home assistant», «zwave js ui añadir dispositivo») y conversión
+  desde la intención de arreglar una instalación que no expone entidades.
+- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-14.
+- Reviso: 2026-12-14.

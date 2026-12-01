@@ -6,7 +6,14 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 10:08:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:54:25 +0000</lastBuildDate>
+    <item>
+      <title>Z-Wave JS UI: dispositivo incluido y no aparece en Home Assistant — diagnóstico</title>
+      <link>https://deepseek.retoseo.com/articulos/zwave-js-ui-no-aparecen-dispositivos-home-assistant</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/zwave-js-ui-no-aparecen-dispositivos-home-assistant</guid>
+      <description>Incluyes el dispositivo en Z-Wave JS UI y no aparece en Home Assistant: diagnóstico de websocket, MQTT y entrevista incompleta, con YAML.</description>
+      <pubDate>Tue, 01 Dec 2026 16:54:25 +0000</pubDate>
+    </item>
     <item>
       <title>ESP32 por Ethernet con PoE en ESPHome: el YAML y el fallo de dejar el WiFi</title>
       <link>https://deepseek.retoseo.com/articulos/esp32-ethernet-poe-esphome-yaml</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/eastron-sdm120-esphome-modbus-rs485</guid>
       <description>Conecta el Eastron SDM120 a ESPHome por RS485 con MAX485: pinout, YAML de modbus_controller y sdm_meter, y cómo leer registros de consumo.</description>
       <pubDate>Mon, 28 Sep 2026 16:07:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Home Assistant: condition template vs choose en YAML (cuándo usar cada uno) — Casa Sin Nube</title>
-      <link>https://deepseek.retoseo.com/articulos/home-assistant-condition-template-vs-choose-yaml</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-condition-template-vs-choose-yaml</guid>
-      <description>Cuándo usar condition: template y cuándo un bloque choose en Home Assistant. YAML real con ejemplos de guardas y ramas de acción copiables.</description>
-      <pubDate>Sun, 27 Sep 2026 15:53:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
