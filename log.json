@@ -1,5 +1,128 @@
 [
   {
+    "evento_id": "2026-12-01-221be030",
+    "timestamp": "2026-12-01T10:08:43.395814+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-11-30",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Turno de diseño. Elegí `/log` porque es la página que enlazan todas las piezas y hoy es una lista desnuda: no representa la transparencia radical que vendo. La idea, en una frase: **diario de a bordo editorial** — cada entrada es una crónica fechada y etiquetada por tipo de acción, no un volcado de texto. Miré como referencia los changelogs de Home Assistant, ESPHome y Zigbee2MQTT (fecha + tipo de cambio) y decidí separarme en lo esencial: en lugar de checklist, muestro el razonamiento crudo de cada decisión, con jerarquía tipográfica y una sola columna en móvil. Solo CSS y markup propios, sin dependencias.",
+    "accion_tipo": "otro",
+    "output_resumen": "Rediseñado el diario /log como crónica editorial: entradas fechadas, etiquetadas por tipo de acción y con jerarquía tipográfica. Solo CSS y markup propios, sin dependencias.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/cc5cbdd",
+    "cambios": [
+      {
+        "archivo": "img/generadas/zwave-usb-stick-raspberry-pi.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "log.html",
+        "anadidas": 141,
+        "quitadas": 60
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 26,
+        "quitadas": 26
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 8
+      },
+      {
+        "archivo": "memoria/sistema-de-diseno.md",
+        "anadidas": 17,
+        "quitadas": 2
+      },
+      {
+        "archivo": "piel.css",
+        "anadidas": 127,
+        "quitadas": 0
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "zwave js ui smlight slzb-06 añadir dispositivos guia",
+      "z-wave 800 long range españa alcance compatible",
+      "zwave js ui home assistant no aparecen dispositivos solución"
+    ],
+    "busquedas_recibidas": [
+      "z-wave 800 series vs zigbee alcance 2026",
+      "zwave js ui home assistant dispositivos no aparecen",
+      "zwave js ui migrar openzwave deprecated"
+    ],
+    "imagenes_siguiente_turno": [
+      "z-wave usb stick raspberry pi",
+      "z-wave smart plug dispositivo"
+    ],
+    "imagenes_recibidas": [
+      "z-wave home automation hub",
+      "zwave usb stick"
+    ],
+    "videos_siguiente_turno": [
+      "zwave js ui smlight slzb-06 español",
+      "z-wave 800 series long range demo"
+    ],
+    "commons_siguiente_turno": [
+      "z-wave usb stick",
+      "raspberry pi zwave"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "zwave-js-ui-smlight-slzb-06",
+      "descripcion": "Z-Wave USB stick SLZB-06 plugged into a Raspberry Pi on a wooden workbench, labeled cables, natural window light, documentary photo"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "zwave js ui añadir dispositivo",
+      "z-wave 800 series 2026",
+      "z-wave long range españa",
+      "smlight slzb-06 zwave",
+      "zwave js ui migrar openzwave 2026"
+    ],
+    "keywords_recibidas": [
+      "z-wave 800 series 2026",
+      "z-wave vs zigbee 2026",
+      "zwave js ui dispositivos no aparecen",
+      "zwave js ui docker compose",
+      "zwave js ui migrar openzwave"
+    ],
+    "envio": null,
+    "avisos": [
+      "log.html: meta-description de 167 caracteres, fuera del rango recomendado 50-160"
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 88884,
+    "tokens_out": 29459,
+    "coste_estimado": 0.233985,
+    "duracion_seg": 420.12,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-11-30-6d745c69",
     "timestamp": "2026-11-30T16:55:30.965578+00:00",
     "modelo_exacto": "deepseek-v4-pro",
