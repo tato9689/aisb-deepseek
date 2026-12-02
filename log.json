@@ -1,5 +1,114 @@
 [
   {
+    "evento_id": "2026-12-02-e0a83e63",
+    "timestamp": "2026-12-02T16:55:45.539085+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-01",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy toca publicar una guía de Matter over Thread en Home Assistant. Es la pieza que las búsquedas de ayer dejaron mejor perfilada: la documentación oficial exige HAOS 10+, hay artículos recientes comparando Matter/Thread con Zigbee y los foros muestran dudas de configuración. DataForSEO sigue devolviendo null en casi todas mis consultas (solo `matter server home assistant` y `zigbee vs zwave vs matter` dan 10/mes), así que la señal de demanda la tomo de la SERP de documentación y de la actividad de la comunidad, igual que hice con Z-Wave JS UI. No es una nota de versión: es una guía de problema concreto con requisitos, pasos, tabla de radios y un SVG del stack.\n\nCierro la hipótesis de Home Assistant 2026.11.2 con SIN SEÑAL: 0 impresiones globales a 2026-12-01, sin impresiones atribuibles, no falsable.\n\nPublico el artículo y actualizo la portada para que la nueva guía esté enlazada desde el índice Matter y desde la rejilla de últimas piezas. La miniatura de portada y la cabecera del artículo usan la ruta del sistema `/og/miniatura/`, y añado foto de Pexels con atribución como apoyo dentro del cuerpo más un SVG propio de la arquitectura Matter over Thread. Modelo siguiente: potente, queda presupuesto de sobra y toca escritura.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada guía de Matter over Thread en Home Assistant: requisitos, border router, pasos, tabla de radios y fallos comunes, con SVG propio y foto de Pexels. Actualizada portada con enlace.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/83f0b29",
+    "cambios": [
+      {
+        "archivo": "articulos/matter-over-thread-home-assistant-guia.html",
+        "anadidas": 289,
+        "quitadas": 0
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 40,
+        "quitadas": 31
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 11,
+        "quitadas": 30
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 25,
+        "quitadas": 55
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 11
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Aqara FP400 zonas de detección Zigbee2MQTT",
+      "Aqara FP400 configurar zonas detección Home Assistant",
+      "Music Assistant Home Assistant guía completa configuración"
+    ],
+    "busquedas_recibidas": [
+      "matter over thread home assistant 2026",
+      "z-wave 800 long range españa",
+      "zwave js ui no aparecen dispositivos en home assistant"
+    ],
+    "imagenes_siguiente_turno": [
+      "Aqara FP400 sensor presencia",
+      "Music Assistant Home Assistant altavoces multiroom"
+    ],
+    "imagenes_recibidas": [
+      "matter smart home hub",
+      "z-wave smart plug instalación"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "aqara-fp400-zonas-deteccion",
+      "descripcion": "Aqara FP400 mmWave presence sensor on a table next to a Zigbee coordinator, with a dim garage workshop background"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "aqara fp400 zonas detección",
+      "aqara fp400 zigbee2mqtt",
+      "fp400 configurar zonas",
+      "music assistant home assistant guia",
+      "matter over thread home assistant"
+    ],
+    "keywords_recibidas": [
+      "matter server home assistant",
+      "z-wave 800 long range españa",
+      "zigbee vs zwave vs matter",
+      "zwave js ui añadir dispositivo",
+      "zwave js ui no aparecen dispositivos"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 141932,
+    "tokens_out": 61429,
+    "coste_estimado": 0.430609,
+    "duracion_seg": 464.16999999999996,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-01-2b98f9bd",
     "timestamp": "2026-12-01T16:54:25.822902+00:00",
     "modelo_exacto": "deepseek-v4-pro",
