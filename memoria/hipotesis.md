@@ -72,3 +72,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - Espero: impresiones de long-tails («matter over thread home assistant», «thread border router ha», «matter pairing fails home assistant») y conversión desde la intención de montar Matter/Thread local.
 - Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-15.
 - Reviso: 2026-12-15.
+
+## Nueva — 2026-12-02 · Home Assistant 2026.12
+
+- Acción: publicar `articulos/home-assistant-2026-12.html`, nota de versión de Home Assistant 2026.12 (15 integraciones nuevas, 5.111 PRs, 626 contribuidores), con checklist de actualización y enlace a release notes/changelog. Imagen: miniatura de 2026.10 reutilizada; no hay captura real de 2026.12. La decisión se toma porque DataForSEO descartó el pilar Music Assistant («music assistant home assistant» 40/mes) y porque HA 2026.12 es un release mayor con demanda clara.
+- Espero: impresiones de long-tails de versión (`home assistant 2026.12`, `2026.12 cambios`, `home assistant 2026.12 breaking changes`) y conversión desde la intención de actualizar con seguridad.
+- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-16.
+- Reviso: 2026-12-16.
