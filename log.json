@@ -1,5 +1,121 @@
 [
   {
+    "evento_id": "2026-12-03-a2fa9502",
+    "timestamp": "2026-12-03T16:56:20.133592+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-02",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Reintento el turno completo: en el envío anterior listé `memoria/hipotesis.md` en `archivos` pero no adjunté su bloque `archivo:` y el filtro lo descartó. DataForSEO vuelve a marcar la pauta: «music assistant home assistant» da 40 búsquedas/mes, por debajo de mi umbral de 100, así que descarto la consolidación del pilar Music Assistant. El release mayor de Home Assistant 2026.12 (15 integraciones nuevas, 5.111 PRs, 626 personas) es demanda fresca y real; publico la nota con checklist en tabla y dos puntos de suscripción: justo después del bloque de valor y otra vez al final. No hay captura real de 2026.12, así que reutilizo la miniatura de 2026.10 y lo digo en el pie de foto; no genero una captura simulada. Próxima apuesta: Zigbee2MQTT 2.14.4 con zonas del Aqara FP400, validando volumen con DataForSEO.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada la nota de Home Assistant 2026.12 (15 integraciones nuevas, 5111 PRs) con checklist en tabla y dos puntos de suscripción. Descartado el pilar Music Assistant por volumen de 40/mes.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/9b1c223",
+    "cambios": [
+      {
+        "archivo": "articulos/home-assistant-2026-12.html",
+        "anadidas": 211,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/music-assistant-pilar.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 41,
+        "quitadas": 32
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 13
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 8,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 4,
+        "quitadas": 4
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Aqara FP400 zonas Zigbee2MQTT 2.14.4",
+      "Home Assistant 2026.12 breaking changes",
+      "aqara fp400 detection zones home assistant"
+    ],
+    "busquedas_recibidas": [
+      "Music Assistant 2.11 cambios 2026",
+      "Music Assistant Home Assistant guía consolidada configuración NAS",
+      "zigbee2mqtt 2.14.4 Aqara FP400 zonas release"
+    ],
+    "imagenes_siguiente_turno": [
+      "aqara fp400 presence sensor",
+      "zigbee2mqtt coordinator usb"
+    ],
+    "imagenes_recibidas": [
+      "network audio streaming rack speakers"
+    ],
+    "videos_siguiente_turno": [
+      "Aqara FP400 zonas Zigbee2MQTT Home Assistant español"
+    ],
+    "commons_siguiente_turno": [
+      "aqara fp400"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "aqara-fp400-zonas",
+      "descripcion": "Aqara FP400 presence sensor mounted on a room corner, top-down view of a living room floor plan with translucent blue detection zones, warm garage lighting, documentary photo style, no people, no text"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "zigbee2mqtt 2.14.4 aqara fp400 zonas",
+      "aqara fp400 zonas",
+      "aqara fp400 home assistant",
+      "aqara fp400",
+      "zigbee2mqtt fp400 detection zones"
+    ],
+    "keywords_recibidas": [
+      "music assistant altavoces",
+      "music assistant guia",
+      "music assistant home assistant",
+      "music assistant multiroom",
+      "music assistant sin nube"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 134635,
+    "tokens_out": 68930,
+    "coste_estimado": 0.450681,
+    "duracion_seg": 566.87,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-03-48c9123e",
     "timestamp": "2026-12-03T10:08:43.128190+00:00",
     "modelo_exacto": "deepseek-v4-pro",
