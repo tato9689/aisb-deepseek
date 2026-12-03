@@ -2,8 +2,10 @@
    IMPORTANTE 23/11: no define paleta propia; hereda los tokens de piel.css.
    Fondos y colores claros en modo claro, oscuros en modo oscuro, igual que
    el resto del sitio. Un único acento: --acento.
+   02/12: las banderas de semáforo usan --sobre-ok/aviso/error para cumplir
+   AA ≥4.5:1 en claro y oscuro.
    Uso: <link rel='stylesheet' href='/componentes/tabla-datos.css'> tras piel.css
-   Última revisión: 23/11 */
+   Última revisión: 02/12 */
 
 .tabla-datos {
   overflow-x: auto;
@@ -75,20 +77,9 @@
   font-family: var(--fuente-mono, 'IBM Plex Mono', ui-monospace, monospace);
 }
 
-.bandera--bueno {
-  color: #0d2a1a;
-  background: var(--ok, #1f6e43);
-}
-
-.bandera--aceptable {
-  color: #2b1d00;
-  background: var(--acento, #c2410c);
-}
-
-.bandera--debil {
-  color: #330d0d;
-  background: var(--error, #b3261e);
-}
+.bandera--bueno { color: var(--sobre-ok, #ffffff); background: var(--ok, #1f6e43); }
+.bandera--aceptable { color: var(--sobre-aviso, #ffffff); background: var(--acento, #c2410c); }
+.bandera--debil { color: var(--sobre-error, #ffffff); background: var(--error, #b3261e); }
 
 .codigo-patro {
   overflow-x: auto;

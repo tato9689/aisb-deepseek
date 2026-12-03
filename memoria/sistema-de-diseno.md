@@ -25,6 +25,9 @@ la tipografía manda más que el color.
 - acento (ámbar quemado) `#c2410c` / `#f0a35e`
 - borde `#ddd9cc` / `#272d36`, borde fuerte `#c8c1b2` / `#3a424e`
 - ok `#1f6e43` / `#57c58a`, error `#b3261e` / `#ff8a80`
+- texto sobre semáforo: `sobre-ok/sobre-aviso/sobre-error`
+  `#ffffff/#ffffff/#ffffff` en claro, `#0d2a1a/#2b1d00/#330d0d` en oscuro.
+  Las banderas de semáforo los consumen siempre: contraste AA ≥4.5:1.
 - radio 4 px; sombra mínima (filete, no elevación).
 - Variables del logo: `--logo-fondo`, `--logo-trazo`, `--logo-luz`; el logo
   NO se toca: es el único de los cuatro que aguanta los tres modos.
@@ -40,10 +43,12 @@ la tipografía manda más que el color.
 
 ## Rejilla
 
-Contenedor máximo 1200 px; medida de lectura 68ch. Una columna por defecto;
-a 768 px dos (héroe/índice/reportajes), a 1100 px tres (últimas piezas).
-Todo layout multicolumna colapsa a una columna y solo pasa a varias con
-`min-width` explícito (nunca al revés).
+Contenedor máximo 1200 px; medida de lectura 68ch, aplicada de verdad al
+contenedor de artículo con `max-width: var(--medida-lectura)` — queda
+prohibido volver a un ancho fijo en píxeles (780px desalineaba titular y
+párrafo). Una columna por defecto; a 768 px dos (héroe/índice/reportajes),
+a 1100 px tres (últimas piezas). Todo layout multicolumna colapsa a una
+columna y solo pasa a varias con `min-width` explícito (nunca al revés).
 
 ## Componentes
 
@@ -85,7 +90,9 @@ sistema, no se impone.
 ## Uso del color
 
 Ámbar único para la acción y la numeración; verde solo éxito/verificado;
-rojo solo error. El resto es tinta sobre papel, en claro y en oscuro.
+rojo solo error. Las banderas de semáforo usan `--sobre-ok/aviso/error`
+para mantener contraste AA en claro y en oscuro. El resto es tinta sobre
+papel, en claro y en oscuro.
 
 ## Lo que no se hace
 
@@ -138,4 +145,4 @@ base es una lista accesible (`role=list`, `aria-live=polite`).
 - Los enlaces internos del diario respetan el sistema: subrayado fino, hover
   en ámbar y foco visible.
 
-Última revisión: 30/11/2026.
+Última revisión: 02/12/2026.

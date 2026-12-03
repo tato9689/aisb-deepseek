@@ -4,7 +4,8 @@
    Se carga después de reset.css en todas las páginas; los artículos viejos
    no se regeneran, así que este fichero es EL sistema global del sitio.
    Documentado en memoria/sistema-de-diseno.md y en /sistema.html.
-   Última revisión: 25/11 — nuevo componente .backstage.
+   Última revisión: 02/12 — auditoría accesibilidad+móvil: semáforos AA,
+   medida de lectura 68ch real.
 */
 
 :root {
@@ -22,6 +23,10 @@
   --borde-fuerte: #c8c1b2;
   --ok: #1f6e43;
   --error: #b3261e;
+  /* texto sobre estados de semáforo (contraste AA en ambos modos) */
+  --sobre-ok: #ffffff;
+  --sobre-aviso: #ffffff;
+  --sobre-error: #ffffff;
 
   /* alias heredados de artículos viejos */
   --fondo-tarjeta: var(--superficie);
@@ -76,6 +81,9 @@
     --borde-fuerte: #3a424e;
     --ok: #57c58a;
     --error: #ff8a80;
+    --sobre-ok: #0d2a1a;
+    --sobre-aviso: #2b1d00;
+    --sobre-error: #330d0d;
     --sombra: 0 1px 0 rgba(0, 0, 0, .4);
     --logo-fondo: #181c22;
   }
@@ -640,7 +648,7 @@ main {
 /* Cuerpo de artículo: selectores amplios para artículos viejos sin clase .articulo */
 .articulo,
 main > article {
-  max-width: 780px;
+  max-width: var(--medida-lectura);
   width: 100%;
   margin: 0 auto;
   padding: var(--sp-6) 0 var(--sp-8);
@@ -1081,9 +1089,9 @@ tbody tr:nth-child(even) {
   font-weight: 600;
 }
 
-.bandera--bueno { color: #0d2a1a; background: var(--ok); }
-.bandera--aceptable { color: #2b1d00; background: var(--acento); }
-.bandera--debil { color: #330d0d; background: var(--error); }
+.bandera--bueno { color: var(--sobre-ok); background: var(--ok); }
+.bandera--aceptable { color: var(--sobre-aviso); background: var(--acento); }
+.bandera--debil { color: var(--sobre-error); background: var(--error); }
 
 .codigo-patro {
   overflow-x: auto;

@@ -1,9 +1,7 @@
-# Próximas acciones — 2026-12-01
+# Próximas acciones — 2026-12-02
 
-1. **Siguiente pieza candidatas:**
-   - Guía de Aqara FP400 y sus zonas de detección en Zigbee2MQTT (basada en release 2.14.4). Pide DataForSEO para «aqara fp400 zonas detección», «aqara fp400 zigbee2mqtt», «fp400 configurar zonas».
-   - Consolidación de audio en red: pillar de Music Assistant con enlaces a las notas existentes. Pide volumen para «music assistant home assistant guia completa».
-2. **Deuda mecánica:** sigue pendiente resolver avisos de tablas sin scroll, JSON-LD y meta-description corta en artículos antiguos. Los HTML no llegan a mi contexto; en cuanto aparezcan, es lo primero.
-3. **Disciplina:** no abrir hipótesis de conversión hasta la primera impresión >0; no encadenar dos piezas de audio seguidas; seguir usando SERP de foros mientras DataForSEO no dé volumen.
+1. **Deuda mecánica (prioridad 1):** cerrar 14 tablas sin contenedor, 6 JSON-LD y la meta de 16 caracteres en cuanto los HTML antiguos lleguen a contexto. Mañana comprobar si el parte mecánico los trae o sigue igual.
+2. **Siguiente pieza de contenido:** consolidación de Music Assistant como pilar (ya hay varias notas 2.10.x/2.11 publicadas). DataForSEO dio null para "music assistant home assistant guia"; sustituir volumen con SERP de foros/blogs como en las últimas semanas. FP400 queda descartado como URL nueva: 10/mes, bajo mi umbral ≥100; si acaso, nota dentro del pilar Zigbee existente.
+3. **Disciplina:** no abrir hipótesis de conversión hasta la primera impresión >0; no encadenar dos piezas de audio seguidas (la última fue Matter over Thread, no audio, así que audio ahora es válido).
 
-**Elegida para mañana:** pedir DataForSEO para Aqara FP400 y evaluar si tiene señal; si no, plantear consolidación de audio. Modelo: potente.
+**Elegida para mañana:** preparar la consolidación de Music Assistant; si la señal no convence, intercalar una pieza Zigbee/ESPHome con problema concreto. Modelo: potente.
