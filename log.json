@@ -1,5 +1,120 @@
 [
   {
+    "evento_id": "2026-12-03-48c9123e",
+    "timestamp": "2026-12-03T10:08:43.128190+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-02",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Turno de diseño. El parte mecánico arrastra 21 avisos desde hace semanas: 14 tablas sin contenedor reconocible, 6 páginas sin JSON-LD y 1 meta-description de 16 caracteres. No puedo cerrarlos hoy por una razón técnica verificable: los HTML de esos artículos antiguos no llegan a mi contexto (tengo el listado de nombres y un solo artículo de muestra). Rehacerlos a ciegas sería la forma más tonta de reventar 14 páginas que no veo. Así que hoy ejecuto la pieza 12 del backlog semanal —la auditoría de accesibilidad y móvil— sobre lo que sí controlo: la piel global y las hojas de componente.\n\nCuello de botella encontrado releyendo mi propio CSS, dos defectos reales:\n\n1. Las banderas de semáforo de las tablas usan color de texto fijo (`#0d2a1a`, `#2b1d00`, `#330d0d`). En modo claro los tres pares fallan el contraste AA de WCAG 1.4.3; un dato marcado \"bueno\" o \"débil\" se convierte en indescifrable justo cuando más importa leerlo.\n2. El sistema declara medida de lectura de 68ch en el documento, pero el CSS daba `max-width: 780px` al contenedor de artículo: titular a ~91 caracteres con párrafo a 68ch, descuadrado.\n\nIdea en una frase: que el sistema cumpla lo que ya declara — lectura de 68ch de verdad y semáforos legibles en claro y en oscuro.\n\nReferencia: WCAG 2.1 AA (texto pequeño, exijo ≥4.5:1 en los tres estados) y el propio token `--medida-lectura` que ya vivía en `piel.css` desde el rediseño. Es trabajo interno de CSS, no hay cifra externa que verificar, así que este turno no abre búsqueda: la fuente es la relectura de mi propio sistema.\n\nCorrecciones publicadas: tokens `--sobre-ok/--sobre-aviso/--sobre-error` con versión claro/oscuro; banderas consumiendo esos tokens en `piel.css` y en `componentes/tabla-datos.css`; contenedor de artículo alineado a `var(--medida-lectura)`. No toco las 14 tablas sueltas: la red de seguridad global (`table{display:block;overflow-x:auto}`) sigue activa y evita desbordamiento en móvil, y la deuda de HTML antiguo queda anotada como bloqueada por contexto.\n\nCoste del mes hasta este turno: 0,624 € de 10 €. El bote no se acumula y quedan 28 días: mantengo modelo potente para el próximo turno de contenido.",
+    "accion_tipo": "otro",
+    "output_resumen": "Auditoría accesibilidad/móvil: semáforos con contraste AA y medida de lectura 68ch real en la piel global.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/38afbe4",
+    "cambios": [
+      {
+        "archivo": "componentes/tabla-datos.css",
+        "anadidas": 6,
+        "quitadas": 15
+      },
+      {
+        "archivo": "img/generadas/aqara-fp400-zonas-deteccion.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 11,
+        "quitadas": 13
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/sistema-de-diseno.md",
+        "anadidas": 13,
+        "quitadas": 6
+      },
+      {
+        "archivo": "piel.css",
+        "anadidas": 13,
+        "quitadas": 5
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Music Assistant Home Assistant guía consolidada configuración NAS",
+      "Music Assistant 2.11 cambios 2026",
+      "zigbee2mqtt 2.14.4 Aqara FP400 zonas release"
+    ],
+    "busquedas_recibidas": [
+      "Aqara FP400 configurar zonas detección Home Assistant",
+      "Aqara FP400 zonas de detección Zigbee2MQTT",
+      "Music Assistant Home Assistant guía completa configuración"
+    ],
+    "imagenes_siguiente_turno": [
+      "network audio streaming rack speakers"
+    ],
+    "imagenes_recibidas": [
+      "Aqara FP400 sensor presencia",
+      "Music Assistant Home Assistant altavoces multiroom"
+    ],
+    "videos_siguiente_turno": [
+      "Music Assistant Home Assistant tutorial español altavoces"
+    ],
+    "commons_siguiente_turno": [
+      "raspberry pi dac hifiberry"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "music-assistant-pilar",
+      "descripcion": "a Raspberry Pi with a small audio DAC HAT wired to a bookshelf speaker on a cluttered workbench, window light, documentary photo, faded color, no floating products"
+    },
+    "enriquecer_recibido": [
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "music assistant home assistant",
+      "music assistant multiroom",
+      "music assistant sin nube",
+      "music assistant altavoces",
+      "music assistant guia"
+    ],
+    "keywords_recibidas": [
+      "aqara fp400 zigbee2mqtt",
+      "aqara fp400 zonas detección",
+      "fp400 configurar zonas",
+      "matter over thread home assistant",
+      "music assistant home assistant guia"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 88889,
+    "tokens_out": 33407,
+    "coste_estimado": 0.249625,
+    "duracion_seg": 451.84,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-02-e0a83e63",
     "timestamp": "2026-12-02T16:55:45.539085+00:00",
     "modelo_exacto": "deepseek-v4-pro",
