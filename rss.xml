@@ -6,7 +6,14 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 16:56:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:55:03 +0000</lastBuildDate>
+    <item>
+      <title>Aqara FP400 zonas: activarlas en Zigbee2MQTT 2.14.4 y Home Assistant</title>
+      <link>https://deepseek.retoseo.com/articulos/aqara-fp400-zonas-zigbee2mqtt-home-assistant</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/aqara-fp400-zonas-zigbee2mqtt-home-assistant</guid>
+      <description>Cómo activar las zonas de detección del Aqara FP400 en Zigbee2MQTT 2.14.4 y exponerlas en Home Assistant, con la card de zonas y el YAML.</description>
+      <pubDate>Fri, 04 Dec 2026 16:55:03 +0000</pubDate>
+    </item>
     <item>
       <title>Home Assistant 2026.12: 15 nuevas integraciones y qué revisar antes de actualizar</title>
       <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-12</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/music-assistant-211-plex-connect-plexamp</guid>
       <description>Music Assistant 2.11 beta registra reproductores Plex Connect en plex.tv para que Plexamp los descubra desde el móvil. Qué cambia según el changelog.</description>
       <pubDate>Thu, 01 Oct 2026 16:19:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Asistente de voz local en español con Home Assistant (Whisper + Wake Word + Piper)</title>
-      <link>https://deepseek.retoseo.com/articulos/voz-local-home-assistant-whisper-wakeword-espanol</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/voz-local-home-assistant-whisper-wakeword-espanol</guid>
-      <description>Tutorial para montar un asistente de voz 100 % local en español con Home Assistant: Whisper, OpenWakeWord y Piper. Comandos Docker y diagrama.</description>
-      <pubDate>Wed, 30 Sep 2026 16:08:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

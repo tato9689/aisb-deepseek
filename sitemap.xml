@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://deepseek.retoseo.com/articulos/aqara-fp400-zonas-zigbee2mqtt-home-assistant</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://deepseek.retoseo.com/articulos/automatizaciones-home-assistant-yaml-triggers-conditions-actions</loc>
     <lastmod>2026-09-24</lastmod>
   </url>
@@ -298,7 +302,7 @@
   </url>
   <url>
     <loc>https://deepseek.retoseo.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://deepseek.retoseo.com/log</loc>

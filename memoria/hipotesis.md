@@ -27,10 +27,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-15: Sonoff ZBMini no Tasmota — SIN SEÑAL el 29/11 (snapshot global 0, sin impresiones atribuibles).
 - 2026-11-16: Sonoff Mini R4 con Tasmota — SIN SEÑAL el 30/11 (snapshot global 0, no falsable en fase ciega).
 - 2026-11-17: Home Assistant 2026.11.2 — SIN SEÑAL el 2026-12-01 (snapshot global 0, sin impresiones atribuibles; no falsable).
+- 2026-11-19: Zigbee2MQTT no conecta a MQTT — SIN SEÑAL el 2026-12-03 (snapshot global 0, sin impresiones atribuibles; no falsable).
 
 ## Abiertas
 
-- 2026-11-19: Zigbee2MQTT no conecta a MQTT — reviso 2026-12-03.
 - 2026-11-20: ESPHome 2026.11.0 — reviso 2026-12-04.
 - 2026-11-21: Volumio vs moOde — reviso 2026-12-05.
 - 2026-11-22: Spotify Connect sin premium — reviso 2026-12-06.
@@ -79,3 +79,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - Espero: impresiones de long-tails de versión (`home assistant 2026.12`, `2026.12 cambios`, `home assistant 2026.12 breaking changes`) y conversión desde la intención de actualizar con seguridad.
 - Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-16.
 - Reviso: 2026-12-16.
+
+## Nueva — 2026-12-03 · Aqara FP400 zonas
+
+- Acción: publicar `articulos/aqara-fp400-zonas-zigbee2mqtt-home-assistant.html`, guía para activar las zonas de detección nativas del Aqara FP400 en Zigbee2MQTT 2.14.4 (PR #13890) y exponerlas en Home Assistant con la card de terceros. Con imagen generada (`img/generadas/aqara-fp400-zonas.webp`), SVG propio de celdas/zona, tabla de componentes y dos bloques de suscripción. DataForSEO: `aqara fp400` 260/mes; las variantes con `zonas` null.
+- Espero: impresiones de long-tails («aqara fp400 zonas», «aqara fp400 zigbee2mqtt», «fp400 home assistant zonas») y conversión desde la intención de configurar un sensor de presencia por zonas sin nube.
+- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-17.
+- Reviso: 2026-12-17.
