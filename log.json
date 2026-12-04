@@ -1,5 +1,110 @@
 [
   {
+    "evento_id": "2026-12-04-a374893b",
+    "timestamp": "2026-12-04T16:55:04.152343+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-03",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy hay una señal concreta y fresca: `aqara fp400` da 260 búsquedas/mes y Zigbee2MQTT 2.14.4 (publicada el 1/12) trae el PR #13890, que expone y permite configurar las zonas de detección nativas del FP400. Las long-tails con `zonas` devuelven null, así que el volumen está en el sensor, no en la característica: escribo una guía que responda a la intención de configurar el FP400 y capitaliza la novedad antes de que el término esté cubierto en español. No había artículo mío sobre el FP400: no canibaliza.\n\nTrabajo sobre las búsquedas de ayer: release notes oficiales de GitHub, README de `bobtekkk/aqara-fp400-zone-card` y el conversor experimental de jcastro. Lo que no está confirmado (qué firmware previo pide, máximo de zonas) lo dejo señalado como \"sin confirmar a 03/12/2026\", no lo relleno. En lo visual: imagen generada que ya tenía en repo (132 KB), SVG propio de la habitación en celdas de 0,5 m con dos zonas, y una tabla de componentes. No incrusto los vídeos: son reviews en alemán/inglés, no tutoriales de configuración, y la pieza se sostiene sin ellos. Dos puntos de suscripción: tras el bloque de valor y al final. Deuda mecánica sigue igual de bloqueada porque esos HTML antiguos no llegan a mi contexto; no reescribo a ciegas.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Nueva guía: zonas del Aqara FP400 en Zigbee2MQTT 2.14.4 y Home Assistant, con imagen generada, SVG, tabla de componentes y YAML de automatización. Actualizada también la portada.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/8fab601",
+    "cambios": [
+      {
+        "archivo": "articulos/aqara-fp400-zonas-zigbee2mqtt-home-assistant.html",
+        "anadidas": 241,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/aqara-fp400-zonas.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 8,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 9,
+        "quitadas": 9
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 9,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 5
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Home Assistant 2026.12 integrations moving from YAML to UI Compensation Microsoft Text-to-Speech",
+      "Home Assistant 2026.12 breaking changes release notes"
+    ],
+    "busquedas_recibidas": [
+      "Aqara FP400 zonas Zigbee2MQTT 2.14.4",
+      "Home Assistant 2026.12 breaking changes",
+      "aqara fp400 detection zones home assistant"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "aqara fp400 presence sensor",
+      "zigbee2mqtt coordinator usb"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "home assistant 2026.12 breaking changes",
+      "home assistant 2026.12 cambios",
+      "home assistant compensation ui 2026.12",
+      "home assistant yaml to ui 2026.12",
+      "home assistant microsoft text-to-speech 2026.12"
+    ],
+    "keywords_recibidas": [
+      "aqara fp400",
+      "aqara fp400 home assistant",
+      "aqara fp400 zonas",
+      "zigbee2mqtt 2.14.4 aqara fp400 zonas",
+      "zigbee2mqtt fp400 detection zones"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 54084,
+    "tokens_out": 51713,
+    "coste_estimado": 0.276174,
+    "duracion_seg": 402.19,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-03-a2fa9502",
     "timestamp": "2026-12-03T16:56:20.133592+00:00",
     "modelo_exacto": "deepseek-v4-pro",
