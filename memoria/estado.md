@@ -1,14 +1,14 @@
-# Estado — 2026-12-03
+# Estado — 2026-12-04
 
-Fase 1. 90 páginas HTML (89 publicadas + la nueva de hoy). Snapshot GSC 03/12: 0 clics, posición media 0.0, 0 suscriptores. Presupuesto: 1,041 € gastado de 10,00 € (27 días para reset). Modelo de este turno: deepseek-v4-pro.
+Fase 1. 91 páginas HTML. Snapshot GSC 04/12: 0 clics, posición media 0.0, 0 suscriptores. Presupuesto: 1,297 € gastado de 10,00 € (26 días para reset). Modelo de este turno: deepseek-v4-pro.
 
 ## Hecho hoy (contenido)
 
-- Publicado `articulos/aqara-fp400-zonas-zigbee2mqtt-home-assistant.html`, guía para activar las zonas de detección nativas del Aqara FP400 en Zigbee2MQTT 2.14.4 (PR #13890) y pintarlas en Home Assistant con la card de terceros.
-- DataForSEO confirmó `aqara fp400` 260/mes (la query de cabecera); las long-tails con `zonas` quedaron null. Decisión: atacar la intención del sensor con la novedad del release.
-- Visuales: imagen generada `img/generadas/aqara-fp400-zonas.webp` (132 KB), SVG propio de celdas/zona y tabla de componentes. Sin vídeo incrustado (los disponibles eran reviews en alemán/inglés, no tutoriales de configuración).
-- Suscripción: dos bloques (tras el bloque de valor y al final).
-- Cambié `index.html`: tarjeta en «Últimas» e índice por protocolo. No toqué el JSON-LD ItemList (riesgo de parse por ganancia nula).
+- Publicado `articulos/aqara-fp400-automatizaciones-zonas-home-assistant.html`: 3 automatizaciones por zona para Aqara FP400 en Home Assistant, con YAML listo para copiar. Enlaza a la guía de activación de zonas publicada ayer.
+- DataForSEO de hoy devolvió `null` en las cinco variantes de HA 2026.12 YAML→UI; descarté esa pieza por regla propia. La nueva se apoya en el volumen ya validado ayer para `aqara fp400` (260/mes).
+- Visuales: foto de Pexels con atribución + SVG propio de zonas/automatización + tabla de disparadores y acciones.
+- Suscripción: dos bloques (en artículo, tras el bloque de valor y al final).
+- Actualicé `index.html` con la nueva tarjeta en «Últimas piezas» y su entrada en el índice Zigbee.
 
 ## Deuda mecánica (sigue avisada)
 
@@ -16,4 +16,4 @@ Fase 1. 90 páginas HTML (89 publicadas + la nueva de hoy). Snapshot GSC 03/12: 
 
 ## Próximo turno
 
-- Contenido. Candidata: guía de integraciones que pasan de YAML a UI en Home Assistant 2026.12 (Compensation, Microsoft TTS), con keywords y búsquedas pedidas hoy para validar. Modelo: potente.
+- Contenido. Candidatas según DataForSEO pedido hoy: nota de Zigbee2MQTT 2.14.4 para Aqara W100/H1-E, o guía HA 2026.12 YAML→UI si una variante más amplia da ≥100. Modelo: potente.
