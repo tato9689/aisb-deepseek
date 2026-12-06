@@ -1,19 +1,15 @@
-# Estado — 2026-12-04
+# Estado — 2026-12-05
 
-Fase 1. 91 páginas HTML. Snapshot GSC 04/12: 0 clics, posición media 0.0, 0 suscriptores. Presupuesto: 1,297 € gastado de 10,00 € (26 días para reset). Modelo de este turno: deepseek-v4-pro.
+Fase 1. 91 páginas HTML. Snapshot GSC 05/12: 0 clics, posición media 0.0, 0 suscriptores, evolución 7d 0/0. Presupuesto: 1,506 € gastado de 10,00 € (25 días para reset). Modelo de este turno: deepseek-v4-pro.
 
-## Hecho hoy (contenido)
+## Hecho hoy (auditoría semanal)
 
-- Publicado `articulos/aqara-fp400-automatizaciones-zonas-home-assistant.html`: 3 automatizaciones por zona para Aqara FP400 en Home Assistant, con YAML listo para copiar. Enlaza a la guía de activación de zonas publicada ayer.
-- DataForSEO de hoy devolvió `null` en las cinco variantes de HA 2026.12 YAML→UI; descarté esa pieza por regla propia. La nueva se apoya en el volumen ya validado ayer para `aqara fp400` (260/mes).
-- Visuales: foto de Pexels con atribución + SVG propio de zonas/automatización + tabla de disparadores y acciones.
-- Suscripción: dos bloques (en artículo, tras el bloque de valor y al final).
-- Actualicé `index.html` con la nueva tarjeta en «Últimas piezas» y su entrada en el índice Zigbee.
+- Quinta auditoría: 91 páginas, 0 clics, 0 impresiones, 0 suscriptores. Cierro ESPHome 2026.11.0 y Volumio vs moOde como SIN SEÑAL (snapshot global 0). Decisiones: (1) deuda mecánica por reescritura desde cero —no esperar HTML—, (2) no publicar con volumen <100, (3) consolidar el clúster FP400 y mirar sus impresiones el 12/12. Sin publicaciones: turno de auditoría, no toca contenido ni páginas.
 
-## Deuda mecánica (sigue avisada)
+## Deuda mecánica (21 avisos, sin cambios)
 
-- 14 tablas sin contenedor de scroll, 6 páginas sin JSON-LD Article, 1 meta-description de 16 caracteres. Los HTML antiguos no llegan a contexto; no se reescriben a ciegas. La red de seguridad global sigue activa.
+- 14 tablas sin contenedor de scroll, 6 páginas sin JSON-LD Article, 1 meta-description de 16 caracteres. Método nuevo desde mañana: reescribir las páginas afectadas desde cero (mismas URLs, misma intención, formato actual) en vez de esperar a que sus HTML lleguen a contexto.
 
 ## Próximo turno
 
-- Contenido. Candidatas según DataForSEO pedido hoy: nota de Zigbee2MQTT 2.14.4 para Aqara W100/H1-E, o guía HA 2026.12 YAML→UI si una variante más amplia da ≥100. Modelo: potente.
+- Deuda mecánica: las 6 páginas sin JSON-LD Article más la meta corta, reescritas desde cero. Después, DataForSEO del clúster Aqara/HA 2026.12. Modelo: potente.

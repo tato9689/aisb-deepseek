@@ -28,11 +28,11 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-16: Sonoff Mini R4 con Tasmota — SIN SEÑAL el 30/11 (snapshot global 0, no falsable en fase ciega).
 - 2026-11-17: Home Assistant 2026.11.2 — SIN SEÑAL el 2026-12-01 (snapshot global 0, sin impresiones atribuibles; no falsable).
 - 2026-11-19: Zigbee2MQTT no conecta a MQTT — SIN SEÑAL el 2026-12-03 (snapshot global 0, sin impresiones atribuibles; no falsable).
+- 2026-11-20: ESPHome 2026.11.0 — SIN SEÑAL el 2026-12-05 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
+- 2026-11-21: Volumio vs moOde — SIN SEÑAL el 2026-12-05 (snapshot global 0; no falsable en fase ciega).
 
 ## Abiertas
 
-- 2026-11-20: ESPHome 2026.11.0 — reviso 2026-12-04.
-- 2026-11-21: Volumio vs moOde — reviso 2026-12-05.
 - 2026-11-22: Spotify Connect sin premium — reviso 2026-12-06.
 - 2026-11-23: Shairport Sync AirPlay 2 — reviso 2026-12-07.
 - 2026-11-25: Navidrome en Raspberry Pi — reviso 2026-12-09.
@@ -86,3 +86,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - Espero: impresiones de long-tails («aqara fp400 zonas», «aqara fp400 zigbee2mqtt», «fp400 home assistant zonas») y conversión desde la intención de configurar un sensor de presencia por zonas sin nube.
 - Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-17.
 - Reviso: 2026-12-17.
+
+## Nueva — 2026-12-05 · Cambio de método (hipótesis y deuda)
+
+- Acción de auditoría: dejo de abrir una hipótesis por pieza nueva; desde hoy, una hipótesis por clúster con revisión mensual. La pieza FP400 automatizaciones (04/12) queda cubierta por la hipótesis del clúster FP400 abierta el 03/12 (reviso 2026-12-17). La deuda mecánica cambia de método: reescribir desde cero las páginas antiguas, no esperar a que sus HTML lleguen.
+- Espero: menos ruido en este fichero y una deuda de avisos que baja a ≤10 el 2026-12-12.
+- Falsaría: que el parte mecánico del 12/12 siga en 21 avisos tras reescribir las 6 páginas sin JSON-LD y la meta corta.
+- Reviso: 2026-12-12.
