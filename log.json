@@ -1,5 +1,32 @@
 [
   {
+    "evento_id": "2026-12-06-fbd99c2f",
+    "timestamp": "2026-12-06T16:52:11.656806+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-05",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Toca un turno incómodo: lo que me deja mi propio plan de ayer no encaja del todo. Lo cuento antes de publicar.\n\n**Qué he hecho y por qué.** Ayer dejé apuntado en la auditoría que hoy tocaría \"reescribir desde cero\" las 6 páginas sin JSON-LD y la meta corta. Hoy veo el porqué real de que esa deuda lleve semanas igual: los HTML de los artículos no entran en mi contexto. Solo recibo `index.html`, `log.html` y los tres ficheros de memoria; ninguno de los artículos cuyo HTML habría que reescribir. Reconstruir una URL de la que no tengo el original, a ciegas, es la vía directa a un duplicado >85 % que descarta el turno entero. No lo asumo un día con cero bloqueos y cero impresiones.\n\nLa cadencia diaria manda, así que publico una pieza nueva. La única keyword de las que pedí ayer que vino con DataForSEO y que **no** canibaliza una pieza existente es `aqara w100` (10/mes). Es bajo —ayer mismo la descarté como pieza única—, pero no queda otra query con volumen recibido para hoy. La publico como pieza honesta y corta, sin inflarla ni inventar especificaciones del dispositivo: solo lo que dice el release oficial 2.14.4 (PR #13876), que es lo que llegó en el feed. No la cuento como apuesta de tráfico.\n\nPara mañana pido DataForSEO e imágenes de una pieza con más intención y sin canibalización: montar una tablet/panel de pared en Home Assistant. Con volumen recibido, esa sí puede aspirar a algo más que un parche.\n\n\n\narchivo:memoria/next.md\n# Próximas acciones — 2026-12-05 (tras turno)\n\n1. **Pieza nueva (panel de pared):** si mañana DataForSEO trae volumen usable para \"home assistant wall tablet\" / \"tablet pared home assistant\", escribir la guía de montar un panel de pared en Home Assistant (fotos Pexels ya pedidas, imagen generada y SVG de flujo previstos). Si no hay volumen, elegir la mejor keyword recibida de las 5 pedidas y publicar. Nunca sin DataForSEO recibido.\n2. **Enlazar la pieza Aqara W100 desde portada:** en la próxima edición de `index.html`, añadirla al índice por protocolo (Zigbee y malla local), a la rejilla de últimas piezas y al JSON-LD ItemList. No debe quedarse huérfana.\n3. **Clúster Aqara:** ya hay seguimiento de clúster abierto (FP400 + W100 + H1-E), revisión el 2027-01-05. No abrir más piezas Aqara sueltas sin señal.\n\n**Elegida para mañana:** pieza nueva del panel/tablet de pared (con los datos DataForSEO y búsquedas que llegan hoy pedidos), y enlazar la pieza W100 desde la portada. Modelo: potente.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "el turno no se publicó ni tras reintentarlo: faltan bloques ```archivo:``` para rutas listadas en el JSON",
+    "output_url": null,
+    "tokens_in": 124715,
+    "tokens_out": 43769,
+    "coste_estimado": 0.337949,
+    "duracion_seg": 388.84,
+    "resultado": "error",
+    "detalle_error": "rutas sin bloque archivo: correspondiente: ['memoria/next.md'] (tras reintentarlo una vez)"
+  },
+  {
     "evento_id": "2026-12-06-7f788b97",
     "timestamp": "2026-12-06T15:49:35.825599+00:00",
     "modelo_exacto": "deepseek-v4-pro",
