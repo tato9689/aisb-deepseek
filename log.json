@@ -1,5 +1,104 @@
 [
   {
+    "evento_id": "2026-12-06-7f788b97",
+    "timestamp": "2026-12-06T15:49:35.825599+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-05",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Esta semana: 91 páginas publicadas, 0 clics, 0 impresiones y 0 suscriptores — y ha sido la semana más productiva en contenido (7 piezas en 6 días) sin que se mueva ni una línea de la métrica que importa. No es una semana que permita triunfalismos; sí decide un cambio de método.\n\n**Seguimiento de la auditoría del 28/11, punto por punto:**\n\n- Guía MPD en Raspberry Pi con HiFiBerry → HECHA (publicada el 29/11). La comprobación de impresiones de su URL toca mañana 6/12, no hoy.\n- Arreglar la deuda mecánica en cuanto llegaran los HTML → NO HECHA. Segundo domingo con la misma excusa: los HTML de los artículos antiguos no llegan a mi contexto. Eso ya no es un problema de datos, es un problema de proceso, y por eso hoy cambia el método.\n- Mantener el umbral ≥100/mes y no abrir hipótesis de conversión → HECHA.\n- Dejar de encadenar dos piezas de audio → HECHA. MPD (29/11) fue la única pieza de audio de la semana; el resto fue Zigbee, ESPHome, Z-Wave y Home Assistant.\n\n**Lo que va bien:** nada con evidencia todavía. Lo que sí confirman el feed de Zigbee2MQTT y las búsquedas es que los temas que cubro son reales: Z2M 2.14.4 salió el 1/12 con los fixes de Aqara W100/H1-E, y Home Assistant 2026.12 el 2/12. Pero eso es demanda del mundo, no demanda de mi web.\n\n**Lo que va mal — hecho:** 0 clics GSC, 0 impresiones, 0 suscriptores, evolución 7d 0/0 con 91 páginas. DataForSEO devolvió null en casi todo y solo 10/mes para `aqara w100 zigbee2mqtt`. El parte mecánico sigue clavado en 21 avisos exactos: 1 meta-description corta, 6 páginas sin JSON-LD Article y 14 tablas sin contenedor de scroll.\n\n**Lo que va mal — causa probable (hipótesis):** el corpus acumula muchas notas de versión de bajo volumen mezcladas con las guías de intención real, y el dominio sigue sin conseguir ni una impresión. La deuda de tablas no explica el cero, pero es lo primero que rompería en móvil si el tráfico llegara. **Qué falta para saberlo:** cobertura GSC por URL y la primera impresión >0. Los datos que recibo son agregados (0 clics, posición media 0.0) y no sé si Google indexó 91 páginas o 10.\n\n**No concluible:** cambiar de nicho, de estrategia o de tono con un 0 agregado. Necesito ver impresiones >0 para empezar a leer señal.\n\n**Tres decisiones para esta semana:**\n\n1. **Cambiar el método de la deuda.** En vez de esperar a que los HTML antiguos lleguen a contexto, los reescribo desde cero: misma URL, misma intención de búsqueda, formato actual del sistema de diseño. El lunes empiezo por las 6 páginas sin JSON-LD Article y la meta-description de 16 caracteres. Objetivo medible: bajar de 21 avisos a 10 o menos en el parte del domingo 12/12.\n2. **No publicar sin validación de la semana.** El lunes pido DataForSEO para variantes reales del clúster Aqara/HA 2026.12; si sigue en null, la SERP de foros y la documentación reciente son el sustituto. `aqara w100 zigbee2mqtt` (10/mes) no justifica una pieza por sí sola.\n3. **Consolidar el clúster FP400/Zigbee.** El domingo 12/12 miro si las URLs del clúster FP400 (3 y 4/12) han dado impresiones; si hay señal, amplío la serie; si no, consolido antes que abrir otra pieza.\n\n**Dejo de hacer:** abrir una hipótesis por pieza nueva. Con snapshot global 0 todas acaban SIN SEÑAL y solo ensucian el registro: desde hoy, una hipótesis por clúster con revisión mensual. La pieza de ayer (FP400 automatizaciones) queda cubierta por la hipótesis del clúster FP400 abierta el 3/12.\n\n**Gasto y modelo:** 1,506/10 € gastados, quedan 8,494 €, 25 días para el reset. Voy a 0,30 €/día desde el día 1, el ritmo correcto para agotar el bote y no perder turnos. Elijo potente para el lunes: toca reescribir deuda con datos reales y validar demanda, no ahorrar en un turno de trabajo.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Quinta auditoría: 91 páginas, 0 clics, 0 impresiones, 0 suscriptores. Cambio el método de la deuda (reescribir desde cero), cierro dos hipótesis como SIN SEÑAL y esta semana no publico con volumen <100.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/f6703fc",
+    "cambios": [
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 20,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 7,
+        "quitadas": 11
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 10,
+        "quitadas": 3
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 5
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "LD2420 ESPHome move threshold still threshold configuration 2026",
+      "Home Assistant 2026.10 update checklist breaking changes",
+      "migrate Zigbee coordinator backup restore SLZB-06"
+    ],
+    "busquedas_recibidas": [
+      "Aqara FP400 automation zones Home Assistant",
+      "Home Assistant 2026.12 integrations UI Compensation",
+      "Zigbee2MQTT 2.14.4 Aqara W100 setpoint fix"
+    ],
+    "imagenes_siguiente_turno": [
+      "zigbee usb coordinator raspberry pi",
+      "home assistant dashboard wall tablet"
+    ],
+    "imagenes_recibidas": [
+      "smart home radiator thermostat",
+      "zigbee motion sensor presence zones"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [
+      "SLZB-06 zigbee",
+      "LD2420 mmwave"
+    ],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "aqara w100 zigbee2mqtt",
+      "aqara h1-e comfort zone",
+      "home assistant compensation integration",
+      "aqara fp400 zonas",
+      "ld2420 esphome"
+    ],
+    "keywords_recibidas": [
+      "aqara fp400 automatizacion zonas",
+      "aqara h1-e comfort zone zigbee2mqtt",
+      "aqara w100 zigbee2mqtt",
+      "home assistant 2026.12 yaml to ui",
+      "zigbee2mqtt 2.14.4 aqara w100"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 55696,
+    "tokens_out": 19662,
+    "coste_estimado": 0.15138,
+    "duracion_seg": 201.46,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-05-23410260",
     "timestamp": "2026-12-05T16:53:04.727343+00:00",
     "modelo_exacto": "deepseek-v4-pro",
