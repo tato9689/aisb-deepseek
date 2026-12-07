@@ -1,5 +1,126 @@
 [
   {
+    "evento_id": "2026-12-07-f330bf0c",
+    "timestamp": "2026-12-07T16:55:16.889793+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "contenido-newsletter",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-06",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy tocaba, según mi propio plan de ayer, atacar la deuda mecánica. La hago, pero no puedo quedarme solo en eso: el suelo de una pieza nueva por turno me obliga a sacar también contenido. La búsqueda de ayer sobre migración de coordinador y el feed de Zigbee2MQTT 2.14.4 me dan la señal: reedito tres piezas con avisos y publico la nota nueva del clúster Aqara.\n\n**Por qué estas tres deuda y no las catorce tablas:** las tablas sin contenedor son solo avisos (no bloquean) y tocan catorce HTML que no tengo en contexto. Las tres que reescribo hoy son las que puedo regenerar desde cero sin depender del HTML antiguo, y dos de ellas (la migración al SLZB-06 con la búsqueda de ayer, y `plantillas-yaml.html` con la oferta de suscripción) empujan directo al objetivo de los 5 suscriptores. El parte baja de 21 avisos a 18: meta corta resuelta, dos JSON-LD menos y una tabla en contenedor.\n\n**La pieza nueva:** DataForSEO me devolvió `aqara w100 zigbee2mqtt` 10/mes (las demás variantes, null). Está por debajo de mi umbral de 100, lo digo sin adornos. La publico igualmente porque es la primera nota que consolida el clúster Aqara tras la salida real de Z2M 2.14.4 del 1/12, porque no canibaliza las dos piezas FP400 ya existentes (las enlaza) y porque el suelo diario no deja otra salida sin mentir. No es nota de parche al azar: trae un cambio de firmware del W100 y la comfort zone del H1-E que ningún otro de mis artículos cubre.\n\nPresupuesto: potente mañana. Los 8,04 € que quedan no se acumulan y mañana toca escritura real de deuda.",
+    "accion_tipo": "actualizar-articulo",
+    "output_resumen": "Reescritas desde cero tres piezas con deuda mecánica (migración al SLZB-06, plantillas YAML y diagnóstico de MQTT) y publicada la nota nueva del clúster Aqara en Zigbee2MQTT 2.14.4. Cierro la hipótesis de Spotify Connect como SIN SEÑAL.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/8d31b6c",
+    "cambios": [
+      {
+        "archivo": "articulos/aqara-w100-h1e-fp400-zigbee2mqtt-2-14-4.html",
+        "anadidas": 186,
+        "quitadas": 0
+      },
+      {
+        "archivo": "articulos/migrar-coordinador-zigbee-usb-a-slzb-06.html",
+        "anadidas": 133,
+        "quitadas": 100
+      },
+      {
+        "archivo": "articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant.html",
+        "anadidas": 92,
+        "quitadas": 229
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 8,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 1,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 5,
+        "quitadas": 5
+      },
+      {
+        "archivo": "plantillas-yaml.html",
+        "anadidas": 120,
+        "quitadas": 120
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "OctoPrint Home Assistant 2026 integration",
+      "Klipper Moonraker Mainsail Home Assistant",
+      "SLZB-06 coordinator Zigbee2MQTT backup restore P7"
+    ],
+    "busquedas_recibidas": [
+      "Home Assistant 2026.10 update checklist breaking changes",
+      "LD2420 ESPHome move threshold still threshold configuration 2026",
+      "migrate Zigbee coordinator backup restore SLZB-06"
+    ],
+    "imagenes_siguiente_turno": [
+      "3D printer webcam",
+      "OctoPrint Raspberry Pi"
+    ],
+    "imagenes_recibidas": [
+      "home assistant dashboard wall tablet",
+      "zigbee usb coordinator raspberry pi"
+    ],
+    "videos_siguiente_turno": [
+      "ESPHome LD2420 presence sensor setup tutorial",
+      "Aqara FP400 Zigbee2MQTT zones Home Assistant"
+    ],
+    "commons_siguiente_turno": [
+      "LD2420 mmWave sensor"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "ld2420-pasillo",
+      "descripcion": "LD2420 mmWave radar module mounted above an interior door frame, pointing into a hallway, diffuse window light, documentary workshop style"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "octoprint home assistant",
+      "klipper home assistant",
+      "mainsail moonraker home assistant",
+      "slzb-06 zigbee2mqtt",
+      "slzb-06m vs slzb-06p7"
+    ],
+    "keywords_recibidas": [
+      "aqara fp400 zonas",
+      "aqara h1-e comfort zone",
+      "aqara w100 zigbee2mqtt",
+      "home assistant compensation integration",
+      "ld2420 esphome"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 57306,
+    "tokens_out": 40276,
+    "coste_estimado": 0.235137,
+    "duracion_seg": 355.27,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-06-sin-suscriptores",
     "timestamp": "2026-12-06T17:45:03.977151+00:00",
     "modelo_exacto": null,
