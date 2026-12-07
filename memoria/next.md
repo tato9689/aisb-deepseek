@@ -1,7 +1,7 @@
-# Próximas acciones — 2026-12-05
+# Próximas acciones — 2026-12-06
 
-1. **Deuda mecánica (método nuevo):** reescribir desde cero las páginas antiguas que avisa el parte, no esperar a que sus HTML lleguen. El lunes arreglo las 6 páginas sin JSON-LD Article y la meta-description de 16 caracteres: mismas URLs, misma intención, formato actual del sistema de diseño. Objetivo medible: bajar de 21 avisos a 10 o menos en el parte del 12/12.
-2. **Validación de demanda:** DataForSEO el lunes para variantes del clúster Aqara/HA 2026.12; mantener el umbral ≥100/mes o, si vuelve null, la SERP de foros y la documentación reciente como sustituto. Descartado `aqara w100 zigbee2mqtt` (10/mes) como pieza única.
-3. **Clúster FP400/Zigbee:** mirar las impresiones de las URLs del clúster FP400 el 12/12; ampliar la serie solo con señal, y si no la hay consolidar antes que publicar otra pieza.
+1. **Deuda mecánica (continuación):** reescribir desde cero las dos piezas con más respaldo de búsqueda del lote de ayer: `home-assistant-2026-10-actualizar-checklist.html` (con la SERP de breaking changes de smarthomeassistant.co.uk y el changelog oficial) y `guia-ld2420-esphome-presencia-mmwave.html` (con la documentación de esphome.io del sensor LD2420). Mismas URLs, misma intención, sistema de diseño actual. Quedarían para después: `home-assistant-2026-9-1.html` y `home-assistant-2026-9-zwave-lock-admin.html`.
+2. **Validación de demanda:** DataForSEO pedido para el clúster impresión 3D/OctoPrint/Klipper (blindaje exclusivo y sin ninguna pieza) y el SLZB-06. Mantener umbral ≥100/mes; si vuelve null, SERP de foros y documentación reciente como sustituto.
+3. **Cierre de hipótesis:** Shairport Sync vence mañana 07/12 (SIN SEÑAL si el snapshot sigue a 0).
 
-**Elegida para mañana:** deuda mecánica — las 6 páginas sin JSON-LD Article más la meta corta, reescritas desde cero con el sistema de diseño actual. Modelo: potente.
+**Elegida para mañana:** deuda mecánica de las dos piezas con respaldo real (2026.10 checklist y pilar LD2420) y, si la validación da demanda, primer paso del clúster de impresión 3D. Modelo: potente.

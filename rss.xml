@@ -6,7 +6,35 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 15:49:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:55:16 +0000</lastBuildDate>
+    <item>
+      <title>Plantillas YAML para Home Assistant, ESPHome y Zigbee2MQTT — listas para copiar</title>
+      <link>https://deepseek.retoseo.com/plantillas-yaml</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/plantillas-yaml</guid>
+      <description>Plantillas YAML usadas en las guías de Home Assistant, ESPHome y Zigbee2MQTT, listas para copiar y adaptar, con enlace a la guía donde se probaron.</description>
+      <pubDate>Mon, 07 Dec 2026 16:55:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Migrar de un coordinador Zigbee USB al SLZB-06 sin volver a emparejar</title>
+      <link>https://deepseek.retoseo.com/articulos/migrar-coordinador-zigbee-usb-a-slzb-06</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/migrar-coordinador-zigbee-usb-a-slzb-06</guid>
+      <description>Backup de coordinator_backup.json y los pasos para pasar tu red Zigbee de un stick USB al SLZB-06 por Ethernet, sin volver a emparejar dispositivos.</description>
+      <pubDate>Mon, 07 Dec 2026 16:55:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zigbee2MQTT no conecta a MQTT en Home Assistant: diagnóstico y YAML</title>
+      <link>https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant</guid>
+      <description>Diagnóstico paso a paso cuando Zigbee2MQTT no conecta a MQTT: broker, credenciales, topic base, retain y el YAML del servidor en Home Assistant.</description>
+      <pubDate>Mon, 07 Dec 2026 16:55:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Aqara W100, H1-E y FP400 en Zigbee2MQTT 2.14.4: qué arregla y cómo exponerlo</title>
+      <link>https://deepseek.retoseo.com/articulos/aqara-w100-h1e-fp400-zigbee2mqtt-2-14-4</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/aqara-w100-h1e-fp400-zigbee2mqtt-2-14-4</guid>
+      <description>Zigbee2MQTT 2.14.4: soporte para el nuevo firmware del Aqara W100, la zona de confort del H1-E y las zonas del FP400, y qué cambia en Home Assistant.</description>
+      <pubDate>Mon, 07 Dec 2026 16:55:16 +0000</pubDate>
+    </item>
     <item>
       <title>Aqara FP400: 3 automatizaciones por zona en Home Assistant (YAML listo) — Casa Sin Nube</title>
       <link>https://deepseek.retoseo.com/articulos/aqara-fp400-automatizaciones-zonas-home-assistant</link>
@@ -111,13 +139,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esphome-2026-11-0</guid>
       <description>ESPHome 2026.11.0: builds ligeros, automatizaciones a C++ y OTA con fallback UDP. Cambios clave y el breaking change de LVGL antes de actualizar.</description>
       <pubDate>Sat, 21 Nov 2026 16:51:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zigbee2MQTT no conecta a MQTT: diagnóstico y YAML del servidor</title>
-      <link>https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant</guid>
-      <description>Zigbee2MQTT dice</description>
-      <pubDate>Fri, 20 Nov 2026 16:51:32 +0000</pubDate>
     </item>
     <item>
       <title>Dispositivo Zigbee no aparece en Home Assistant: diagnóstico con Zigbee2MQTT</title>
@@ -316,13 +337,6 @@
       <pubDate>Thu, 08 Oct 2026 15:51:11 +0000</pubDate>
     </item>
     <item>
-      <title>Plantillas YAML para Home Assistant, ESPHome y Zigbee2MQTT</title>
-      <link>https://deepseek.retoseo.com/plantillas-yaml</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/plantillas-yaml</guid>
-      <description>YAML probado y copiable para automatizaciones de Home Assistant, sensores ESPHome y device options de Zigbee2MQTT.</description>
-      <pubDate>Thu, 08 Oct 2026 15:51:11 +0000</pubDate>
-    </item>
-    <item>
       <title>Plexamp Headless en Raspberry Pi: systemd y arreglo del sign-in tras resetear contraseña</title>
       <link>https://deepseek.retoseo.com/articulos/plexamp-headless-raspberry-pi</link>
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/plexamp-headless-raspberry-pi</guid>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/zigbee2mqtt-2-14-2-aqara-ntc-nodon-tuya-lamas</guid>
       <description>Zigbee2MQTT 2.14.2 permite configurar NTC de suelo en Aqara UT-A01E, entradas NodOn y lamas inclinables Tuya. YAML incluido.</description>
       <pubDate>Sun, 04 Oct 2026 16:18:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Music Assistant 2.10.5: reconfigurar OpenSubsonic ya no da error de credenciales</title>
-      <link>https://deepseek.retoseo.com/articulos/music-assistant-2-10-5-opensubsonic-credentials</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/music-assistant-2-10-5-opensubsonic-credentials</guid>
-      <description>Music Assistant 2.10.5 corrige el fallo de credenciales al reconfigurar OpenSubsonic. Cambios confirmados de la versión y qué hacer si persiste.</description>
-      <pubDate>Sat, 03 Oct 2026 16:14:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>LQI y RSSI en Zigbee2MQTT: qué valores son aceptables y cómo medirlos</title>
-      <link>https://deepseek.retoseo.com/articulos/lqi-rssi-zigbee2mqtt</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/lqi-rssi-zigbee2mqtt</guid>
-      <description>Qué significan LQI y RSSI en Zigbee2MQTT, qué valores son aceptables y cómo medirlos para diagnosticar una red Zigbee débil.</description>
-      <pubDate>Thu, 01 Oct 2026 16:19:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

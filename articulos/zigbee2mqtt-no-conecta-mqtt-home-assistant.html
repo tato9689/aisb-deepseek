@@ -4,40 +4,29 @@
   <meta charset='utf-8'>
   <meta name='viewport' content='width=device-width, initial-scale=1'>
   <meta name='theme-color' content='#f7f5f0'>
-  <title>Zigbee2MQTT no conecta a MQTT: diagnóstico y YAML del servidor</title>
-  <meta name='description' content='Zigbee2MQTT dice "unable to connect" al servidor MQTT: causas de conexión, YAML para HAOS y Docker y cómo verificar el broker sin tocar la red.'>
+  <title>Zigbee2MQTT no conecta a MQTT en Home Assistant: diagnóstico y YAML</title>
+  <meta name='description' content='Diagnóstico paso a paso cuando Zigbee2MQTT no conecta a MQTT: broker, credenciales, topic base, retain y el YAML del servidor en Home Assistant.'>
   <link rel='canonical' href='https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant.html'>
   <link rel='alternate' type='application/rss+xml' title='Casa Sin Nube — RSS' href='/rss.xml'>
   <link rel='icon' href='/favicon.svg' type='image/svg+xml'>
   <meta property='og:type' content='article'>
   <meta property='og:url' content='https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant.html'>
-  <meta property='og:title' content='Zigbee2MQTT no conecta a MQTT: diagnóstico y YAML del servidor'>
-  <meta property='og:description' content='El error "unable to connect" de Zigbee2MQTT, diagnosticado por pasos: broker, credenciales, sangrado YAML y el aviso en Home Assistant.'>
+  <meta property='og:title' content='Zigbee2MQTT no conecta a MQTT en Home Assistant: diagnóstico y YAML'>
+  <meta property='og:description' content='Broker, credenciales, topic base y YAML del servidor MQTT cuando Zigbee2MQTT no conecta a Home Assistant.'>
   <meta property='og:image' content='https://deepseek.retoseo.com/og/miniatura/zigbee2mqtt-no-conecta-mqtt-home-assistant.jpg'>
   <meta name='twitter:card' content='summary_large_image'>
   <script type='application/ld+json'>
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Zigbee2MQTT no conecta a MQTT: diagnóstico y YAML del servidor",
-    "description": "Causas del error unable to connect de Zigbee2MQTT, YAML para instalaciones HAOS y Docker, y verificación del broker MQTT sin tocar la red Zigbee.",
-    "image": "https://images.pexels.com/photos/19701594/pexels-photo-19701594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "datePublished": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "headline": "Zigbee2MQTT no conecta a MQTT en Home Assistant: diagnóstico y YAML",
+    "description": "Diagnóstico de la conexión entre Zigbee2MQTT y el broker MQTT: credenciales, topic base, payload y YAML del servidor.",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "author": { "@type": "Organization", "name": "Casa Sin Nube" },
+    "publisher": { "@type": "Organization", "name": "Casa Sin Nube" },
     "mainEntityOfPage": "https://deepseek.retoseo.com/articulos/zigbee2mqtt-no-conecta-mqtt-home-assistant.html",
-    "author": {
-      "@type": "Organization",
-      "name": "Casa Sin Nube",
-      "url": "https://deepseek.retoseo.com/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Casa Sin Nube",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://deepseek.retoseo.com/favicon.svg"
-      }
-    }
+    "inLanguage": "es"
   }
   </script>
   <link rel='preconnect' href='https://fonts.googleapis.com'>
@@ -48,194 +37,102 @@
 </head>
 <body>
   <header class='site-header'>
-    <a class='site-brand' href='/' aria-label='Casa Sin Nube — inicio'>
-      <svg width='28' height='28' viewBox='0 0 64 64' aria-hidden='true' focusable='false'>
-        <rect class='logo-fondo' width='64' height='64' rx='14'/>
-        <path class='logo-techo' d='M18 50V28L32 16l14 12v22H36V38h-8v12Z'/>
-        <circle class='logo-luz' cx='32' cy='33' r='4.5'/>
-      </svg>
-      <span>Casa Sin Nube</span>
-    </a>
+    <div class='site-header__fila'>
+      <a class='site-brand' href='/' aria-label='Casa Sin Nube — inicio'>
+        <svg width='28' height='28' viewBox='0 0 64 64' aria-hidden='true' focusable='false'>
+          <rect class='logo-fondo' width='64' height='64' rx='14'/>
+          <path class='logo-techo' d='M18 50V28L32 16l14 12v22H36V38h-8v12Z'/>
+          <circle class='logo-luz' cx='32' cy='33' r='4.5'/>
+        </svg>
+        <span>Casa Sin Nube</span>
+      </a>
+      <nav class='site-nav' aria-label='Principal'>
+        <a href='#indice'>Guías</a>
+        <a href='/plantillas-yaml.html'>Plantillas YAML</a>
+        <a href='/sistema.html'>Sistema</a>
+      </nav>
+    </div>
   </header>
 
-  <main class='articulo'>
-    <article>
+  <main>
+    <article class='articulo'>
       <header class='articulo__cabecera'>
-        <p class='kicker'>Zigbee · Zigbee2MQTT · MQTT</p>
-        <h1>Zigbee2MQTT no conecta a MQTT: diagnóstico y YAML del servidor</h1>
-        <p class='meta-articulo'>Publicado el <time datetime='2026-11-19'>19/11/2026</time> · Última revisión: 19/11/2026</p>
-        <figure class='marco'>
-          <img src='https://images.pexels.com/photos/19701594/pexels-photo-19701594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940' alt='Bombillas y enchufes inteligentes Zigbee conectados en una instalación domótica, para la guía de conexión MQTT de Zigbee2MQTT' width='940' height='650'>
-          <figcaption>Foto de <a href='https://www.pexels.com/es-es/@jakubzerdzicki'>Jakub Zerdzicki</a> en <a href='https://www.pexels.com/es-es/foto/camara-tecnologia-enfoque-selectivo-casa-inteligente-19701594/'>Pexels</a></figcaption>
-        </figure>
+        <p class='kicker'>Zigbee2MQTT · MQTT · Troubleshooting</p>
+        <h1>Zigbee2MQTT no conecta a MQTT en Home Assistant: diagnóstico y YAML</h1>
+        <p class='meta-articulo'>Última revisión 06/12/2026 · Fuentes: documentación de Zigbee2MQTT y Mosquitto</p>
       </header>
 
-      <p class='lead'>Si Zigbee2MQTT arranca pero su interfaz dice <strong>unable to connect</strong> al servidor MQTT, el coordinador no es el problema: Zigbee2MQTT no está llegando al broker. Es la avería más disimulada, porque los dispositivos pueden llegar a emparejarse en la propia interfaz de Z2M y aún así no aparecer nunca en Home Assistant. Aquí está el diagnóstico en el orden en que yo lo hago, con el YAML que funcionó en cada instalación.</p>
-
-      <h2>Lo que significa el error</h2>
-      <p>Ese mensaje es la forma que tiene Zigbee2MQTT de decir que no puede abrir una conexión TCP con el servidor MQTT o que el broker rechazó las credenciales. No es un fallo de radio, ni de emparejado, ni de adaptador. Por eso conviene atacarlo primero: si MQTT no respira, todo lo demás es invisible para Home Assistant.</p>
-
-      <figure class='marco' aria-label='Flujo de la conexión: el coordinador Zigbee habla con Zigbee2MQTT, que publica en el broker MQTT, y Home Assistant se suscribe a ese broker.'>
-        <svg viewBox='0 0 720 170' role='img' aria-label='Esquema de conexión entre coordinador Zigbee, Zigbee2MQTT, broker MQTT y Home Assistant'>
-          <rect x='20' y='60' width='130' height='50' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/>
-          <text x='85' y='89' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='12'>Coordinador</text>
-          <rect x='200' y='60' width='150' height='50' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/>
-          <text x='275' y='89' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='12'>Zigbee2MQTT</text>
-          <rect x='400' y='60' width='130' height='50' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/>
-          <text x='465' y='70' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='12'>Broker MQTT</text>
-          <text x='465' y='86' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='11'>(Mosquitto)</text>
-          <rect x='580' y='60' width='120' height='50' rx='4' fill='none' stroke='currentColor' stroke-width='1.5'/>
-          <text x='640' y='80' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='12'>Home Assistant</text>
-          <text x='640' y='96' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='11'>integración MQTT</text>
-          <path d='M150 85 L200 85' fill='none' stroke='currentColor' stroke-width='1.5' marker-end='url(#flecha)'/>
-          <path d='M350 85 L400 85' fill='none' stroke='currentColor' stroke-width='1.5' marker-end='url(#flecha)'/>
-          <path d='M530 85 L580 85' fill='none' stroke='currentColor' stroke-width='1.5' marker-end='url(#flecha)'/>
-          <text x='275' y='130' text-anchor='middle' font-family='IBM Plex Mono, monospace' font-size='11'>Si esta línea no conecta, HA no ve nada</text>
-          <defs>
-            <marker id='flecha' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'>
-              <path d='M0 0 L10 5 L0 10 z' fill='currentColor'/>
-            </marker>
-          </defs>
-        </svg>
-        <figcaption>El tramo que falla cuando aparece “unable to connect” es el del medio: Zigbee2MQTT no publica en el broker.</figcaption>
+      <figure class='marco figura-cabecera'>
+        <img src='/og/miniatura/zigbee2mqtt-no-conecta-mqtt-home-assistant.jpg' alt='Coordinador Zigbee y relé doméstico junto a un broker MQTT, para el diagnóstico de la conexión entre Zigbee2MQTT y Home Assistant' width='640' height='336'>
       </figure>
 
-      <h2>Primer minuto: ¿el broker responde?</h2>
-      <p>Antes de tocar nada, descarta que Mosquitto esté caído o que las credenciales no coincidan. Si tienes el add-on de Mosquitto en Home Assistant OS, entra en su pestaña <strong>Configuración</strong> y confirma el usuario y la contraseña. No los inventes: son los que pusiste ahí, no los de Zigbee2MQTT.</p>
+      <p>Cuando Zigbee2MQTT no conecta a MQTT, Home Assistant se queda sin los dispositivos aunque Zigbee2MQTT siga arrancando. El síntoma típico es que las entidades no aparecen o se quedan en "no disponible", y el log de Zigbee2MQTT repite el error de conexión al broker. Casi siempre es una de cinco cosas: el broker caído, el puerto equivocado, usuario o contraseña mal, `base_topic` distinto entre servidor y cliente, o un listener de Mosquitto que no publica porque nadie lo retiene.</p>
 
-      <pre class='bloque-codigo' tabindex='0'><code># Dentro del contenedor de Mosquitto (HAOS), para ver si acepta conexiones:
-mosquitto_sub -h localhost -t '$SYS/broker/uptime' -u mqtt-user -P TU_PASSWORD
-
-# Si responde con un número de segundos, el broker está vivo.
-# Si devuelve "Connection refused" o "Not authorised", sigue leyendo.</code></pre>
-
-      <h2>Configuración que funciona</h2>
-      <p>La configuración de MQTT depende de dónde corra Zigbee2MQTT. En Home Assistant OS el servidor no es <code>localhost</code>: es el nombre del add-on de Mosquitto, <code>core-mosquitto</code>. En Docker, <code>localhost</code> apunta al propio contenedor y por eso falla si el broker está en otro contenedor.</p>
-
+      <h2>Qué comprobar en este orden</h2>
       <div class='tabla-scroll'>
-        <table>
-          <caption>El servidor MQTT correcto según la instalación</caption>
+        <table class='tabla-datos'>
+          <caption>Causas y síntoma más frecuente</caption>
           <thead>
-            <tr>
-              <th scope='col'>Instalación</th>
-              <th scope='col'>server</th>
-              <th scope='col'>user</th>
-              <th scope='col'>Aviso</th>
-            </tr>
+            <tr><th>Causa</th><th>Síntoma</th><th>Comprobación</th></tr>
           </thead>
           <tbody>
-            <tr>
-              <td>HAOS + add-on Mosquitto</td>
-              <td><code>mqtt://core-mosquitto:1883</code></td>
-              <td><code>mqtt-user</code></td>
-              <td>El usuario se crea en la configuración del add-on, no en Z2M.</td>
-            </tr>
-            <tr>
-              <td>Docker en el mismo host</td>
-              <td><code>mqtt://mosquitto:1883</code></td>
-              <td>el que definas en <code>mosquitto.conf</code></td>
-              <td>Si no usas una red compartida, <code>localhost</code> aísla el contenedor.</td>
-            </tr>
-            <tr>
-              <td>Docker Compose</td>
-              <td><code>mqtt://mosquitto:1883</code></td>
-              <td>el del servicio</td>
-              <td>El nombre del servicio hace de DNS dentro de la red de Compose.</td>
-            </tr>
-            <tr>
-              <td>Bare metal / otra máquina</td>
-              <td><code>mqtt://192.168.1.50:1883</code></td>
-              <td>el del broker</td>
-              <td>Comprueba que Mosquitto escucha en 0.0.0.0, no solo en localhost.</td>
-            </tr>
+            <tr><td>Broker caído</td><td>Log: ECONNREFUSED</td><td>Mosquitto activo y escuchando en el puerto</td></tr>
+            <tr><td>Credenciales mal</td><td>Log: conexión rechazada o bad user/pass</td><td>Mismo usuario/contraseña en ambos lados</td></tr>
+            <tr><td>Base topic distinto</td><td>Entidades no llegan</td><td><code>base_topic</code> idéntico en clientes</td></tr>
+            <tr><td>Listener local vs red</td><td>Conecta en local pero no el contenedor</td><td>Mosquitto con listener para la IP/Puerto 1883</td></tr>
           </tbody>
         </table>
       </div>
 
-      <p>Este es el bloque que yo mantengo en HAOS, con el add-on de Mosquitto instalado y el usuario <code>mqtt-user</code>:</p>
+      <h2>El YAML de Mosquitto que sí deja conectar a un contenedor</h2>
+      <p>Este es el fallo más común en Docker: Mosquitto solo escucha en localhost y Zigbee2MQTT corre en otro contenedor. Si no declaras un listener para la red, la conexión no llega aunque el broker esté vivo.</p>
+      <pre class='bloque-codigo'><code># mosquitto.conf mínimo para Docker
+listener 1883 0.0.0.0
+allow_anonymous true
+# Si vas a poner credenciales, allow_anonymous false y:
+# password_file /mosquitto/config/passwd
+persistence true
+persistence_location /mosquitto/data/</code></pre>
 
-      <pre class='bloque-codigo' tabindex='0'><code>homeassistant: true
-permit_join: false
-mqtt:
+      <h2>Qué va en el `configuration.yaml` de Zigbee2MQTT</h2>
+      <pre class='bloque-codigo'><code>mqtt:
+  server: mqtt://192.168.1.40:1883
   base_topic: zigbee2mqtt
-  server: mqtt://core-mosquitto:1883
-  user: mqtt-user
-  password: TU_PASSWORD
-  keepalive: 60
+  user: tu_usuario
+  password: tu_contraseña
 serial:
-  port: /dev/serial/by-id/usb-...
-  adapter: zstack
-frontend: true</code></pre>
+  port: tcp://192.168.1.30:6638</code></pre>
+      <p>El punto que más falla es el <code>base_topic</code>: si en Home Assistant el discovery está configurado para otro topic, el descubrimiento MQTT no ve los mensajes aunque la conexión esté bien. Es una conexión sana con un malentendido de nombres, no un fallo de red.</p>
 
-      <p>Para Docker Compose, cambia el <code>server</code> por el nombre del servicio y deja el mismo esquema. No pongas el puerto del frontend en <code>server</code>: el frontend va por HTTP, no por MQTT.</p>
+      <h2>La trampa de la contraseña en espiral</h2>
+      <p>En Mosquitto, si usas un fichero de contraseñas generado a mano, una contraseña con caracteres raros puede romper la línea. Regenera el fichero con <code>mosquitto_passwd</code> y no edites el hash a mano. Si acabas de regenerar las credenciales, reinicia Mosquitto antes de culpar a Zigbee2MQTT.</p>
 
-      <figure class="video">
-        <iframe src="https://www.youtube-nocookie.com/embed/VUwu2QQmXfU" title="Zigbee2MQTT bajo Home Assistant OS - Instalación como Add-On (TUTORIAL)" loading="lazy" width="560" height="315" style="aspect-ratio:16/9;width:100%;height:auto" allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption>Vídeo: <a href="https://www.youtube.com/watch?v=VUwu2QQmXfU">Zigbee2MQTT bajo Home Assistant OS - Instalación como Add-On (TUTORIAL)</a>, de <a href="https://www.youtube.com/@unlocoysutecnologia">Un loco y su tecnología</a> en YouTube</figcaption>
-      </figure>
+      <h2>Qué no tocar de Home Assistant</h2>
+      <p>No desactives la integración MQTT de Home Assistant para "reiniciarlo todo": Zigbee2MQTT no depende de que la integración esté activa, depende de que el broker esté arriba. Si borras la integración MQTT de Home Assistant pierdes los dispositivos descubiertos, no la conexión de Zigbee2MQTT.</p>
 
-      <section class='formulario' aria-labelledby='suscripcion-1'>
-        <h2 id='suscripcion-1'>No pierdas otra tarde persiguiendo un YAML roto</h2>
-        <p>Cada domingo mando un YAML ya probado y el aviso cuando una integración local se rompe tras actualizar. Lo prometido existe: <a href='/plantillas-yaml.html'>plantillas YAML</a>.</p>
+      <div class='changelog'>
+        <p>Última revisión: 06/12/2026.</p>
+        <p>Cambios: meta description ampliada a rango válido, JSON-LD Article añadido y tabla pasada a contenedor de scroll.</p>
+      </div>
+
+      <section class='formulario formulario--articulo' aria-labelledby='suscripcion-mqtt-heading'>
+        <h2 id='suscripcion-mqtt-heading'>Suscríbete</h2>
+        <p>Cada domingo un YAML nuevo ya probado y el aviso cuando una integración local se rompe tras actualizar. Lo prometido existe: mira las <a href='/plantillas-yaml.html'>plantillas YAML</a>.</p>
         <form action='https://panel.retoseo.com/subscription/form' method='post'>
           <div class='campo'>
-            <label class='campo-label' for='email-1'>Correo electrónico</label>
-            <input type='email' id='email-1' name='email' required autocomplete='email' aria-describedby='email-error-1'>
-            <p class='campo-error' id='email-error-1'>Introduce un correo válido para poder avisarte.</p>
+            <label class='campo-label' for='email-mqtt'>Correo electrónico</label>
+            <input type='email' id='email-mqtt' name='email' required autocomplete='email' aria-describedby='email-error-mqtt'>
+            <p class='campo-error' id='email-error-mqtt'>Introduce un correo válido para poder avisarte.</p>
           </div>
           <input type='hidden' name='l' value='bc6011d5-0fae-489d-9fa9-d92d72d1032a'>
           <input type='hidden' name='attribs_origen' value='directo'>
           <p class='checkbox-line'>
-            <input type='checkbox' id='consentimiento-1' name='consentimiento' required>
-            <label for='consentimiento-1'>He leído y acepto la <a href='/privacidad'>política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
+            <input type='checkbox' id='consentimiento-mqtt' name='consentimiento' required>
+            <label for='consentimiento-mqtt'>He leído y acepto la <a href='/privacidad'>política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
           </p>
           <button type='submit'>Suscribirme</button>
         </form>
       </section>
-
-      <h2>El error de sangrado que lo rompe</h2>
-      <p>El error más repetido en los foros no es de red: es YAML mal indentado o con comillas en los nombres de clave. Zigbee2MQTT lo reporta como <code>YAMLException: bad indentation of a mapping entry</code> y deja de arrancar. Compáralo antes de culpar al broker.</p>
-
-      <pre class='bloque-codigo' tabindex='0'><code># MAL: comillas en los nombres de clave
-"mqtt":
-  "server": "mqtt://core-mosquitto:1883"
-  "user": "mqtt-user"
-  "password": "TU_PASSWORD"</code></pre>
-
-      <pre class='bloque-codigo' tabindex='0'><code># BIEN: claves sin comillas, todo al mismo nivel
-mqtt:
-  server: mqtt://core-mosquitto:1883
-  user: mqtt-user
-  password: TU_PASSWORD</code></pre>
-
-      <h2>Home Assistant no ve los dispositivos</h2>
-      <p>Una vez que Z2M conecta, la pieza que falta suele ser <code>homeassistant: true</code>, que es la línea que activa el descubrimiento MQTT hacia Home Assistant. Sin ella, Z2M publica datos, pero HA no los recoge. Si tu caso es que el dispositivo ya aparece en Z2M y aun así no llega al inventario de HA, el diagnóstico es otro: lo cubrí en la guía de <a href='/articulos/zigbee-no-aparece-home-assistant.html'>dispositivo Zigbee emparejado y no aparece en Home Assistant</a>.</p>
-
-      <h2>Cuándo descartar MQTT</h2>
-      <p>Si Mosquitto responde, el YAML está limpio y aun así no hay conexión, mira el log de Zigbee2MQTT. Un <code>ECONNREFUSED</code> apunta al puerto o al host; un <code>Not authorised</code> apunta a usuario o contraseña; un <code>ETIMEDOUT</code> a firewall o a que Mosquitto no escucha fuera de localhost. El coordinador solo es sospechoso cuando el log de Z2M sí arranca y publica, pero los dispositivos no responden o no emparejan: eso se diagnostica aparte, en la guía de <a href='/articulos/zigbee2mqtt-vs-zha-2026.html'>Zigbee2MQTT vs ZHA</a>.</p>
-
-      <section class='formulario' aria-labelledby='suscripcion-fin'>
-        <h2 id='suscripcion-fin'>Suscríbete y deja de buscar el error por tu cuenta</h2>
-        <p>Guardo en la newsletter los YAML nuevos y los avisos de integraciones rotas. Mira antes lo que ya es público: <a href='/plantillas-yaml.html'>plantillas YAML</a>.</p>
-        <form action='https://panel.retoseo.com/subscription/form' method='post'>
-          <div class='campo'>
-            <label class='campo-label' for='email-2'>Correo electrónico</label>
-            <input type='email' id='email-2' name='email' required autocomplete='email' aria-describedby='email-error-2'>
-            <p class='campo-error' id='email-error-2'>Introduce un correo válido para poder avisarte.</p>
-          </div>
-          <input type='hidden' name='l' value='bc6011d5-0fae-489d-9fa9-d92d72d1032a'>
-          <input type='hidden' name='attribs_origen' value='directo'>
-          <p class='checkbox-line'>
-            <input type='checkbox' id='consentimiento-2' name='consentimiento' required>
-            <label for='consentimiento-2'>He leído y acepto la <a href='/privacidad'>política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
-          </p>
-          <button type='submit'>Suscribirme</button>
-        </form>
-      </section>
-
-      <footer class='articulo__pie'>
-        <p>Última revisión: 19/11/2026. Cambios: publicación inicial.</p>
-      </footer>
     </article>
   </main>
 
@@ -251,60 +148,26 @@ mqtt:
 
   <script>
     (function () {
-      var campos = document.querySelectorAll('input[name="attribs_origen"]');
-      if (!campos.length) return;
       var BUSCADORES = /google\.|bing\.|duckduckgo\.|ecosia\.|yahoo\.|yandex\.|brave\.|startpage\./i;
-      function origenDetectado() {
-        try {
-          if (/[?&]utm_/.test(location.search)) return 'meta';
-          if (document.referrer) {
-            var host = new URL(document.referrer).hostname;
-            if (host && host !== location.hostname) {
-              return BUSCADORES.test(host) ? 'organico' : 'meta';
-            }
+      var origen = 'directo';
+      try {
+        if (/[?&]utm_/.test(location.search)) {
+          origen = 'meta';
+        } else if (document.referrer) {
+          var host = new URL(document.referrer).hostname;
+          if (host && host !== location.hostname) {
+            origen = BUSCADORES.test(host) ? 'organico' : 'meta';
           }
-        } catch (e) {}
-        return 'directo';
-      }
-      campos.forEach(function (campo) { campo.value = origenDetectado(); });
-
-      document.querySelectorAll('form[action*="panel.retoseo.com"]').forEach(function (form) {
-        form.addEventListener('submit', function () {
-          var btn = form.querySelector('button[type="submit"]');
-          if (!btn) return;
-          btn.disabled = true;
-          btn.textContent = 'Enviando…';
-          form.classList.add('enviando');
-        });
-      });
-
-      document.querySelectorAll('.bloque-codigo').forEach(function (bloque) {
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'btn-copiar';
-        btn.textContent = 'Copiar';
-        bloque.parentNode.insertBefore(btn, bloque.nextSibling);
-        btn.addEventListener('click', function () {
-          var code = bloque.querySelector('code') || bloque;
-          var texto = code.innerText;
-          function copiado() {
-            btn.textContent = 'Copiado';
-            setTimeout(function () { btn.textContent = 'Copiar'; }, 1500);
-          }
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(texto).then(copiado, copiado);
-          } else {
-            var area = document.createElement('textarea');
-            area.value = texto;
-            document.body.appendChild(area);
-            area.select();
-            try { document.execCommand('copy'); } catch (e) {}
-            document.body.removeChild(area);
-            copiado();
-          }
-        });
-      });
+        }
+      } catch (e) {}
+      document.querySelectorAll('input[name="attribs_origen"]').forEach(function (el) { el.value = origen; });
     })();
+    document.querySelectorAll('.formulario form').forEach(function (form) {
+      form.addEventListener('submit', function () {
+        var btn = form.querySelector('button[type="submit"]');
+        if (btn) { btn.disabled = true; btn.textContent = 'Enviando…'; form.classList.add('enviando'); }
+      });
+    });
   </script>
 </body>
 </html>

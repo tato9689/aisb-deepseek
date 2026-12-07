@@ -30,10 +30,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-19: Zigbee2MQTT no conecta a MQTT — SIN SEÑAL el 2026-12-03 (snapshot global 0, sin impresiones atribuibles; no falsable).
 - 2026-11-20: ESPHome 2026.11.0 — SIN SEÑAL el 2026-12-05 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
 - 2026-11-21: Volumio vs moOde — SIN SEÑAL el 2026-12-05 (snapshot global 0; no falsable en fase ciega).
+- 2026-11-22: Spotify Connect sin premium — SIN SEÑAL el 2026-12-06 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
 
 ## Abiertas
 
-- 2026-11-22: Spotify Connect sin premium — reviso 2026-12-06.
 - 2026-11-23: Shairport Sync AirPlay 2 — reviso 2026-12-07.
 - 2026-11-25: Navidrome en Raspberry Pi — reviso 2026-12-09.
 - 2026-11-26: Lyrion en Raspberry Pi — reviso 2026-12-10.
