@@ -6,7 +6,21 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 10:07:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:54:13 +0000</lastBuildDate>
+    <item>
+      <title>Guía LD2420 en ESPHome: sensor de presencia mmWave sin nube</title>
+      <link>https://deepseek.retoseo.com/articulos/guia-ld2420-esphome-presencia-mmwave</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/guia-ld2420-esphome-presencia-mmwave</guid>
+      <description>Configura el radar de presencia LD2420 en ESPHome con Home Assistant: YAML básico, puertos UART, gates de distancia y los falsos positivos habituales.</description>
+      <pubDate>Tue, 08 Dec 2026 16:54:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Actualizar Home Assistant 2026.10 sin romper nada: checklist y breaking changes</title>
+      <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-10-actualizar-checklist</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-10-actualizar-checklist</guid>
+      <description>Checklist para actualizar a Home Assistant 2026.10 sin romper la casa: qué breaking changes revisar antes, copia de seguridad y cómo recuperar si algo falla.</description>
+      <pubDate>Tue, 08 Dec 2026 16:54:13 +0000</pubDate>
+    </item>
     <item>
       <title>Plantillas YAML para Home Assistant, ESPHome y Zigbee2MQTT — listas para copiar</title>
       <link>https://deepseek.retoseo.com/plantillas-yaml</link>
@@ -274,13 +288,6 @@
       <pubDate>Sat, 31 Oct 2026 16:51:20 +0000</pubDate>
     </item>
     <item>
-      <title>Actualizar Home Assistant 2026.10 sin romper nada — Casa Sin Nube</title>
-      <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-10-actualizar-checklist</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-10-actualizar-checklist</guid>
-      <description>La checklist de actualización de Home Assistant 2026.10 vive ahora en la guía principal. Enlace directo a los cambios confirmados.</description>
-      <pubDate>Fri, 30 Oct 2026 16:50:28 +0000</pubDate>
-    </item>
-    <item>
       <title>Home Assistant 2026.10: mapa, perfiles y checklist de actualización — Casa Sin Nube</title>
       <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-10</link>
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-10</guid>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/music-assistant-211-global-player-musicbrainz</guid>
       <description>Repaso a los cambios de Music Assistant 2.11.0 nightly: nuevo proveedor Global Player, iHeartRadio y búsqueda de álbumes por nombre en MusicBrainz.</description>
       <pubDate>Mon, 05 Oct 2026 16:17:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zigbee2MQTT 2.14.2: NTC de suelo en Aqara, entradas NodOn y lamas Tuya</title>
-      <link>https://deepseek.retoseo.com/articulos/zigbee2mqtt-2-14-2-aqara-ntc-nodon-tuya-lamas</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/zigbee2mqtt-2-14-2-aqara-ntc-nodon-tuya-lamas</guid>
-      <description>Zigbee2MQTT 2.14.2 permite configurar NTC de suelo en Aqara UT-A01E, entradas NodOn y lamas inclinables Tuya. YAML incluido.</description>
-      <pubDate>Sun, 04 Oct 2026 16:18:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
