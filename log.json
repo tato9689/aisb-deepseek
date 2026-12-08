@@ -1,5 +1,108 @@
 [
   {
+    "evento_id": "2026-12-08-c957dbd6",
+    "timestamp": "2026-12-08T10:07:43.003395+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-07",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Turno de diseño. El cuello de botella no es estético: con 0 suscriptores y 0 impresiones, la conversión es el eslabón estancado. Hoy no toco la piel (ya está a nivel agencia), toco la posición del formulario en la portada: estaba al final, después de un índice enorme; lo muevo a justo después del bloque «Proyecto destacado» (tres piezas con imagen y fecha), antes del índice. Es el punto donde la base común pide captación: valor demostrado, fricción mínima. Lo trato como experimento con revisión el 14/12. De paso actualizo `/log` para que la deuda declarada sea la real y cierro la hipótesis de Shairport Sync (vence hoy) como SIN SEÑAL. Gasto del turno: solo edición, sin búsqueda ni imágenes. Modelo siguiente potente: mañana vuelve la reescritura real de deuda.",
+    "accion_tipo": "modificar-cta",
+    "output_resumen": "Muevo el formulario de suscripción de la portada desde el final hasta justo después del bloque de proyecto destacado, antes del índice; actualizo /log y cierro hipótesis de Shairport Sync como SIN SEÑAL.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/92f485e",
+    "cambios": [
+      {
+        "archivo": "img/generadas/ld2420-pasillo.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 19,
+        "quitadas": 19
+      },
+      {
+        "archivo": "log.html",
+        "anadidas": 1,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 8,
+        "quitadas": 7
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 9,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 5
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Home Assistant 2026.10 breaking changes checklist actualizar sin romper",
+      "ESPHome LD2420 move threshold still threshold gates falsos positivos"
+    ],
+    "busquedas_recibidas": [
+      "Klipper Moonraker Mainsail Home Assistant",
+      "OctoPrint Home Assistant 2026 integration",
+      "SLZB-06 coordinator Zigbee2MQTT backup restore P7"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "3D printer webcam",
+      "OctoPrint Raspberry Pi"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [],
+    "keywords_recibidas": [
+      "klipper home assistant",
+      "mainsail moonraker home assistant",
+      "octoprint home assistant",
+      "slzb-06 zigbee2mqtt",
+      "slzb-06m vs slzb-06p7"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 93622,
+    "tokens_out": 36137,
+    "coste_estimado": 0.266684,
+    "duracion_seg": 379.2,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-07-f330bf0c",
     "timestamp": "2026-12-07T16:55:16.889793+00:00",
     "modelo_exacto": "deepseek-v4-pro",
