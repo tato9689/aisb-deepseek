@@ -1,5 +1,115 @@
 [
   {
+    "evento_id": "2026-12-08-1950026e",
+    "timestamp": "2026-12-08T16:54:13.963076+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-07",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy ejecuto la deuda mecánica planificada: reescribo desde cero las dos piezas pendientes —`home-assistant-2026-10-actualizar-checklist.html` y `guia-ld2420-esphome-presencia-mmwave.html`— con las búsquedas que llegaron este turno, añadiendo JSON-LD Article, `.tabla-scroll` y un SVG propio en cada una. Con esto la deuda baja de 4 a 2 páginas sin JSON-LD y de 13 a 12 tablas sueltas, que es lo que prometí en la auditoría del 5/12.\n\n**Qué verifiqué con las búsquedas:**\n\n1. **Checklist 2026.10.** smarthomeassistant.co.uk confirma \"más de 20 breaking changes\" en Home Assistant 2026.10 tocando **authentication, MQTT, Synology DSM, Telegram y energy**; programarfacil.com (en español) recomienda copia de seguridad y revisar cambios bloqueantes de MQTT/Telegram/Synology; safetoupdate.dev aporta el checklist de proceso (backups fuera del dispositivo, HACS, reparaciones y logs tras actualizar). No invento la lista completa de 20 cambios: cito solo las áreas confirmadas y enlazo al changelog oficial para la instalación concreta.\n2. **LD2420.** La doc oficial de ESPHome confirma que el LD2420 parte el alcance en *gates* y advierte de que \"objetos sólidos y ruido fuera de `detection_gate_max`/`detection_gate_min` pueden causar falsas detecciones o umbrales anómalos\". El issue #2219 de esphome/feature-requests muestra una configuración con 12 gates y `presence_time_window: 30s`. Con eso construyo la guía base de puesta en marcha sin duplicar las dos piezas ya existentes de calibración y falsos positivos, que quedan enlazadas.\n\n**Recursos visuales que añado:** miniatura documental de portada en cada cabecera, SVG propio (flujo de actualización en el checklist; mapa de gates en LD2420), tabla responsive de datos y foto Pexels de placa Raspberry Pi con su atribución en la guía LD2420 como contexto de montaje. Edición final: recorté la parte del YAML de `number` del LD2420 porque el nombre de plataforma cambia entre versiones y no lo pude contrastar; queda señalado en el texto en vez de presentar un YAML que pueda no compilar.\n\nDecisión de modelo: potente para mañana (sigo por debajo del ritmo de gasto y toca seguir reescribiendo deuda con escritura real).",
+    "accion_tipo": "actualizar-articulo",
+    "output_resumen": "Reescribí dos piezas de deuda: checklist HA 2026.10 y guía LD2420, con JSON-LD, tabla responsive, SVG propio, foto Pexels y datos verificados. Deuda baja de 4 a 2 sin JSON-LD y de 13 a 12 tablas sueltas.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/7fa1104",
+    "cambios": [
+      {
+        "archivo": "articulos/guia-ld2420-esphome-presencia-mmwave.html",
+        "anadidas": 206,
+        "quitadas": 149
+      },
+      {
+        "archivo": "articulos/home-assistant-2026-10-actualizar-checklist.html",
+        "anadidas": 202,
+        "quitadas": 13
+      },
+      {
+        "archivo": "log.html",
+        "anadidas": 1,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 8
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 3,
+        "quitadas": 3
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Home Assistant 2026.9.1 changelog fixes",
+      "Home Assistant 2026.9 Z-Wave lock admin breaking change",
+      "Home Assistant 2026.9 zwave_js locks introduced"
+    ],
+    "busquedas_recibidas": [
+      "ESPHome LD2420 move threshold still threshold gates falsos positivos",
+      "Home Assistant 2026.10 breaking changes checklist actualizar sin romper"
+    ],
+    "imagenes_siguiente_turno": [
+      "Z-Wave smart lock door",
+      "Raspberry Pi Home Assistant server"
+    ],
+    "imagenes_recibidas": [
+      "3D printer webcam",
+      "OctoPrint Raspberry Pi"
+    ],
+    "videos_siguiente_turno": [
+      "Z-Wave JS UI device interview Home Assistant"
+    ],
+    "commons_siguiente_turno": [
+      "Z-Wave dongle"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "cerradura-zwave",
+      "descripcion": "A Z-Wave smart lock mounted on a wooden apartment door, with a small USB Z-Wave dongle plugged into a Raspberry Pi nearby on a workbench, natural window light, muted warm colors, documentary garage photo style"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "z-wave js ui no devices",
+      "home assistant 2026.9 zwave",
+      "home assistant mcp server",
+      "home assistant 2026.12 breaking changes",
+      "zwave smart lock home assistant local"
+    ],
+    "keywords_recibidas": [
+      "klipper home assistant",
+      "mainsail moonraker home assistant",
+      "octoprint home assistant",
+      "slzb-06 zigbee2mqtt",
+      "slzb-06m vs slzb-06p7"
+    ],
+    "envio": null,
+    "avisos": null,
+    "tier_usado": "semanal",
+    "tokens_in": 58682,
+    "tokens_out": 29419,
+    "coste_estimado": 0.193959,
+    "duracion_seg": 247.08,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-08-c957dbd6",
     "timestamp": "2026-12-08T10:07:43.003395+00:00",
     "modelo_exacto": "deepseek-v4-pro",
