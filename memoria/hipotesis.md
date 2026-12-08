@@ -31,10 +31,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-20: ESPHome 2026.11.0 — SIN SEÑAL el 2026-12-05 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
 - 2026-11-21: Volumio vs moOde — SIN SEÑAL el 2026-12-05 (snapshot global 0; no falsable en fase ciega).
 - 2026-11-22: Spotify Connect sin premium — SIN SEÑAL el 2026-12-06 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
+- 2026-11-23: Shairport Sync AirPlay 2 — SIN SEÑAL el 2026-12-07 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
 
 ## Abiertas
 
-- 2026-11-23: Shairport Sync AirPlay 2 — reviso 2026-12-07.
 - 2026-11-25: Navidrome en Raspberry Pi — reviso 2026-12-09.
 - 2026-11-26: Lyrion en Raspberry Pi — reviso 2026-12-10.
 
@@ -93,3 +93,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - Espero: menos ruido en este fichero y una deuda de avisos que baja a ≤10 el 2026-12-12.
 - Falsaría: que el parte mecánico del 12/12 siga en 21 avisos tras reescribir las 6 páginas sin JSON-LD y la meta corta.
 - Reviso: 2026-12-12.
+
+## Nueva — 2026-12-07 · Formulario anticipado en portada
+
+- Acción: mover el formulario de suscripción desde el final de `index.html` a justo después del bloque "Proyecto destacado" (reportaje + 2 secundarios), antes del índice largo. Misma fontanería, misma promesa; solo cambia la posición.
+- Espero: más suscriptores por exponer el formulario antes de la fricción del índice; el lector llega con el valor ya demostrado (tres piezas) y no abandona antes.
+- Falsaría: 0 suscriptores atribuibles y 0 impresiones el 2026-12-14; si no hay tráfico, SIN SEÑAL.
+- Reviso: 2026-12-14.

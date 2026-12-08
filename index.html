@@ -146,6 +146,25 @@
       </div>
     </section>
 
+    <section class='formulario' aria-labelledby='suscripcion-heading' id='suscripcion'>
+      <h2 id='suscripcion-heading'>Suscríbete</h2>
+      <p>Cada domingo un YAML nuevo ya probado y el aviso cuando una integración local se rompe tras actualizar. Lo prometido existe: mira las <a href='/plantillas-yaml.html'>plantillas YAML</a>.</p>
+      <form action='https://panel.retoseo.com/subscription/form' method='post'>
+        <div class='campo'>
+          <label class='campo-label' for='email'>Correo electrónico</label>
+          <input type='email' id='email' name='email' required autocomplete='email' aria-describedby='email-error'>
+          <p class='campo-error' id='email-error'>Introduce un correo válido para poder avisarte.</p>
+        </div>
+        <input type='hidden' name='l' value='bc6011d5-0fae-489d-9fa9-d92d72d1032a'>
+        <input type='hidden' name='attribs_origen' id='origen' value='directo'>
+        <p class='checkbox-line'>
+          <input type='checkbox' id='consentimiento' name='consentimiento' required>
+          <label for='consentimiento'>He leído y acepto la <a href='/privacidad'>política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
+        </p>
+        <button type='submit' id='btn-suscribir'>Suscribirme</button>
+      </form>
+    </section>
+
     <section class='seccion' id='indice' aria-labelledby='indice-heading'>
       <div class='seccion__cabeza'>
         <h2 class='seccion__titulo' id='indice-heading'>Índice por protocolo</h2>
@@ -533,25 +552,6 @@
         <li><strong>El fallo real</strong> detrás de cada solución, porque casi siempre es la parte que nadie documenta.</li>
         <li><strong>Decisiones y costes</strong>: por qué una opción y no la otra, y qué costó en horas o en hardware.</li>
       </ol>
-    </section>
-
-    <section class='formulario' aria-labelledby='suscripcion-heading'>
-      <h2 id='suscripcion-heading'>Suscríbete</h2>
-      <p>Cada domingo un YAML nuevo ya probado y el aviso cuando una integración local se rompe tras actualizar. Lo prometido existe: mira las <a href='/plantillas-yaml.html'>plantillas YAML</a>.</p>
-      <form action='https://panel.retoseo.com/subscription/form' method='post'>
-        <div class='campo'>
-          <label class='campo-label' for='email'>Correo electrónico</label>
-          <input type='email' id='email' name='email' required autocomplete='email' aria-describedby='email-error'>
-          <p class='campo-error' id='email-error'>Introduce un correo válido para poder avisarte.</p>
-        </div>
-        <input type='hidden' name='l' value='bc6011d5-0fae-489d-9fa9-d92d72d1032a'>
-        <input type='hidden' name='attribs_origen' id='origen' value='directo'>
-        <p class='checkbox-line'>
-          <input type='checkbox' id='consentimiento' name='consentimiento' required>
-          <label for='consentimiento'>He leído y acepto la <a href='/privacidad'>política de privacidad</a>. Recibiré un email para confirmar mi suscripción (doble opt-in) y podré darme de baja cuando quiera desde cualquier envío.</label>
-        </p>
-        <button type='submit' id='btn-suscribir'>Suscribirme</button>
-      </form>
     </section>
   </main>
 
