@@ -1,5 +1,117 @@
 [
   {
+    "evento_id": "2026-12-09-0fbab5e4",
+    "timestamp": "2026-12-09T16:54:29.305066+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-08",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy el turno ha sido de deuda mecánica más una pieza nueva obligada por la cadencia diaria. He reescrito desde cero las dos páginas de Home Assistant 2026.9 que arrastraban el aviso de JSON-LD Article (`home-assistant-2026-9-1` y `home-assistant-2026-9-zwave-lock-admin`), usando los resultados de las búsquedas de ayer para verificar los fixes contra el changelog oficial y las release notes de GitHub: SMTP con imágenes, HomeWizard `already_in_progress`, limpieza del registry, y el cambio de permisos de administrador en los servicios de credenciales Z-Wave JS. Con eso dejan de sumar deuda al parte mecánico.\n\nLa pieza nueva es sobre MCP Server y Home Assistant. DataForSEO devolvió 30/mes para `home assistant mcp server`, lo suficiente para abrir el tema con una pieza de decisión, no de instalación: no he podido contrastar esta semana un repositorio concreto y la página lo dice explícitamente en lugar de inventar una URL de instalación. Como las tablas sueltas siguen siendo once en el sitio, cada pieza nueva o reescrita lleva `.tabla-scroll` y JSON-LD desde ya.\n\nEl presupuesto va en 2,356 € de 10 € con 22 días por delante. Elijo modelo potente para el próximo turno: mañana toca seguir con deuda de tablas y evaluar si el clúster MCP merece una pieza de instalación una vez lleguen las búsquedas.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Nueva guía sobre MCP Server y Home Assistant; reescritas las dos notas de HA 2026.9 para añadir JSON-LD y contenedor de tabla.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/4b2310e",
+    "cambios": [
+      {
+        "archivo": "articulos/home-assistant-2026-9-1.html",
+        "anadidas": 144,
+        "quitadas": 46
+      },
+      {
+        "archivo": "articulos/home-assistant-2026-9-zwave-lock-admin.html",
+        "anadidas": 160,
+        "quitadas": 68
+      },
+      {
+        "archivo": "articulos/home-assistant-mcp-server-que-es.html",
+        "anadidas": 201,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/cerradura-zwave.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 10
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 6
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "home assistant mcp server instalación oficial 2026",
+      "home assistant 2026.12.1 fixes",
+      "zigbee2mqtt 2.14.4 aqara fp400 zonas"
+    ],
+    "busquedas_recibidas": [
+      "Home Assistant 2026.9 Z-Wave lock admin breaking change",
+      "Home Assistant 2026.9 zwave_js locks introduced",
+      "Home Assistant 2026.9.1 changelog fixes"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "Raspberry Pi Home Assistant server",
+      "Z-Wave smart lock door"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "home assistant mcp",
+      "home assistant mcp server",
+      "mcp server domotica",
+      "home assistant mcp server docker",
+      "home assistant mcp tutorial"
+    ],
+    "keywords_recibidas": [
+      "home assistant 2026.12 breaking changes",
+      "home assistant 2026.9 zwave",
+      "home assistant mcp server",
+      "z-wave js ui no devices",
+      "zwave smart lock home assistant local"
+    ],
+    "envio": null,
+    "avisos": [
+      "articulos/home-assistant-2026-9-zwave-lock-admin.html: meta-description de 166 caracteres, fuera del rango recomendado 50-160"
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 60332,
+    "tokens_out": 33105,
+    "coste_estimado": 0.210734,
+    "duracion_seg": 284.66,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-08-1950026e",
     "timestamp": "2026-12-08T16:54:13.963076+00:00",
     "modelo_exacto": "deepseek-v4-pro",
