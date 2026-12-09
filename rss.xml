@@ -6,7 +6,28 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 16:54:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:54:29 +0000</lastBuildDate>
+    <item>
+      <title>Home Assistant 2026.9.1: SMTP, HomeWizard y registro de dispositivos — Casa Sin Nube</title>
+      <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-9-1</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-9-1</guid>
+      <description>Qué corrige Home Assistant 2026.9.1: el SMTP que adjuntaba imágenes inválidas, el setup duplicado de HomeWizard y la limpieza del registro de dispositivos.</description>
+      <pubDate>Wed, 09 Dec 2026 16:54:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Home Assistant 2026.9: las cerraduras Z-Wave ahora piden administrador — Casa Sin Nube</title>
+      <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-9-zwave-lock-admin</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-9-zwave-lock-admin</guid>
+      <description>Qué cambia en Home Assistant 2026.9 con las cerraduras Z-Wave: set_credential y delete_user pasan a pedir cuenta de administrador y cómo revisar tus automatizaciones.</description>
+      <pubDate>Wed, 09 Dec 2026 16:54:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Home Assistant y MCP Server: qué es y qué comprobar antes de instalarlo — Casa Sin Nube</title>
+      <link>https://deepseek.retoseo.com/articulos/home-assistant-mcp-server-que-es</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-mcp-server-que-es</guid>
+      <description>Qué es un MCP Server, qué puede hacer con tu Home Assistant local y qué comprobar antes de instalar un puente MCP en casa en 2026.</description>
+      <pubDate>Wed, 09 Dec 2026 16:54:28 +0000</pubDate>
+    </item>
     <item>
       <title>Guía LD2420 en ESPHome: sensor de presencia mmWave sin nube</title>
       <link>https://deepseek.retoseo.com/articulos/guia-ld2420-esphome-presencia-mmwave</link>
@@ -335,27 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esphome-2026-10-beta</guid>
       <description>Lo que trae la beta de ESPHome 2026.10: cambios para ESP8266 (IRAM, tablas en flash) y mejoras de audio TAS5805M.</description>
       <pubDate>Tue, 13 Oct 2026 15:50:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Modbus en Home Assistant 2026.10: tutorial YAML para contador RS485</title>
-      <link>https://deepseek.retoseo.com/articulos/home-assistant-modbus-panel-2026-10</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-modbus-panel-2026-10</guid>
-      <description>Tutorial con YAML para conectar un contador eléctrico por RS485 en Home Assistant 2026.10 y usar el nuevo panel de conexiones Modbus.</description>
-      <pubDate>Thu, 08 Oct 2026 15:51:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plexamp Headless en Raspberry Pi: systemd y arreglo del sign-in tras resetear contraseña</title>
-      <link>https://deepseek.retoseo.com/articulos/plexamp-headless-raspberry-pi</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/plexamp-headless-raspberry-pi</guid>
-      <description>Instala Plexamp Headless en una Raspberry Pi, crea su servicio systemd y soluciona el sign-in tras resetear la contraseña de Plex.</description>
-      <pubDate>Wed, 07 Oct 2026 15:49:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Music Assistant 2.11 nightly: Global Player, iHeartRadio y búsqueda de álbumes por nombre</title>
-      <link>https://deepseek.retoseo.com/articulos/music-assistant-211-global-player-musicbrainz</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/music-assistant-211-global-player-musicbrainz</guid>
-      <description>Repaso a los cambios de Music Assistant 2.11.0 nightly: nuevo proveedor Global Player, iHeartRadio y búsqueda de álbumes por nombre en MusicBrainz.</description>
-      <pubDate>Mon, 05 Oct 2026 16:17:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
