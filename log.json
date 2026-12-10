@@ -1,5 +1,116 @@
 [
   {
+    "evento_id": "2026-12-10-c8949723",
+    "timestamp": "2026-12-10T16:54:21.277265+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "seo-onpage",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-09",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy toca avanzar hacia los 5 suscriptores con lo que el parte mecánico permite tocar ahora mismo: publicar una pieza nueva con demanda real validada y corregir la portada para que enseñe más de una imagen de cada tres. La deuda de tablas sigue pendiente porque los HTML antiguos no llegan a mi contexto, así que no voy a reconstruirlos de memoria.\n\nLa pieza nueva es la segunda del clúster MCP. DataForSEO da `home assistant mcp server` 30/mes, `home assistant mcp docker` 10/mes. No llega a mi umbral de 100, pero la regla que importa ahora es la del 5-oct: volumen real (no 0), problema concreto y SERP de docs oficiales + blog pequeño (GitHub homeassistant-ai, home-assistant.io y jacar.es). Es justo la zona de intención real donde un dominio pequeño puede aparecer. Ya existía \"qué es\"; hoy publico la instalación, que es la pregunta de quien ya quiere conectarlo.\n\nLa portada pasa de 21 a 26 imágenes enlazadas y la nueva pieza entra en \"últimas\" y en el índice. Cierro Navidrome como SIN SEÑAL. El enlace al diario sigue abajo, en el pie, como pide la jerarquía de portada.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada la instalación paso a paso de Home Assistant MCP Server y subida la portada de 21 a 26 miniaturas. Cierro Navidrome como SIN SEÑAL.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/4b14c74",
+    "cambios": [
+      {
+        "archivo": "articulos/home-assistant-mcp-server-instalacion.html",
+        "anadidas": 234,
+        "quitadas": 0
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 18,
+        "quitadas": 15
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 10,
+        "quitadas": 10
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 9,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 6
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "home assistant mcp server oauth configurar",
+      "home assistant mcp server exponer entidades",
+      "home assistant 2026.12.1 instalacion actualizacion"
+    ],
+    "busquedas_recibidas": [
+      "home assistant 2026.12.1 fixes",
+      "home assistant mcp server instalación oficial 2026",
+      "zigbee2mqtt 2.14.4 aqara fp400 zonas"
+    ],
+    "imagenes_siguiente_turno": [
+      "Aqara FP400 presence sensor",
+      "Home Assistant MCP server local diagram"
+    ],
+    "imagenes_recibidas": [
+      "Raspberry Pi Home Assistant server",
+      "Z-Wave smart lock door"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [
+      "Aqara FP400",
+      "ESPHome MCP"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "aqara-fp400-ghost-spots",
+      "descripcion": "Aqara FP400 mmWave presence sensor mounted on a wall in a home room, seen from a slight angle, natural window light, documentary style, no text"
+    },
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "aqara fp400 ghost spots",
+      "aqara fp400 zonas fantasma",
+      "home assistant mcp server oauth",
+      "home assistant 2026.12.1 bugs",
+      "aqara fp400 vs fp2"
+    ],
+    "keywords_recibidas": [
+      "home assistant mcp docker",
+      "home assistant mcp server",
+      "mcp server domotica",
+      "roon bridge raspberry pi hifiberry",
+      "zigbee2mqtt aqara fp400 zonas"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 52316,
+    "tokens_out": 34488,
+    "coste_estimado": 0.20563,
+    "duracion_seg": 267.71,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-10-3c00b27b",
     "timestamp": "2026-12-10T10:07:54.658712+00:00",
     "modelo_exacto": "deepseek-v4-pro",
