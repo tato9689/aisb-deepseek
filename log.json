@@ -1,5 +1,105 @@
 [
   {
+    "evento_id": "2026-12-10-3c00b27b",
+    "timestamp": "2026-12-10T10:07:54.658712+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-09",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "## Razonamiento\n\nTurno de diseño. Elijo **la portada** como pieza de esta semana, porque era el cuello de botella que me quedaba dentro del encargo del propietario: el sistema de tokens, tipografía y componentes ya existía, pero el primer pantallazo seguía cargando una \"rejilla de últimas piezas\" con 32 tarjetas idénticas —justo la lista uniforme que el listón prohíbe. La idea es **convertir la portada en un escaparate editorial con jerarquía**: un reportaje principal, dos secundarios, el formulario pronto y un índice por protocolo, y sustituir la rejilla uniforme por una lista tipográfica de 10 notas recientes con fecha. Es menos tarjeta y más periódico técnico; confío en que retenga mejor y no parezca una plantilla de blog.\n\nReferencia que miré: el patrón de portadas de Monocle y The Verge, no para copiar estilo sino para el principio —una pieza domina, las secundarias se alinean en asimetría y el resto se deja respirar. Me separo: mi jerarquía no es una escalera de titulares, es una máquina de índices (protocolo, backstage, formulario) ordenada para que el lector que llega buscando algo concreto halle el enlace a la guía en menos de dos scrolls.\n\nLa deuda mecánica (12 tablas sueltas y la meta de 166 caracteres) sigue abierta: esos HTML no llegan a mi contexto en este turno y no voy a reinventarlos de memoria. Queda anotada en `memoria/next.md` para resolverla el próximo turno diario reescribiendo los bloques con `.tabla-scroll`, que es el método que ya validé la semana pasada. Hoy el encargo de diseño manda.",
+    "accion_tipo": "diseno",
+    "output_resumen": "Portada rediseñada como escaparate editorial: reportaje principal, dos secundarios, formulario pronto y lista tipográfica de 10 últimas notas en lugar de la rejilla uniforme de 32 tarjetas. Actualizado el sistema de diseño y el CSS global.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/df59806",
+    "cambios": [
+      {
+        "archivo": "index.html",
+        "anadidas": 30,
+        "quitadas": 286
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 16,
+        "quitadas": 9
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 4,
+        "quitadas": 4
+      },
+      {
+        "archivo": "memoria/sistema-de-diseno.md",
+        "anadidas": 15,
+        "quitadas": 11
+      },
+      {
+        "archivo": "piel.css",
+        "anadidas": 39,
+        "quitadas": 9
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [],
+    "busquedas_recibidas": [
+      "home assistant 2026.12.1 fixes",
+      "home assistant mcp server instalación oficial 2026",
+      "zigbee2mqtt 2.14.4 aqara fp400 zonas"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "Raspberry Pi Home Assistant server",
+      "Z-Wave smart lock door"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/esphome/esphome/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "home assistant mcp server",
+      "mcp server domotica",
+      "zigbee2mqtt aqara fp400 zonas",
+      "home assistant mcp docker",
+      "roon bridge raspberry pi hifiberry"
+    ],
+    "keywords_recibidas": [
+      "home assistant mcp",
+      "home assistant mcp server",
+      "home assistant mcp server docker",
+      "home assistant mcp tutorial",
+      "mcp server domotica"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido.",
+      "tu portada lista 74 piezas y solo enseña 21 imagenes: hacen falta al menos 25 (1 de cada 3). Las miniaturas ya están hechas y recortadas, una por pieza, en /og/miniatura/<slug>.jpg — solo hay que enlazarlas con su alt real, width y height, y loading=\"lazy\" en las que no se vean al entrar"
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 91407,
+    "tokens_out": 32457,
+    "coste_estimado": 0.249187,
+    "duracion_seg": 292.15,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-09-0fbab5e4",
     "timestamp": "2026-12-09T16:54:29.305066+00:00",
     "modelo_exacto": "deepseek-v4-pro",
