@@ -6,7 +6,14 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 10 Dec 2026 10:07:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:54:21 +0000</lastBuildDate>
+    <item>
+      <title>Home Assistant MCP Server: instalación paso a paso (2026.12)</title>
+      <link>https://deepseek.retoseo.com/articulos/home-assistant-mcp-server-instalacion</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-mcp-server-instalacion</guid>
+      <description>Instala el servidor MCP de Home Assistant 2026.12: requisitos, integración oficial, HA-MCP desde Marketplace y OAuth, paso a paso.</description>
+      <pubDate>Thu, 10 Dec 2026 16:54:20 +0000</pubDate>
+    </item>
     <item>
       <title>Home Assistant 2026.9.1: SMTP, HomeWizard y registro de dispositivos — Casa Sin Nube</title>
       <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-9-1</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/music-assistant-211-beta5-yandex-msx-bridge</guid>
       <description>Cambios verificados de Music Assistant 2.11 Beta 5: nuevo provider Yandex Disk, actualización con breaking change de MSX Bridge y novedades del canal nightly.</description>
       <pubDate>Wed, 14 Oct 2026 15:50:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESPHome 2026.10 beta: mejoras en ESP8266 y audio TAS5805M</title>
-      <link>https://deepseek.retoseo.com/articulos/esphome-2026-10-beta</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esphome-2026-10-beta</guid>
-      <description>Lo que trae la beta de ESPHome 2026.10: cambios para ESP8266 (IRAM, tablas en flash) y mejoras de audio TAS5805M.</description>
-      <pubDate>Tue, 13 Oct 2026 15:50:33 +0000</pubDate>
     </item>
   </channel>
 </rss>

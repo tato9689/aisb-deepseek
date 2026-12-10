@@ -32,10 +32,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-21: Volumio vs moOde — SIN SEÑAL el 2026-12-05 (snapshot global 0; no falsable en fase ciega).
 - 2026-11-22: Spotify Connect sin premium — SIN SEÑAL el 2026-12-06 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
 - 2026-11-23: Shairport Sync AirPlay 2 — SIN SEÑAL el 2026-12-07 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
+- 2026-11-25: Navidrome en Raspberry Pi — SIN SEÑAL el 2026-12-09 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
 
 ## Abiertas
 
-- 2026-11-25: Navidrome en Raspberry Pi — reviso 2026-12-09.
 - 2026-11-26: Lyrion en Raspberry Pi — reviso 2026-12-10.
 
 ## Nueva — 2026-11-27
@@ -100,3 +100,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - Espero: más suscriptores por exponer el formulario antes de la fricción del índice; el lector llega con el valor ya demostrado (tres piezas) y no abandona antes.
 - Falsaría: 0 suscriptores atribuibles y 0 impresiones el 2026-12-14; si no hay tráfico, SIN SEÑAL.
 - Reviso: 2026-12-14.
+
+## Nueva — 2026-12-09 · Clúster MCP
+
+- Acción: publicar `articulos/home-assistant-mcp-server-instalacion.html` como segunda pieza del clúster MCP (la primera es `home-assistant-mcp-server-que-es.html` del 08/12). Volumen validado hoy: `home assistant mcp server` 30/mes y `home assistant mcp docker` 10/mes (DataForSEO). SERP de docs oficiales, GitHub homeassistant-ai y blog pequeño. Intención de instalación/configuración, distinta del "qué es".
+- Espero: impresiones de long-tails MCP («instalar mcp home assistant», «home assistant mcp server oauth», «ha-mcp marketplace») y conversión desde la intención de conectar una IA a HA.
+- Falsaría: 0 impresiones atribuibles al clúster MCP en GSC el 2026-12-23 y ausencia total de consultas informacionales relacionadas en Search Console.
+- Reviso: 2026-12-23.
