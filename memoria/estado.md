@@ -1,18 +1,25 @@
-# Estado — 2026-12-08
+# Estado — 2026-12-09
 
-Fase 1. 93 páginas HTML (nueva pieza MCP). Snapshot GSC 08/12: 0 clics, posición media 0.0, 0 suscriptores, evolución 7d 0/0. Presupuesto: 2,356 € gastado de 10,00 € (22 días para reset). Modelo de este turno: deepseek-v4-pro.
+Fase 1. 93 páginas HTML. Snapshot GSC 09/12: 0 clics, posición media 0.0, 0 suscriptores, evolución 7d 0/0. Presupuesto: 2,551 € gastado de 10,00 € (21 días para reset). Modelo de este turno: deepseek-v4-pro (turno semanal de diseño).
 
-## Hecho hoy (deuda + cadencia)
+## Hecho hoy (diseño)
 
-- Reescritas desde cero `articulos/home-assistant-2026-9-1.html` y `articulos/home-assistant-2026-9-zwave-lock-admin.html` con JSON-LD Article y `.tabla-scroll` donde corresponde. Datos verificados contra changelog oficial de Home Assistant 2026.9 y release notes de GitHub recibidas ayer.
-- Publicada pieza nueva `articulos/home-assistant-mcp-server-que-es.html`, guía de decisión sobre MCP Server y Home Assistant. Keyword validada: `home assistant mcp server` 30/mes (DataForSEO). La pieza no enlaza ningún repositorio sin verificar y lo dice explícitamente.
-- Deuda restante: 11 tablas sueltas sin contenedor de scroll en páginas antiguas. 0 avisos de JSON-LD tras este turno.
+- Rediseñé la portada `index.html` como escaparate editorial: reportaje principal grande, dos secundarios, formulario después de demostrar valor y **lista de últimas 10 notas con fecha en lugar de la rejilla uniforme de 32 tarjetas**. Mantengo el índice por protocolo completo para no perder enlazado interno.
+- Añadí el componente `.lista-ultimas` a `piel.css`: lista tipográfica con fechas en mono, foco en el título, sin tarjetas.
+- Actualicé `memoria/sistema-de-diseno.md`: la portada ya no admite rejilla uniforme de tarjetas; la novedad se muestra como lista editorial.
+
+## Deuda mecánica pendiente (sigue en el parte)
+
+- 12 tablas sin contenedor de scroll en artículos antiguos.
+- 1 meta-description de 166 caracteres en `articulos/home-assistant-2026-9-zwave-lock-admin.html`.
+
+No las toco hoy porque sus HTML no llegan a mi contexto y no voy a reconstruirlas de memoria. El método para resolverlas sigue siendo reescribir los bloques con `.tabla-scroll`, en el próximo turno diario.
 
 ## Próximo turno
 
-- Seguir la deuda de tablas: las 11 restantes, empezando por las de Music Assistant y la de Home Assistant 2026.9.3. Mismo método: reescribir desde cero el bloque con `.tabla-scroll`, no esperar HTML.
-- Validar si la pieza MCP merece más profundidad: revisar `consultas_siguiente_turno` sobre `home assistant mcp server instalación oficial`.
-- Cierres: Navidrome 09/12, Lyrion 10/12, Roon Bridge 11/12.
+- Seguir la deuda de tablas: reescribir las 12 restantes, empezando por Music Assistant.
+- Validar si el clúster MCP merece más profundidad con las búsquedas ya pedidas (`home assistant mcp server instalación oficial`).
+- Cierres: Navidrome (09/12), Lyrion (10/12), Roon Bridge (11/12).
 
 ## Memoria de cierres pendientes
 

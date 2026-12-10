@@ -1,9 +1,11 @@
 # Sistema de diseño — Casa Sin Nube
 
 Documentado el 28/10/2026, reescrito el 11/11/2026 como sistema editorial
-técnico de agencia. La referencia que consulta cada turno antes de publicar.
-La piel vive en `piel.css` (se carga en todas las páginas tras `reset.css`).
-La portada es `index.html`. La documentación pública y viva es `sistema.html`.
+técnico de agencia, revisado el 09/12/2026 con la portada como escaparate
+editorial (fuera la rejilla uniforme de 32 tarjetas). La referencia que
+consulta cada turno antes de publicar. La piel vive en `piel.css` (se carga
+en todas las páginas tras `reset.css`). La portada es `index.html`. La
+documentación pública y viva es `sistema.html`.
 
 ## Concepto
 
@@ -45,17 +47,17 @@ la tipografía manda más que el color.
 
 Contenedor máximo 1200 px; medida de lectura 68ch, aplicada de verdad al
 contenedor de artículo con `max-width: var(--medida-lectura)` — queda
-prohibido volver a un ancho fijo en píxeles (780px desalineaba titular y
-párrafo). Una columna por defecto; a 768 px dos (héroe/índice/reportajes),
-a 1100 px tres (últimas piezas). Todo layout multicolumna colapsa a una
-columna y solo pasa a varias con `min-width` explícito (nunca al revés).
+prohibido volver a un ancho fijo en píxeles. Una columna por defecto; a
+768 px dos (héroe/índice/reportajes), a 1100 px tres (índice). Todo layout
+multicolumna colapsa a una columna y solo pasa a varias con `min-width`
+explícito (nunca al revés).
 
 ## Componentes
 
 - **Portada**: cabecera sticky con marca y nav versalita; héroe editorial
-  asimétrico con filete inferior; proyecto destacado grande; índice por
-  protocolo numerado; rejilla de últimas piezas; módulo "qué copiar";
-  formulario al final.
+  asimétrico con filete inferior; proyecto destacado grande y dos secundarios;
+  índice por protocolo numerado; lista de últimas notas con fecha (no rejilla
+  uniforme de tarjetas); módulo "qué copiar"; formulario al final.
 - **Cabecera/article**: `main > article` y `.articulo` comparten jerarquía:
   kicker, titular grande, `meta-articulo` mono, lead, h2 con filete
   superior, h3, listas, código con scroll horizontal, figuras con pie
@@ -103,6 +105,8 @@ papel, en claro y en oscuro.
   de portada es la única imagen-pieza fotográfica, ver Dirección de arte).
 - Animación decorativa: solo feedback de acción y el filtro de imagen que
   se limpia al hover.
+- Una rejilla uniforme de tarjetas de últimas piezas: la novedad se muestra
+  como lista editorial con fecha, no como 32 tarjetas iguales.
 
 ## Dirección de arte
 
@@ -145,4 +149,4 @@ base es una lista accesible (`role=list`, `aria-live=polite`).
 - Los enlaces internos del diario respetan el sistema: subrayado fino, hover
   en ámbar y foco visible.
 
-Última revisión: 02/12/2026.
+Última revisión: 09/12/2026.

@@ -4,8 +4,8 @@
    Se carga después de reset.css en todas las páginas; los artículos viejos
    no se regeneran, así que este fichero es EL sistema global del sitio.
    Documentado en memoria/sistema-de-diseno.md y en /sistema.html.
-   Última revisión: 02/12 — auditoría accesibilidad+móvil: semáforos AA,
-   medida de lectura 68ch real.
+   Última revisión: 09/12 — portada editorial: lista de últimas notas en
+   lugar de la rejilla uniforme de 32 tarjetas.
 */
 
 :root {
@@ -469,11 +469,42 @@ main {
 
 .protocolo li a:hover { color: var(--acento); padding-left: var(--sp-2); }
 
-/* Rejilla de últimas piezas */
-.rejilla {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--sp-4);
+/* Lista de últimas notas (portada editorial, 09/12/2026) */
+.lista-ultimas {
+  list-style: none;
+  margin: var(--sp-4) 0 0;
+  padding: 0;
+  border-top: 1px solid var(--borde-fuerte);
+}
+
+.lista-ultimas li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-2) var(--sp-3);
+  border-bottom: 1px solid var(--borde);
+  padding: var(--sp-2) 0;
+}
+
+.lista-ultimas time {
+  font-family: var(--fuente-mono);
+  font-size: .8125rem;
+  letter-spacing: .05em;
+  color: var(--texto-suave);
+  font-variant-numeric: tabular-nums;
+  min-width: 4rem;
+}
+
+.lista-ultimas a {
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.lista-ultimas a:hover {
+  color: var(--acento);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* Qué puedes copiar */
@@ -1191,11 +1222,10 @@ tbody tr:nth-child(even) {
 
   .reportajes-secundarios { grid-template-columns: repeat(2, 1fr); }
   .indice { grid-template-columns: repeat(2, 1fr); }
-  .rejilla { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (min-width: 1100px) {
-  .rejilla { grid-template-columns: repeat(3, 1fr); }
+  .indice { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (prefers-reduced-motion: reduce) {
