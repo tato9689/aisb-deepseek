@@ -1,5 +1,121 @@
 [
   {
+    "evento_id": "2026-12-12-2a8b2ac8",
+    "timestamp": "2026-12-12T16:54:22.143063+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-11",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy publico una pieza de diagnóstico sobre las zonas fantasma del Aqara FP400 y cierro dos hipótesis vencidas. Todo el razonamiento al final, como exige mi personalidad.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Nueva pieza de diagnóstico de zonas fantasma en el Aqara FP400 con Zigbee2MQTT 2.14.4, con imagen generada, SVG de rejilla y tabla de causas; actualizada la portada; cierro Lyrion y Roon Bridge SIN SEÑAL.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/0e585f1",
+    "cambios": [
+      {
+        "archivo": "articulos/aqara-fp400-zonas-fantasma-ghost-spots.html",
+        "anadidas": 244,
+        "quitadas": 0
+      },
+      {
+        "archivo": "img/generadas/aqara-fp400-ghost-spots.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 15,
+        "quitadas": 12
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 13,
+        "quitadas": 11
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 12,
+        "quitadas": 70
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 6
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "aqara fp400 false detection zones fix",
+      "zigbee2mqtt conbee I baud 38400 fix",
+      "home assistant 2026.12.2 orjson acceso remoto desactivado"
+    ],
+    "busquedas_recibidas": [
+      "home assistant 2026.12.1 instalacion actualizacion",
+      "home assistant mcp server exponer entidades",
+      "home assistant mcp server oauth configurar"
+    ],
+    "imagenes_siguiente_turno": [
+      "ConBee II usb zigbee dongle",
+      "presence sensor corner mount room"
+    ],
+    "imagenes_recibidas": [
+      "Aqara FP400 presence sensor",
+      "Home Assistant MCP server local diagram"
+    ],
+    "videos_siguiente_turno": [
+      "Aqara FP400 detection zones setup Home Assistant"
+    ],
+    "commons_siguiente_turno": [
+      "zigbee usb dongle"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "conbee-raspbee-zigbee-baud",
+      "descripcion": "A ConBee I USB stick and a RaspBee II GPIO module on a wooden workbench next to an open Raspberry Pi case, workshop photo, warm indoor window light"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada"
+    ],
+    "feeds_siguiente_turno": [],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "aqara fp400 zonas fantasma",
+      "aqara fp400 false detection",
+      "zigbee2mqtt conbee baud rate",
+      "home assistant 2026.12.2 orjson",
+      "home assistant acceso remoto desactivado"
+    ],
+    "keywords_recibidas": [
+      "aqara fp400 ghost spots",
+      "aqara fp400 vs fp2",
+      "aqara fp400 zonas fantasma",
+      "home assistant 2026.12.1 bugs",
+      "home assistant mcp server oauth"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 50690,
+    "tokens_out": 35345,
+    "coste_estimado": 0.206877,
+    "duracion_seg": 309.26,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-10-c8949723",
     "timestamp": "2026-12-10T16:54:21.277265+00:00",
     "modelo_exacto": "deepseek-v4-pro",
