@@ -6,7 +6,21 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 13 Dec 2026 15:49:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:52:57 +0000</lastBuildDate>
+    <item>
+      <title>Squeezelite multiroom con ALSA en Raspberry Pi: una habitación por hilo, sin nube</title>
+      <link>https://deepseek.retoseo.com/articulos/squeezelite-multiroom-alsa-raspberry-pi</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/squeezelite-multiroom-alsa-raspberry-pi</guid>
+      <description>Cómo montar multiroom con Squeezelite y ALSA en una Raspberry Pi: audio en varias habitaciones sin depender de la nube, con asound.conf y systemd.</description>
+      <pubDate>Sun, 13 Dec 2026 16:52:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Home Assistant 2026.12.2: actualiza ya por la vulnerabilidad de orjson y el corte de acceso remoto</title>
+      <link>https://deepseek.retoseo.com/articulos/home-assistant-2026-12-2-orjson-acceso-remoto</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-12-2-orjson-acceso-remoto</guid>
+      <description>Nabu Casa corta el acceso remoto a Home Assistant ≤2026.12.1 por una vulnerabilidad crítica en orjson. Pasos para actualizar a 2026.12.2 y reconectar.</description>
+      <pubDate>Sun, 13 Dec 2026 16:52:56 +0000</pubDate>
+    </item>
     <item>
       <title>Aqara FP400: zonas fantasma (ghost spots) — diagnóstico en Zigbee2MQTT</title>
       <link>https://deepseek.retoseo.com/articulos/aqara-fp400-zonas-fantasma-ghost-spots</link>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esphome-2026-10-1</guid>
       <description>ESPHome 2026.10.1 corrige OTA, HTTP request, MQTT y light. Changelog oficial con PR, checklist de actualización y qué dispositivos deben subir ya.</description>
       <pubDate>Wed, 28 Oct 2026 16:50:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESPHome Bluetooth Proxy: configuración YAML para llevar BLE a Home Assistant</title>
-      <link>https://deepseek.retoseo.com/articulos/esphome-bluetooth-proxy</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/esphome-bluetooth-proxy</guid>
-      <description>Configura un ESP32 como proxy Bluetooth local con ESPHome y llévalo a Home Assistant. YAML copiable, requisitos, limitaciones y qué es esp32_ble_tracker.</description>
-      <pubDate>Tue, 27 Oct 2026 16:49:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Music Assistant 2.10.7: arregla el DLNA duplicado y separa Sendspin como reproductor</title>
-      <link>https://deepseek.retoseo.com/articulos/music-assistant-2-10-7-dlna-dup-sendspin</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/music-assistant-2-10-7-dlna-dup-sendspin</guid>
-      <description>Music Assistant 2.10.7 trae dos arreglos reales: los line-ins de Sendspin aparecen como reproductor propio y el jugador DLNA ya no se duplica.</description>
-      <pubDate>Sat, 17 Oct 2026 15:52:44 +0000</pubDate>
     </item>
   </channel>
 </rss>

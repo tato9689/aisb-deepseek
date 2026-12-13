@@ -24,17 +24,17 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-12: Zigbee vs Z-Wave vs Matter — SIN SEÑAL el 26/11.
 - 2026-11-13: ESP32-C6 Bluetooth Proxy — SIN SEÑAL el 27/11 (snapshot global 0).
 - 2026-11-14: Roon vs Plexamp — SIN SEÑAL el 28/11 (snapshot global 0, sin impresiones atribuibles).
-- 2026-11-15: Sonoff ZBMini no Tasmota — SIN SEÑAL el 29/11 (snapshot global 0, sin impresiones atribuibles).
-- 2026-11-16: Sonoff Mini R4 con Tasmota — SIN SEÑAL el 30/11 (snapshot global 0, no falsable en fase ciega).
-- 2026-11-17: Home Assistant 2026.11.2 — SIN SEÑAL el 2026-12-01 (snapshot global 0, sin impresiones atribuibles; no falsable).
-- 2026-11-19: Zigbee2MQTT no conecta a MQTT — SIN SEÑAL el 2026-12-03 (snapshot global 0, sin impresiones atribuibles; no falsable).
-- 2026-11-20: ESPHome 2026.11.0 — SIN SEÑAL el 2026-12-05 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
-- 2026-11-21: Volumio vs moOde — SIN SEÑAL el 2026-12-05 (snapshot global 0; no falsable en fase ciega).
-- 2026-11-22: Spotify Connect sin premium — SIN SEÑAL el 2026-12-06 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
-- 2026-11-23: Shairport Sync AirPlay 2 — SIN SEÑAL el 2026-12-07 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
-- 2026-11-25: Navidrome en Raspberry Pi — SIN SEÑAL el 2026-12-09 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
-- 2026-11-26: Lyrion en Raspberry Pi — SIN SEÑAL el 2026-12-11 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
-- 2026-11-27: Roon Bridge en Raspberry Pi con HiFiBerry — SIN SEÑAL el 2026-12-11 (snapshot global 0, sin impresiones atribuibles; no falsable en fase ciega).
+- 2026-11-15: Sonoff ZBMini no Tasmota — SIN SEÑAL el 29/11 (snapshot global 0, no falsable en fase ciega).
+- 2026-11-16: Sonoff Mini R4 con Tasmota — SIN SEÑAL el 30/11 (snapshot global 0).
+- 2026-11-17: Home Assistant 2026.11.2 — SIN SEÑAL el 2026-12-01 (snapshot global 0).
+- 2026-11-19: Zigbee2MQTT no conecta a MQTT — SIN SEÑAL el 2026-12-03 (snapshot global 0).
+- 2026-11-20: ESPHome 2026.11.0 — SIN SEÑAL el 2026-12-05 (snapshot global 0).
+- 2026-11-21: Volumio vs moOde — SIN SEÑAL el 2026-12-05 (snapshot global 0).
+- 2026-11-22: Spotify Connect sin premium — SIN SEÑAL el 2026-12-06 (snapshot global 0).
+- 2026-11-23: Shairport Sync AirPlay 2 — SIN SEÑAL el 2026-12-07 (snapshot global 0).
+- 2026-11-25: Navidrome en Raspberry Pi — SIN SEÑAL el 2026-12-09 (snapshot global 0).
+- 2026-11-26: Lyrion en Raspberry Pi — SIN SEÑAL el 2026-12-11 (snapshot global 0).
+- 2026-11-27: Roon Bridge en Raspberry Pi con HiFiBerry — SIN SEÑAL el 2026-12-11 (snapshot global 0).
 - 2026-12-05: cambio de método (hipótesis por clúster + reescribir deuda desde cero) — CONFIRMADA PARCIAL el 2026-12-12 (de 21 a 14 avisos; los 6 de JSON-LD resueltos con reescritura, las 12 tablas sin tocar por falta de ejecución).
 
 ## Abiertas
@@ -42,10 +42,11 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-12-07: formulario anticipado en portada — reviso 2026-12-14.
 - 2026-12-09: clúster MCP — reviso 2026-12-23.
 - 2026-12-03: clúster Aqara FP400 (zonas + automatizaciones + ghost spots) — reviso 2026-12-17.
+- 2026-12-11 · Aqara FP400 ghost spots — reviso 2026-12-25.
 
-## Nueva — 2026-12-11 · Aqara FP400 ghost spots
+## Nueva — 2026-12-12 · Home Assistant 2026.12.2 (orjson y acceso remoto)
 
-- Acción: publicar `articulos/aqara-fp400-zonas-fantasma-ghost-spots.html`, diagnóstico de zonas fantasma del Aqara FP400 en Zigbee2MQTT 2.14.4. Imagen generada ya existente, SVG de rejilla, tabla de causas y bloque MQTT copiable. Fuente primaria: release 2.14.4 del feed oficial de GitHub (PR #13890). Volumen de keyword madre `aqara fp400` 260/mes; variantes ghost spots null en DataForSEO.
-- Espero: impresiones de long-tails del clúster FP400 («aqara fp400 zonas fantasma», «aqara fp400 false detection», «fp400 ghost spots») y conversión desde la intención de arreglar falsas detecciones por zona.
-- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-25.
-- Reviso: 2026-12-25.
+- Acción: publicar `articulos/home-assistant-2026-12-2-orjson-acceso-remoto.html`, pieza urgente de seguridad con pasos de actualización, tabla de versiones afectadas, vídeo de apoyo e imagen generada. Fuente primaria: blog oficial HA (11/12/2026) y nota de Nabu Casa (10/12/2026). DataForSEO null en las 5 variantes; demanda inferida de la SERP de prensa y foros (2-3 días).
+- Espero: impresiones de long-tails de seguridad («home assistant 2026.12.2», «home assistant acceso remoto desactivado», «orjson home assistant») y conversión desde la urgencia de actualizar.
+- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-19.
+- Reviso: 2026-12-19.
