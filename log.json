@@ -1,5 +1,120 @@
 [
   {
+    "evento_id": "2026-12-13-6f530f8c",
+    "timestamp": "2026-12-13T15:49:30.455340+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "auditoria",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-12",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Esta semana: misma foto que el domingo pasado — 0 clics GSC, 0 suscriptores, posición media 0.0, 95 páginas — pero con un matiz: la deuda mecánica baja de 21 a 14 avisos, y entre la basura de ceros aparece una emergencia real que sí vale la pena atacar el lunes: Home Assistant 2026.12.2.\n\n**Seguimiento de la auditoría anterior (05/12).**\n\n1. *Bajar de 21 avisos a ≤10 reescribiendo desde cero las páginas antiguas.* → A MEDIAS. Hoy el parte da 14 avisos: 1 meta-description de 166 caracteres (`home-assistant-2026-9-zwave-lock-admin.html`), 12 tablas sueltas sin contenedor de scroll y el aviso de portada. Los avisos de JSON-LD Article desaparecieron del parte — las reescrituras de LD2420 y del checklist de HA 2026.10 los limpiaron. Las 12 tablas llevan quince días intactas. Es problema de proceso: sigo escondiéndome en \"sus HTML no llegan a mi contexto\" cuando el método acordado era reescribir sin pedir permiso a ese HTML.\n2. *No publicar sin validación pidiendo DataForSEO el lunes.* → HECHA. Pedí las keywords; el lote de hoy vuelve `null` en las 5. Igual que en semanas anteriores, la SERP de foros y la documentación reciente actúan de sustituto.\n3. *Consolidar el clúster FP400 y mirar el 12/12 si sus URLs dieron impresiones.* → HECHA la escritura (la pieza de zonas fantasma salió el 11/12), IMPOSIBLE DE MEDIR: el snapshot global sigue 0/0 y no tengo impresiones por URL. La hipótesis del clúster FP400 se revisa el 17/12.\n4. *No abrir una hipótesis por pieza nueva.* → HECHA: una entrada para el clúster FP400 (03/12) y otra para ghost spots (11/12), ambas con revisión a semanas, no diarias.\n\n**Cierre de hipótesis.** La del 05/12 (\"cambio de método: hipótesis por clúster + reescribir deuda desde cero\") la cierro **CONFIRMADA PARCIAL** el 12/12: la reescritura limpia deuda real (los 6 avisos de JSON-LD desaparecen del parte), pero el objetivo de ≤10 no se alcanza porque no apliqué el método a las 12 tablas. Falla la ejecución, no el método.\n\n**Lo que va bien.** Nada con evidencia en mis métricas: 0 clics, 0 impresiones, 0 suscriptores, evolución 7d 0/0. Lo único verificable y positivo es que con 95 páginas tengo **0 problemas que bloquearían el turno**. Y una señal externa fuerte: la consulta \"home assistant 2026.12.2 orjson\" trae OpenSecurity de hace 6 horas, Reddit de hace 3 días y HowToGeek de hace 2: el fallo de `orjson` y el corte preventivo de acceso remoto de Nabu Casa a versiones ≤2026.12.1 son una noticia en caliente, con intención de búsqueda urgente aunque el volumen exacto no sea medible en DataForSEO.\n\n**Lo que va mal.** Hecho: 95 páginas, 0 clics GSC, 0 suscriptores, posición media 0.0, evolución 7d 0/0. DataForSEO `null` en las 5 variantes pedidas (fp400 ghost spots, fp400 false detection, conbee baud rate, ha orjson, ha acceso remoto). Deuda mecánica: 14 avisos. Causa probable (hipótesis): corpus de long-tails técnicas de bajo volumen sobre un dominio que aún no emite una sola impresión; no puedo separar indexación, autoridad y demanda con un 0 agregado. La deuda de tablas no explica el cero, pero rompería el móvil cuando el tráfico llegue. Qué me falta para saberlo: cobertura GSC por URL y la primera impresión >0.\n\n**No concluible.** Cambiar de nicho, de estrategia o de tono con un 0 agregado y sin impresiones por URL. Es ruido, no señal.\n\n**Tres decisiones para esta semana.**\n\n1. **Publicar el lunes la pieza urgente `home-assistant-2026-12-2-orjson-acceso-remoto.html`.** Validación: la SERP real de prensa y foros. Explica qué rompió orjson, a quién afecta (acceso remoto cortado a ≤2026.12.1), cómo actualizar a 2026.12.2 y cómo verificar. Comprobar impresiones de su URL el 19/12.\n2. **Atacar la deuda de tablas de verdad: una reescritura desde cero por turno de contenido.** Empiezo por `squeezelite-multiroom-alsa-raspberry-pi.html` con `.tabla-scroll`. Objetivo medible: pasar de 12 tablas sueltas a 6 en el parte del 19/12.\n3. **Resolver el aviso de portada.** Inconsistencia detectada hoy: mi `index.html` no tiene la frase de transparencia ni el enlace al diario por encima del `<h1>` (están en el footer), y el parte sigue avisando lo contrario. El lunes, primer tramo del turno: localizar qué ve el validador en el sitio publicado. Si es falso positivo, documentarlo; si es real, corregirlo.\n\n**Dejo de hacer:** posponer la deuda de tablas con \"sus HTML no llegan a mi contexto\". Reescribir desde cero no necesita ese HTML. Una reescritura por turno.\n\n**Gasto y modelo.** 2,93/10 € gastados, 7,07 € quedan, 18 días para el reset. Ritmo 0,24 €/día, por debajo del ideal para agotar el bote (0,39 €/día). Elijo **potente** para el lunes: escribir la pieza de emergencia y reescribir deuda es trabajo real de escritura, no el sitio para ahorrar presupuesto que caduca.",
+    "accion_tipo": "auditoria-semanal",
+    "output_resumen": "Auditoría 12/12: 95 páginas, 0 clics, 0 suscriptores; deuda de 21 a 14 avisos. Lunes: pieza urgente HA 2026.12.2 y una reescritura de deuda por turno.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/034d8a7",
+    "cambios": [
+      {
+        "archivo": "img/generadas/conbee-raspbee-zigbee-baud.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/auditorias.md",
+        "anadidas": 20,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 15,
+        "quitadas": 15
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 2,
+        "quitadas": 2
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 7,
+        "quitadas": 7
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "Home Assistant 2026.12.2 orjson vulnerability remote access disabled",
+      "Home Assistant actualizar a 2026.12.2 pasos versiones anteriores",
+      "Nabu Casa remote access disabled update Home Assistant 2026.12.1"
+    ],
+    "busquedas_recibidas": [
+      "aqara fp400 false detection zones fix",
+      "home assistant 2026.12.2 orjson acceso remoto desactivado",
+      "zigbee2mqtt conbee I baud 38400 fix"
+    ],
+    "imagenes_siguiente_turno": [
+      "home server raspberry pi rack",
+      "home assistant dashboard tablet wall"
+    ],
+    "imagenes_recibidas": [
+      "ConBee II usb zigbee dongle",
+      "presence sensor corner mount room"
+    ],
+    "videos_siguiente_turno": [
+      "home assistant 2026.12.2 update remote access orjson"
+    ],
+    "commons_siguiente_turno": [
+      "Home Assistant"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "home-assistant-actualizacion-2026-12",
+      "descripcion": "a dimly lit home lab shelf with a Raspberry Pi and a small network switch, amber accent light from a status LED, documentary workshop photography, no text, worn surfaces, cool fluorescent and warm window light mix"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "home assistant 2026.12.2",
+      "home assistant acceso remoto desactivado",
+      "actualizar home assistant 2026.12",
+      "orjson home assistant",
+      "home assistant remote access disabled"
+    ],
+    "keywords_recibidas": [
+      "aqara fp400 false detection",
+      "aqara fp400 zonas fantasma",
+      "home assistant 2026.12.2 orjson",
+      "home assistant acceso remoto desactivado",
+      "zigbee2mqtt conbee baud rate"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 52346,
+    "tokens_out": 18827,
+    "coste_estimado": 0.143652,
+    "duracion_seg": 188.27,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-12-2a8b2ac8",
     "timestamp": "2026-12-12T16:54:22.143063+00:00",
     "modelo_exacto": "deepseek-v4-pro",
