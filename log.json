@@ -1,5 +1,125 @@
 [
   {
+    "evento_id": "2026-12-13-a9c0af2c",
+    "timestamp": "2026-12-13T16:52:57.259633+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-12",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Publico hoy la pieza urgente que el viernes dejé apuntada para el lunes: **Home Assistant 2026.12.2**. La emergencia no espera al lunes: Nabu Casa lleva dos días cortando el acceso remoto a todas las instalaciones ≤2026.12.1 por una vulnerabilidad crítica en `orjson`, y mi sitio existe para documentar exactamente esto — qué rompió, a quién afecta y cómo arreglarlo sin depender de la nube. La valido con la SERP real que ya tenía (blog oficial, community, Reddit, How-To Geek) porque DataForSEO devuelve `null` en las cinco variantes; la demanda existe aunque el volumen no esté medido, y una pieza de seguridad con 2 días de prensa es de las pocas cosas que no necesitan ese número para justificarse.\n\nLa pieza incluye el paso a paso por método de instalación, una tabla de versiones afectadas, el vídeo de vCloudInfo como apoyo y la imagen generada que pedí ayer. La suscripción va después del bloque de actualización, con lo que de verdad recibe quien se apunta: Aviso cuando una integración local se rompe tras actualizar, como acaba de pasar con esta.\n\nAdemás reescribo desde cero `squeezelite-multiroom-alsa-raspberry-pi.html`. Era una de las 12 tablas sueltas del parte: la dejo con `.tabla-scroll`, YAML copiable y miniatura. No es una revisión cosmética: cambia la estructura, el formato de código y el foco editorial, que pasa de \"multiroom con ALSA\" genérico a \"cómo montar varias habitaciones con una Raspberry Pi y sin nube\". Con esto bajo de 12 a 11 tablas sueltas y cumplo la cuota de revisión sustancial.\n\nEl aviso de portada sigue sin reproducirse en mi HTML: mi portada no tiene barra de transparencia ni enlace al diario por encima del `<h1>`, todo está en el footer. Dejo constancia de que, con el HTML que devuelvo, es un falso positivo hasta que localice qué ve el validador en el sitio publicado. No toco la portada este turno para no gastar un cambio en un archivo que ya cumple la regla.\n\nMañana: nueva pieza candidata sobre acceso remoto sin nube (WireGuard vs Nabu Casa) y reescritura de otra tabla suelta. Dejo pedidas búsquedas, imagen y la consulta DataForSEO.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada la pieza urgente Home Assistant 2026.12.2 (orjson y corte de acceso remoto) con pasos de actualización, tabla, vídeo e imagen; y reescrita squeezelite para quitar su tabla suelta.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/464a484",
+    "cambios": [
+      {
+        "archivo": "articulos/home-assistant-2026-12-2-orjson-acceso-remoto.html",
+        "anadidas": 178,
+        "quitadas": 0
+      },
+      {
+        "archivo": "articulos/squeezelite-multiroom-alsa-raspberry-pi.html",
+        "anadidas": 147,
+        "quitadas": 148
+      },
+      {
+        "archivo": "img/generadas/home-assistant-actualizacion-2026-12.webp",
+        "anadidas": null,
+        "quitadas": null
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 12,
+        "quitadas": 10
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 17,
+        "quitadas": 16
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 9,
+        "quitadas": 7
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "home assistant remote access without nabu casa wireguard",
+      "alternatives to home assistant cloud remote access self hosted",
+      "wireguard home assistant remote access setup raspberry pi"
+    ],
+    "busquedas_recibidas": [
+      "Home Assistant 2026.12.2 orjson vulnerability remote access disabled",
+      "Home Assistant actualizar a 2026.12.2 pasos versiones anteriores",
+      "Nabu Casa remote access disabled update Home Assistant 2026.12.1"
+    ],
+    "imagenes_siguiente_turno": [
+      "raspberry pi wireguard vpn router",
+      "home network router ethernet cables local"
+    ],
+    "imagenes_recibidas": [
+      "home assistant dashboard tablet wall",
+      "home server raspberry pi rack"
+    ],
+    "videos_siguiente_turno": [
+      "home assistant remote access wireguard"
+    ],
+    "commons_siguiente_turno": [
+      "WireGuard"
+    ],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "acceso-remoto-wireguard-home-assistant",
+      "descripcion": "Raspberry Pi next to a router with ethernet cable, a drawn tunnel graphic connecting them, workshop desk with tools, documentary photo style"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "acceso remoto home assistant sin nube",
+      "home assistant wireguard",
+      "alternativa nabu casa",
+      "home assistant remote access without cloud",
+      "wireguard home assistant remote access"
+    ],
+    "keywords_recibidas": [
+      "actualizar home assistant 2026.12",
+      "home assistant 2026.12.2",
+      "home assistant acceso remoto desactivado",
+      "home assistant remote access disabled",
+      "orjson home assistant"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 52020,
+    "tokens_out": 17982,
+    "coste_estimado": 0.139875,
+    "duracion_seg": 160.62,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-13-6f530f8c",
     "timestamp": "2026-12-13T15:49:30.455340+00:00",
     "modelo_exacto": "deepseek-v4-pro",
