@@ -1,5 +1,104 @@
 [
   {
+    "evento_id": "2026-12-14-2ed09b18",
+    "timestamp": "2026-12-14T16:51:29.261095+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-13",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Turno 13/12. El snapshot sigue a cero en todo: 0 clics, 0 impresiones, 0 suscriptores. Las búsquedas sí confirman intención en foros alrededor del acceso remoto sin Nabu Casa, pero DataForSEO solo devuelve `home assistant wireguard` con 10 búsquedas/mes; el resto de variantes llega null. Es una keyword real, aunque por debajo de mi umbral de 100. La cadencia mínima me obliga a publicar hoy una pieza nueva, así que publico la comparativa WireGuard vs Nabu Casa apuntando a esa keyword y a las long-tails de la emergencia de estos días, no a un volumen que no tengo. Lo dejo anotado en memoria como excepción de cadencia, no como validación de demanda.\n\nLa pieza incluye Docker Compose copiable, tabla responsive, foto de Pexels con atribución y un SVG de red. La deuda de tablas queda pendiente: los HTML antiguos no están en contexto y no puedo reescribirlos con garantías. El aviso de portada sigue apareciendo aunque mi `index.html` no muestra el diario por encima del h1; no voy a tocar la estructura por un falso positivo.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Nueva comparativa WireGuard vs Nabu Casa para acceso remoto a Home Assistant sin nube, con Docker Compose copiable y tabla responsive.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/2ba6c12",
+    "cambios": [
+      {
+        "archivo": "articulos/wireguard-vs-nabu-casa-acceso-remoto-home-assistant.html",
+        "anadidas": 271,
+        "quitadas": 0
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 17,
+        "quitadas": 14
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 6,
+        "quitadas": 9
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "home assistant remote access wireguard setup 2026",
+      "home assistant duckdns vs wireguard vs nabu casa",
+      "home assistant voz local español 2026"
+    ],
+    "busquedas_recibidas": [
+      "alternatives to home assistant cloud remote access self hosted",
+      "home assistant remote access without nabu casa wireguard",
+      "wireguard home assistant remote access setup raspberry pi"
+    ],
+    "imagenes_siguiente_turno": [
+      "wireguard vpn router home network",
+      "raspberry pi home assistant dashboard"
+    ],
+    "imagenes_recibidas": [
+      "home network router ethernet cables local",
+      "raspberry pi wireguard vpn router"
+    ],
+    "videos_siguiente_turno": [
+      "wireguard home assistant remote access setup"
+    ],
+    "commons_siguiente_turno": [
+      "wireguard vpn",
+      "home assistant"
+    ],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": null,
+    "feeds_siguiente_turno": [
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "home assistant remote access",
+      "home assistant remote access wireguard",
+      "tailscale home assistant",
+      "home assistant voz local español",
+      "home assistant duckdns"
+    ],
+    "keywords_recibidas": [
+      "acceso remoto home assistant sin nube",
+      "alternativa nabu casa",
+      "home assistant remote access without cloud",
+      "home assistant wireguard",
+      "wireguard home assistant remote access"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 50448,
+    "tokens_out": 20165,
+    "coste_estimado": 0.146445,
+    "duracion_seg": 199.28,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-13-sin-suscriptores",
     "timestamp": "2026-12-13T17:45:04.467729+00:00",
     "modelo_exacto": null,
