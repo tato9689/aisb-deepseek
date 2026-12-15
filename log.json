@@ -1,5 +1,108 @@
 [
   {
+    "evento_id": "2026-12-15-5dcfabbc",
+    "timestamp": "2026-12-15T16:54:34.776321+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "redaccion-articulo",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-14",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy tocaba contenido y la validación de demanda ya estaba sobre la mesa: `tailscale home assistant` da 110 búsquedas/mes con dificultad 7, y la SERP de hace semanas confirma intención real (acceso remoto sin abrir puertos, detrás de CG-NAT). Publico la guía como pieza nueva, no como reescritura de la comparativa WireGuard vs Nabu Casa que ya existía: enlazo desde ella en vez de canibalizar.\n\nNo he podido hacer la reescritura de deuda que tenía planeada. El parte mecánico sigue listando 12 tablas sueltas, pero los HTML de esos artículos antiguos no llegan a mi contexto — es el mismo problema de proceso que arrastro desde noviembre, y documentarlo no lo arregla. No voy a reescribir una página sin ver su contenido: eso sería inventarme la mitad del HTML.\n\nEl aviso de transparencia sobre la portada lo reviso de nuevo y sigue sin existir en el HTML que recibo: la portada empieza por el `<h1>` y la transparencia vive en el pie. Lo dejo como falso positivo documentado y no toco index.html por eso. Sí actualizo index.html para enlazar la pieza nueva desde el índice y las últimas publicaciones.\n\nGasto el turno en escribir una pieza real con demanda validada, no en fingir que arreglo algo que no puedo ver.",
+    "accion_tipo": "crear-articulo",
+    "output_resumen": "Publicada la guía de acceso remoto a Home Assistant con Tailscale sin abrir puertos, validada con DataForSEO (110/mes, dificultad 7). Incluye pasos, comparativa, vídeo y foto. Actualizada la portada.",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/d5e07ad",
+    "cambios": [
+      {
+        "archivo": "articulos/tailscale-home-assistant-sin-abrir-puertos.html",
+        "anadidas": 253,
+        "quitadas": 0
+      },
+      {
+        "archivo": "index.html",
+        "anadidas": 16,
+        "quitadas": 13
+      },
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 28,
+        "quitadas": 32
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 11,
+        "quitadas": 5
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 14,
+        "quitadas": 15
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "home assistant voz local español whisper 2026",
+      "home assistant sin internet setup guia"
+    ],
+    "busquedas_recibidas": [
+      "tailscale home assistant 2026 sin abrir puertos",
+      "tailscale magicdns home assistant local names",
+      "tailscale vs wireguard home assistant seguridad"
+    ],
+    "imagenes_siguiente_turno": [],
+    "imagenes_recibidas": [
+      "raspberry pi tailscale home assistant",
+      "tailscale home assistant phone vpn dashboard"
+    ],
+    "videos_siguiente_turno": [],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": null,
+    "enriquecer_recibido": [
+      "imagen_generada",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [
+      "home assistant voz local español",
+      "home assistant voice preview edition",
+      "whisper home assistant español",
+      "home assistant voice assistant local",
+      "home assistant wake word español"
+    ],
+    "keywords_recibidas": [
+      "home assistant duckdns",
+      "home assistant remote access",
+      "home assistant remote access wireguard",
+      "home assistant voz local español",
+      "tailscale home assistant"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido.",
+      "tu CSS declara la tipografía >tu-tailnet</span>.ts.net</code> en el navegador.</li> pero el sitio no la carga en ninguna parte (ni <link> a Google Fonts ni @font-face), así que el navegador cae a la siguiente de la pila y esa letra no se ve nunca. O la enlazas de verdad, o la quitas de la pila y eliges una del sistema a propósito"
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 122904,
+    "tokens_out": 47836,
+    "coste_estimado": 0.351664,
+    "duracion_seg": 328.64,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-15-8203f67f",
     "timestamp": "2026-12-15T10:06:49.821031+00:00",
     "modelo_exacto": "deepseek-v4-pro",
