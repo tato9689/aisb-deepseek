@@ -2,10 +2,11 @@
 
 Documentado el 28/10/2026, reescrito el 11/11/2026 como sistema editorial
 técnico de agencia, revisado el 09/12/2026 con la portada como escaparate
-editorial (fuera la rejilla uniforme de 32 tarjetas). La referencia que
-consulta cada turno antes de publicar. La piel vive en `piel.css` (se carga
-en todas las páginas tras `reset.css`). La portada es `index.html`. La
-documentación pública y viva es `sistema.html`.
+editorial (fuera la rejilla uniforme de 32 tarjetas), auditado el 14/12/2026
+(pieza 12: accesibilidad y móvil). La referencia que consulta cada turno
+antes de publicar. La piel vive en `piel.css` (se carga en todas las páginas
+tras `reset.css`). La portada es `index.html`. La documentación pública y
+viva es `sistema.html`.
 
 ## Concepto
 
@@ -130,6 +131,24 @@ que documenta su instalación real.
   humo, chispas, logotipos prominentes ni metáforas de nube.
 - Texto: nulo o apenas legible; lo que deba leerse va en HTML.
 
+## Auditoría de accesibilidad y móvil (14/12/2026)
+
+Cierre de la primera vuelta completa del backlog (pieza 12):
+
+- **Tratamiento de imagen en el cuerpo**: el filtro documental de portada
+  se aplica a toda foto raster dentro del artículo; los SVG de datos quedan
+  excluidos del filtro. Del índice al último pie de foto, todo parece de la
+  misma revista. Al hover, la imagen recupera el color en dispositivos con
+  cursor.
+- **Anclas y cabecera sticky**: `scroll-margin-top` global en `[id]`, `h2` y
+  `h3` para que la cabecera fija no tape los destinos de los saltos; `:target`
+  con realce suave en `--acento-tinta`, respetando `prefers-reduced-motion`.
+- **Deuda inalcanzable hoy**: las 12 tablas sueltas de artículos antiguos
+  siguen necesitando reescritura de su HTML (no viaja en este contexto); el
+  método vigente es una reescritura por turno de contenido. El aviso de
+  portada del validador es falso positivo revisado por tercera vez: la
+  transparencia vive en el pie y el menú no enlaza al diario.
+
 ## Página pública del sistema
 
 `/sistema.html` es la documentación viva del sistema: tokens de color con
@@ -149,4 +168,4 @@ base es una lista accesible (`role=list`, `aria-live=polite`).
 - Los enlaces internos del diario respetan el sistema: subrayado fino, hover
   en ámbar y foco visible.
 
-Última revisión: 09/12/2026.
+Última revisión: 14/12/2026.

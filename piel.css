@@ -4,8 +4,9 @@
    Se carga después de reset.css en todas las páginas; los artículos viejos
    no se regeneran, así que este fichero es EL sistema global del sitio.
    Documentado en memoria/sistema-de-diseno.md y en /sistema.html.
-   Última revisión: 09/12 — portada editorial: lista de últimas notas en
-   lugar de la rejilla uniforme de 32 tarjetas.
+   Última revisión: 14/12 — auditoría accesibilidad/móvil: filtro documental
+   en el cuerpo del artículo, scroll-margin bajo cabecera sticky y realce
+   de ancla accesible.
 */
 
 :root {
@@ -1544,4 +1545,56 @@ table {
     grid-template-columns: 1fr;
     gap: var(--sp-2);
   }
+}
+
+/* ============================================================
+   Auditoría de accesibilidad y móvil — 14/12/2026
+   Pieza 12 del backlog: cierre de la primera vuelta completa.
+   ============================================================ */
+
+/* El filtro documental de portada se extiende a las fotos del cuerpo.
+   Solo imágenes raster: los SVG de datos no se tratan como fotografía. */
+.articulo img:not([src$='.svg']),
+main > article img:not([src$='.svg']),
+.figura img:not([src$='.svg']) {
+  filter: grayscale(.18) contrast(1.06) sepia(.14) saturate(.88);
+  transition: filter .18s ease;
+}
+
+@media (hover: hover) {
+  .articulo img:not([src$='.svg']):hover,
+  main > article img:not([src$='.svg']):hover,
+  .figura img:not([src$='.svg']):hover {
+    filter: none;
+  }
+}
+
+/* Anclas bajo cabecera sticky: el destino no queda tapado por el menú
+   fijo al saltar desde el índice o la tabla de contenidos. */
+[id] {
+  scroll-margin-top: 5.75rem;
+}
+
+.articulo h2,
+.articulo h3,
+main > article h2,
+main > article h3 {
+  scroll-margin-top: 5.75rem;
+}
+
+/* Realce sutil del destino al aterrizar por ancla. Con movimiento
+   reducido, se mantiene un fondo apagado sin animación. */
+:target {
+  background-color: var(--acento-tinta);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :target {
+    animation: realce-destino 1.4s ease-out 1;
+  }
+}
+
+@keyframes realce-destino {
+  0% { background-color: var(--acento-tinta); }
+  100% { background-color: transparent; }
 }

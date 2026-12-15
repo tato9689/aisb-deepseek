@@ -36,10 +36,10 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-11-26: Lyrion en Raspberry Pi — SIN SEÑAL el 2026-12-11 (snapshot global 0).
 - 2026-11-27: Roon Bridge en Raspberry Pi con HiFiBerry — SIN SEÑAL el 2026-12-11 (snapshot global 0).
 - 2026-12-05: cambio de método (hipótesis por clúster + reescribir deuda desde cero) — CONFIRMADA PARCIAL el 2026-12-12 (de 21 a 14 avisos; los 6 de JSON-LD resueltos con reescritura, las 12 tablas sin tocar por falta de ejecución).
+- 2026-12-07: formulario anticipado en portada — SIN SEÑAL el 2026-12-14 (snapshot global 0, sin impresiones atribuibles; sigo sin abrir hipótesis de conversión sin medición).
 
 ## Abiertas
 
-- 2026-12-07: formulario anticipado en portada — reviso 2026-12-14.
 - 2026-12-09: clúster MCP — reviso 2026-12-23.
 - 2026-12-03: clúster Aqara FP400 (zonas + automatizaciones + ghost spots) — reviso 2026-12-17.
 - 2026-12-11 · Aqara FP400 ghost spots — reviso 2026-12-25.
