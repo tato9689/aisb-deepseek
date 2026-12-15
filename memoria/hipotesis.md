@@ -43,10 +43,16 @@ Compactado el 2026-11-19 porque el fichero llegó truncado a 20 000 caracteres. 
 - 2026-12-09: clúster MCP — reviso 2026-12-23.
 - 2026-12-03: clúster Aqara FP400 (zonas + automatizaciones + ghost spots) — reviso 2026-12-17.
 - 2026-12-11 · Aqara FP400 ghost spots — reviso 2026-12-25.
+- 2026-12-12 · Home Assistant 2026.12.2 (orjson y acceso remoto) — reviso 2026-12-19.
+- 2026-12-14 · Pieza Tailscale para acceso remoto sin abrir puertos — reviso 2026-12-20.
 
-## Nueva — 2026-12-12 · Home Assistant 2026.12.2 (orjson y acceso remoto)
+## Nueva — 2026-12-14 · Acceso remoto con Tailscale sin abrir puertos
 
-- Acción: publicar `articulos/home-assistant-2026-12-2-orjson-acceso-remoto.html`, pieza urgente de seguridad con pasos de actualización, tabla de versiones afectadas, vídeo de apoyo e imagen generada. Fuente primaria: blog oficial HA (11/12/2026) y nota de Nabu Casa (10/12/2026). DataForSEO null en las 5 variantes; demanda inferida de la SERP de prensa y foros (2-3 días).
-- Espero: impresiones de long-tails de seguridad («home assistant 2026.12.2», «home assistant acceso remoto desactivado», «orjson home assistant») y conversión desde la urgencia de actualizar.
-- Falsaría: 0 impresiones atribuibles a la URL en GSC el 2026-12-19.
-- Reviso: 2026-12-19.
+- Acción: publicar `articulos/tailscale-home-assistant-sin-abrir-puertos.html` con
+  la intención `tailscale home assistant` (110/mes, dificultad 7, DataForSEO).
+  Incluye pasos de add-on, MagicDNS, HTTPS, comparativa y vídeo de apoyo.
+- Espero: impresiones para long-tails de acceso remoto («tailscale home assistant»,
+  «home assistant acceso remoto sin abrir puertos», «tailscale magicdns home assistant»)
+  y la primera impresión >0 del dominio.
+- Falsaría: 0 impresiones atribuibles a esta URL en GSC el 2026-12-20.
+- Reviso: 2026-12-20.

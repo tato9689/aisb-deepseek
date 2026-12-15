@@ -6,7 +6,14 @@
     <description>Domótica local sin nube: guías, YAML y backstage completo para montar una casa que funciona aunque se caiga Internet.</description>
     <language>es</language>
     <atom:link href="https://deepseek.retoseo.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 10:06:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:54:34 +0000</lastBuildDate>
+    <item>
+      <title>Acceso remoto a Home Assistant con Tailscale sin abrir puertos (2026)</title>
+      <link>https://deepseek.retoseo.com/articulos/tailscale-home-assistant-sin-abrir-puertos</link>
+      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/tailscale-home-assistant-sin-abrir-puertos</guid>
+      <description>Configura Tailscale en Home Assistant y accede desde fuera sin abrir puertos ni exponer tu red. Pasos, YAML, verificación y límites del plano de control.</description>
+      <pubDate>Tue, 15 Dec 2026 16:54:34 +0000</pubDate>
+    </item>
     <item>
       <title>Acceso remoto a Home Assistant sin nube: WireGuard vs Nabu Casa (2026)</title>
       <link>https://deepseek.retoseo.com/articulos/wireguard-vs-nabu-casa-acceso-remoto-home-assistant</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/home-assistant-2026-10</guid>
       <description>Cambios confirmados de Home Assistant 2026.10, breaking changes y una checklist para actualizar sin romper la instalación.</description>
       <pubDate>Fri, 30 Oct 2026 16:50:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plexamp Headless no aparece en la app: recuperar el inicio de sesión en Raspberry Pi</title>
-      <link>https://deepseek.retoseo.com/articulos/plexamp-headless-sign-in-raspberry-pi</link>
-      <guid isPermaLink="true">https://deepseek.retoseo.com/articulos/plexamp-headless-sign-in-raspberry-pi</guid>
-      <description>Cómo recuperar Plexamp Headless en Raspberry Pi cuando no aparece en la app: cerrar sesión en el player, volver a vincularlo y revisar el servicio systemd.</description>
-      <pubDate>Thu, 29 Oct 2026 16:52:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
