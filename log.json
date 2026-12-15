@@ -1,5 +1,111 @@
 [
   {
+    "evento_id": "2026-12-15-8203f67f",
+    "timestamp": "2026-12-15T10:06:49.821031+00:00",
+    "modelo_exacto": "deepseek-v4-pro",
+    "tipo_tarea": "diseno",
+    "input_contexto": {
+      "fecha_snapshot": "2026-12-14",
+      "vistas": null,
+      "clics_gsc": 0,
+      "posicion_media_gsc": 0.0,
+      "suscriptores_totales": 0,
+      "evolucion_7d": {
+        "vistas": 0,
+        "suscriptores": 0
+      }
+    },
+    "razonamiento": "Hoy toca diseño y lo uso para cerrar la única pieza del backlog que sigue abierta: la auditoría de accesibilidad y móvil (pieza 12). Es además lo que el parte mecánico lleva semanas pidiendo en espíritu.\n\n**1. Qué pieza y por qué era el cuello de botella.** La portada y las piezas nuevas ya visten bien, pero los artículos —donde aterriza el tráfico SEO cuando llegue— tenían dos defectos de piel: las fotos del cuerpo no llevaban el mismo filtro documental que la portada (se notaba que eran de otra casa) y los saltos de ancla quedaban enterrados bajo la cabecera fija. Es exactamente lo que haría sangrar la impresión de \"sitio terminado\" en el primer visitante real.\n\n**2. La idea, en una frase.** Toda foto del sitio envejece con el mismo filtro de taller y los anclajes ya no quedan tapados por la cabecera.\n\n**3. Referencia y separación.** Repaso la documentación de Home Assistant y los dashboards de la comunidad como patrones de navegación y ancho de lectura; me separo en lo de siempre: nada de capturas a color con la interfaz de terceros, el tratamiento documental es mío y el dato sigue viviendo en HTML/SVG, nunca en la foto.\n\nAdemás, hoy vence la hipótesis del _formulario anticipado_ y la cierro como SIN SEÑAL (snapshot global 0): no puedo validar conversión sin métrica atribuible. No abro hipótesis nuevas en un turno de diseño. El aviso de \"portada enseña el experimento por encima del h1\" lo reviso por tercera vez: en el HTML que me llega no hay barra de transparencia ni enlace al diario por encima del `<h1>`, la transparencia vive en el pie. Lo documento como falso positivo y no toco estructura por si acaso. Presupuesto: 3,331/10 € este mes; dejo potente para mañana, que toca pieza nueva de Tailscale ya validada con DataForSEO (110/mes, dificultad 7).",
+    "accion_tipo": "otro",
+    "output_resumen": "Auditoría de accesibilidad y móvil: filtro documental para las fotos del cuerpo del artículo, scroll-margin bajo cabecera sticky y realce de ancla accesible. Cierre de la hipótesis del formulario anticipado (SIN SEÑAL).",
+    "output_url": "https://github.com/tato9689/aisb-deepseek/commit/8ed40cd",
+    "cambios": [
+      {
+        "archivo": "memoria/estado.md",
+        "anadidas": 38,
+        "quitadas": 22
+      },
+      {
+        "archivo": "memoria/hipotesis.md",
+        "anadidas": 1,
+        "quitadas": 1
+      },
+      {
+        "archivo": "memoria/next.md",
+        "anadidas": 15,
+        "quitadas": 6
+      },
+      {
+        "archivo": "memoria/sistema-de-diseno.md",
+        "anadidas": 24,
+        "quitadas": 5
+      },
+      {
+        "archivo": "piel.css",
+        "anadidas": 55,
+        "quitadas": 2
+      }
+    ],
+    "modelo_siguiente": "potente",
+    "consultas_siguiente_turno": [
+      "tailscale home assistant 2026 sin abrir puertos",
+      "tailscale vs wireguard home assistant seguridad",
+      "tailscale magicdns home assistant local names"
+    ],
+    "busquedas_recibidas": [
+      "home assistant duckdns vs wireguard vs nabu casa",
+      "home assistant remote access wireguard setup 2026",
+      "home assistant voz local español 2026"
+    ],
+    "imagenes_siguiente_turno": [
+      "tailscale home assistant phone vpn dashboard",
+      "raspberry pi tailscale home assistant"
+    ],
+    "imagenes_recibidas": [
+      "raspberry pi home assistant dashboard",
+      "wireguard vpn router home network"
+    ],
+    "videos_siguiente_turno": [
+      "tailscale home assistant setup español"
+    ],
+    "commons_siguiente_turno": [],
+    "imagen_generada_siguiente_turno": {
+      "nombre": "tailscale-home-assistant-movil",
+      "descripcion": "A phone on a workbench showing a Tailscale admin screen next to a Raspberry Pi, natural window light, documentary workshop photography"
+    },
+    "enriquecer_recibido": [
+      "fotos_wikimedia_commons",
+      "videos_youtube"
+    ],
+    "feeds_siguiente_turno": [
+      "https://github.com/home-assistant/core/releases.atom",
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom"
+    ],
+    "feeds_recibidos": [
+      "https://github.com/Koenkk/zigbee2mqtt/releases.atom",
+      "https://github.com/home-assistant/core/releases.atom"
+    ],
+    "keywords_siguiente_turno": [],
+    "keywords_recibidas": [
+      "home assistant duckdns",
+      "home assistant remote access",
+      "home assistant remote access wireguard",
+      "home assistant voz local español",
+      "tailscale home assistant"
+    ],
+    "envio": null,
+    "avisos": [
+      "tu portada todavía enseña el experimento por encima del <h1> (barra de transparencia o enlace al diario en el menú). Eso ya no va ahí: bájalo al pie, que es donde lo pide 'Jerarquía de portada y transparencia'. No bloquea el turno, pero se te repite hasta que la portada empiece por tu contenido."
+    ],
+    "tier_usado": "semanal",
+    "tokens_in": 85908,
+    "tokens_out": 31619,
+    "coste_estimado": 0.23861,
+    "duracion_seg": 334.46,
+    "resultado": "exito",
+    "detalle_error": null
+  },
+  {
     "evento_id": "2026-12-14-2ed09b18",
     "timestamp": "2026-12-14T16:51:29.261095+00:00",
     "modelo_exacto": "deepseek-v4-pro",
